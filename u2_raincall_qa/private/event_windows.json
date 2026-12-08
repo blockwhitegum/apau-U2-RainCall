@@ -1,0 +1,238 @@
+{
+  "events": [
+    {
+      "anchor_ms": 10910,
+      "category": "ROUTE",
+      "file_id": "scene_01",
+      "id": "e1",
+      "note": "留言者继续播报信息时错跳到卧室声路",
+      "obs": "ROLE_ON_OTHER_BUS",
+      "span_ms": [
+        10678,
+        11258
+      ],
+      "verdict": "ROUTE"
+    },
+    {
+      "accepted_words": [
+        "九龙海滨"
+      ],
+      "anchor_ms": 23470,
+      "category": "TAIL",
+      "file_id": "scene_01",
+      "first_masked_phoneme": "海滨的声母与元音核心",
+      "id": "e2",
+      "note": "在地点的收尾处发生覆盖核心音节的碰撞",
+      "obs": "WORD_CORE_MASKED",
+      "span_ms": [
+        23178,
+        23808
+      ],
+      "verdict": "TAIL",
+      "word": "九龙海滨"
+    },
+    {
+      "anchor_ms": 25210,
+      "category": "BG",
+      "file_id": "scene_01",
+      "id": "e3",
+      "note": "挂机后同一股远端公共场所人声仍持续",
+      "obs": "REMOTE_BED_PERSISTS",
+      "span_ms": [
+        24978,
+        25558
+      ],
+      "verdict": "BG"
+    },
+    {
+      "anchor_ms": 28730,
+      "category": "PAUSE",
+      "effective_busy_end_s": 27.94,
+      "file_id": "scene_01",
+      "id": "e4",
+      "note": "忙音有效声结束后留白内先闻心跳",
+      "obs": "HEART_IN_HOLD",
+      "span_ms": [
+        28498,
+        29078
+      ],
+      "verdict": "PAUSE"
+    },
+    {
+      "anchor_ms": 35230,
+      "category": "PROP",
+      "file_id": "scene_01",
+      "id": "e5",
+      "note": "取物脚步停下的位置是杯碰，钥匙落在别处",
+      "obs": "CUP_AT_GRAB",
+      "span_ms": [
+        34998,
+        35578
+      ],
+      "verdict": "PROP"
+    },
+    {
+      "anchor_ms": 40200,
+      "category": "DOOR",
+      "file_id": "scene_01",
+      "id": "e6",
+      "note": "闩响时雨景就拉开，真正门扇动作稍后才发生",
+      "obs": "RAIN_AT_FALSE_CUE",
+      "span_ms": [
+        39900,
+        40650
+      ],
+      "verdict": "DOOR"
+    }
+  ],
+  "optional_events": [
+    {
+      "anchor_ms": 5840,
+      "category": "BG",
+      "file_id": "scene_01",
+      "id": "d1",
+      "note": "窗外一次自然过车，和挂机无关",
+      "obs": "REMOTE_BED_ENDS",
+      "span_ms": [
+        5544,
+        6284
+      ],
+      "verdict": "OK"
+    }
+  ],
+  "windows": {
+    "w1": {
+      "facts": [
+        {
+          "anchor_ms": 5940,
+          "category": "ROUTE",
+          "file_id": "scene_02",
+          "note": "天气风险由留言者在远端陈述，复核线走本端",
+          "obs": "ROLE_ON_ASSIGNED_BUS",
+          "span_ms": [
+            5708,
+            6288
+          ],
+          "verdict": "OK"
+        }
+      ],
+      "public_span_ms": [
+        2000,
+        7000
+      ],
+      "verdict": "OK"
+    },
+    "w2": {
+      "facts": [
+        {
+          "accepted_words": [
+            "地址"
+          ],
+          "anchor_ms": 13590,
+          "category": "TAIL",
+          "file_id": "scene_02",
+          "first_masked_phoneme": null,
+          "note": "尾部实词已经说清，碰撞只与其释放相交",
+          "obs": "WORD_CORE_CLEAR",
+          "span_ms": [
+            13358,
+            13938
+          ],
+          "verdict": "OK",
+          "word": "地址"
+        }
+      ],
+      "public_span_ms": [
+        9000,
+        14000
+      ],
+      "verdict": "OK"
+    },
+    "w3": {
+      "facts": [
+        {
+          "anchor_ms": 20560,
+          "category": "BG",
+          "file_id": "scene_02",
+          "note": "远端公共场所人声随挂机离开，室内和窗外声音继续",
+          "obs": "REMOTE_BED_ENDS",
+          "span_ms": [
+            20336,
+            20896
+          ],
+          "verdict": "OK"
+        }
+      ],
+      "public_span_ms": [
+        16000,
+        21000
+      ],
+      "verdict": "OK"
+    },
+    "w4": {
+      "facts": [
+        {
+          "anchor_ms": 25160,
+          "category": "DOOR",
+          "file_id": "scene_02",
+          "note": "随真正门扇开启才听见开阔雨街",
+          "obs": "RAIN_AT_DOOR_LEAF",
+          "span_ms": [
+            24840,
+            25640
+          ],
+          "verdict": "OK"
+        }
+      ],
+      "public_span_ms": [
+        23000,
+        28000
+      ],
+      "verdict": "OK"
+    },
+    "w5": {
+      "facts": [
+        {
+          "anchor_ms": 31830,
+          "category": "BG",
+          "file_id": "scene_02",
+          "note": "原来电话内的同一公共场所谈话延续到挂机后",
+          "obs": "REMOTE_BED_PERSISTS",
+          "span_ms": [
+            31526,
+            32286
+          ],
+          "verdict": "BG"
+        }
+      ],
+      "public_span_ms": [
+        30000,
+        35000
+      ],
+      "verdict": "BG"
+    },
+    "w6": {
+      "facts": [
+        {
+          "anchor_ms": 36510,
+          "category": "PAUSE",
+          "effective_busy_end_s": 34.94,
+          "file_id": "scene_02",
+          "hold_after_effective_end_s": 3.05,
+          "note": "忙音结束后的留白有钟表，心跳在其后进入",
+          "obs": "CLOCK_IN_HOLD",
+          "span_ms": [
+            36238,
+            36918
+          ],
+          "verdict": "OK"
+        }
+      ],
+      "public_span_ms": [
+        36000,
+        41000
+      ],
+      "verdict": "OK"
+    }
+  }
+}

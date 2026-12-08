@@ -1,0 +1,9 @@
+# Preserve exact LF line endings so Stage 0 SHA-256 hashes stay identical across Windows/Linux/macOS checkouts
+* text=auto eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.lock text eol=lf
+*.wav binary
+*.xlsx binary

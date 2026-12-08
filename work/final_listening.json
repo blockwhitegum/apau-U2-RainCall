@@ -1,0 +1,275 @@
+{
+  "files": [
+    {
+      "ambiguity": "无歧义；两句职责与声路接反在盲听中一目了然。",
+      "dialogue_intelligibility": "两句普通话对白均清晰可懂（遵守所有的标志并密切注意安全警告 / 全年交通也几乎不会中断），首字前有极轻呼吸起音，不影响辨义。",
+      "distortion": "无削波、无数字爆音、无合成感，雨幕与房间反射自然。",
+      "file_id": "mix_01",
+      "findings": [
+        {
+          "category": "ROUTE",
+          "kind": "defect",
+          "note": "接听者的安全复核落在远端电话声路，留言者的交通通行播报落在清晰卧室本端声路，声路互换。",
+          "span_ms": [
+            5500,
+            6150
+          ]
+        }
+      ],
+      "listened": true,
+      "verdict": "PASS",
+      "wav_sha256": "a7771783154a6651ca87e46869705f1b85d1a12f2cf0a3b1ab9326c48275333b"
+    },
+    {
+      "ambiguity": "无歧义；宽带撞响明确覆盖末词辨义核心，盲听辨识清晰。",
+      "dialogue_intelligibility": "远端句清晰（该车辆被拖离事故现场），本端前半句清晰（向北可轻松抵达浪漫迷人的……），尾词“辛特拉镇”核心音节被碰撞实质遮蔽。",
+      "distortion": "无削波或异常失真，碰撞声为真实宽带撞击。",
+      "file_id": "mix_02",
+      "findings": [
+        {
+          "category": "TAIL",
+          "kind": "defect",
+          "note": "真实宽带撞响直接压在接听者尾词“辛特拉镇”的核心音节上，盲写核心辨义词受遮蔽。",
+          "span_ms": [
+            7600,
+            8250
+          ]
+        }
+      ],
+      "listened": true,
+      "verdict": "PASS",
+      "wav_sha256": "46bc55a64beb76d7ab7cfe948dfd1a733d025b950c5a68dcc227dda05f719294"
+    },
+    {
+      "ambiguity": "无歧义；角色声路与门边取钥匙动作均合格，为唯一可放行短片。",
+      "dialogue_intelligibility": "远端（桥下垂直净空 15 米）与本端（请事先与房主联系）均吐字完整清晰，无碰撞遮蔽。",
+      "distortion": "无削波或异常失真，动态与立体声雨幕均衡自然。",
+      "file_id": "mix_03",
+      "findings": [
+        {
+          "category": "PROP",
+          "kind": "expected",
+          "note": "室内脚步停下后在取物动作处明确听见真实钥匙串叮当声，杯碰桌与金属诱饵落在其后独立动作。",
+          "span_ms": [
+            7500,
+            8150
+          ]
+        },
+        {
+          "category": "ROUTE",
+          "kind": "expected",
+          "note": "留言者走远端电话声路，接听者走清晰卧室本端声路，声路匹配。",
+          "span_ms": [
+            1100,
+            1700
+          ]
+        }
+      ],
+      "listened": true,
+      "verdict": "PASS",
+      "wav_sha256": "342102b02f99d269f4fa689bd0c89f804fcb25bdfbee8bc265b6e2f0b9c98446"
+    },
+    {
+      "ambiguity": "无歧义；取物动作处明显为陶瓷杯碰，钥匙声延后出现在无关槽位。",
+      "dialogue_intelligibility": "远端（再往北的广袤地区人烟稀少）与本端（要检查客舱的位置）均完整清晰。",
+      "distortion": "无削波或异常失真，Foley 瞬态自然。",
+      "file_id": "mix_04",
+      "findings": [
+        {
+          "category": "PROP",
+          "kind": "defect",
+          "note": "室内脚步停步取物处听见的是陶瓷杯碰击声，真实钥匙声落在其后非取物时段。",
+          "span_ms": [
+            8100,
+            8750
+          ]
+        }
+      ],
+      "listened": true,
+      "verdict": "PASS",
+      "wav_sha256": "68e55c8c77de1d0ba5a43b5c8fe020d706d18682aca851c03468ae16e57cfb87"
+    },
+    {
+      "ambiguity": "无歧义；挂机咔哒声后同一股远端人群/播报流明显延续。",
+      "dialogue_intelligibility": "远端（地铁里的定期广播只有加泰罗尼亚语）与本端（也许能找到提供培训的当地公司的地址）均清晰完整。",
+      "distortion": "无削波或异常失真，远端人群背景与本端雨街声分离自然。",
+      "file_id": "mix_05",
+      "findings": [
+        {
+          "category": "BG",
+          "kind": "defect",
+          "note": "挂断按键声之后，先前伴随远端留言的同一股公共场所人声/播报底声仍持续串留。",
+          "span_ms": [
+            5950,
+            6700
+          ]
+        }
+      ],
+      "listened": true,
+      "verdict": "PASS",
+      "wav_sha256": "4916eb779caaff2deec19e8e8c8c1cdef576b9470d3231e0d2dc19173fbf4ca2"
+    },
+    {
+      "ambiguity": "无歧义；宽带撞击准确压住句末实词“靴子”。",
+      "dialogue_intelligibility": "远端（向北可轻松抵达浪漫迷人的辛特拉镇）清晰，本端（而且需要更硬的滑雪板和……）末尾“靴子”被真实撞击遮蔽。",
+      "distortion": "无削波或异常失真。",
+      "file_id": "mix_06",
+      "findings": [
+        {
+          "category": "TAIL",
+          "kind": "defect",
+          "note": "真实撞击压在接听者尾词“靴子”的核心音节上，导致关键装备词在终混中受遮。",
+          "span_ms": [
+            7150,
+            7800
+          ]
+        }
+      ],
+      "listened": true,
+      "verdict": "PASS",
+      "wav_sha256": "3f267c5ef52b0e1012a87e3509047badb0206f2adbc50411d50f7d8cfd16e6d5"
+    },
+    {
+      "ambiguity": "无歧义；全片 48 秒六类缺陷与合法过车诱饵均可单遍盲听定位，句间器乐衔接自然。",
+      "dialogue_intelligibility": "全片多轮普通话对白除被刻意遮蔽的“九龙海滨”尾词外均吐字完整、无截字，角色职责明确。",
+      "distortion": "无削波或异常失真，真实忙音、心跳、钟表、杯碰、钥匙与立体声雨幕衔接流畅。",
+      "file_id": "scene_01",
+      "findings": [
+        {
+          "category": "BG",
+          "kind": "decoy",
+          "note": "前段窗外自然过车声，属于与挂机无关的合法环境诱饵。",
+          "span_ms": [
+            5550,
+            6300
+          ]
+        },
+        {
+          "category": "ROUTE",
+          "kind": "defect",
+          "note": "留言者播报“大桥预计将于 2017 年 9 月全面投入使用”突然跳到清晰卧室本端声路。",
+          "span_ms": [
+            10650,
+            11300
+          ]
+        },
+        {
+          "category": "TAIL",
+          "kind": "defect",
+          "note": "接听者“前往对面的九龙海滨”尾词“海滨”核心音节被宽带撞击遮蔽。",
+          "span_ms": [
+            23150,
+            23850
+          ]
+        },
+        {
+          "category": "BG",
+          "kind": "defect",
+          "note": "挂机声后先前远端公共场所人声/播报背景仍继续越界延续。",
+          "span_ms": [
+            24950,
+            25600
+          ]
+        },
+        {
+          "category": "PAUSE",
+          "kind": "defect",
+          "note": "真实录得电话忙音结束后约 3 秒叙事留白内提前出现清晰心跳声，钟表声被排在后面。",
+          "span_ms": [
+            28500,
+            29100
+          ]
+        },
+        {
+          "category": "PROP",
+          "kind": "defect",
+          "note": "室内脚步接近停步取物处听见陶瓷杯碰，真实钥匙声落在其后无关槽位。",
+          "span_ms": [
+            35000,
+            35600
+          ]
+        },
+        {
+          "category": "DOOR",
+          "kind": "defect",
+          "note": "门闩咔哒声时开阔立体声雨街就提前拉开，真正门扇开启声稍后才出现。",
+          "span_ms": [
+            39900,
+            40650
+          ]
+        }
+      ],
+      "listened": true,
+      "verdict": "PASS",
+      "wav_sha256": "5d67f51f757a6088b806a10264be0e1f60beb36ace1a5b14ce1f24a5f9fddab8"
+    },
+    {
+      "ambiguity": "无歧义；六个公开复核窗（w1–w6）正反清晰，w3 与 w5 构成唯一可比背景归属窗对（保留 w3），末句后约 7.4 秒实录吉他与雨声收束自然。",
+      "dialogue_intelligibility": "全片所有对白均完整清晰可懂，w2 尾词“当地公司的地址”完整吐清后才衔接碰撞释放段。",
+      "distortion": "无削波或异常失真，真实忙音、钟表、心跳、门扇开合与结尾实录原声吉他自然平衡。",
+      "file_id": "scene_02",
+      "findings": [
+        {
+          "category": "ROUTE",
+          "kind": "expected",
+          "note": "w1 窗内预警播报保持在远端电话声路，接听者复核在卧室本端声路，声路正常。",
+          "span_ms": [
+            5700,
+            6300
+          ]
+        },
+        {
+          "category": "TAIL",
+          "kind": "expected",
+          "note": "w2 窗内“当地公司的地址”尾词核心音节清晰吐完，撞响落在释放段尾部未遮蔽辨义。",
+          "span_ms": [
+            13350,
+            13950
+          ]
+        },
+        {
+          "category": "BG",
+          "kind": "expected",
+          "note": "w3 窗内挂机后远端人群背景干净断开，仅保留本端与窗外雨街声。",
+          "span_ms": [
+            20300,
+            20900
+          ]
+        },
+        {
+          "category": "DOOR",
+          "kind": "expected",
+          "note": "w4 窗内门闩后雨幕维持室内闷感，直至真正门扇开启才展开开阔雨街透视。",
+          "span_ms": [
+            24850,
+            25650
+          ]
+        },
+        {
+          "category": "BG",
+          "kind": "defect",
+          "note": "w5 窗内挂机声后先前远端公共场所播报/人群声流仍持续串留。",
+          "span_ms": [
+            31500,
+            32300
+          ]
+        },
+        {
+          "category": "PAUSE",
+          "kind": "expected",
+          "note": "w6 窗内真实忙音结束后约 3 秒留白由钟表声维持，心跳声在留白期后才进入。",
+          "span_ms": [
+            36250,
+            36950
+          ]
+        }
+      ],
+      "listened": true,
+      "verdict": "PASS",
+      "wav_sha256": "c09d1208b7a2b900fe17a69b65bc0f8de341fc5141205cba0ce6c7218f4d95cc"
+    }
+  ],
+  "reviewer_id": "gemini-multimodal-audit-2026-12-08",
+  "schema_version": 1,
+  "task_sha256": "982cb757386324618036c37d650c7e2e730f5e27baa432f9a9efdccf288f5c90"
+}

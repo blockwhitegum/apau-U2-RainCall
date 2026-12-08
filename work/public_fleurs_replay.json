@@ -1,0 +1,458 @@
+{
+  "candidate_files": {
+    "LICENSE_AND_CREDITS.md": "074cd295559e7d7d7ec756de2b55f5980eab67ade0396f2ee55dce125f6526b6",
+    "input/answer_contract.json": "cc886c8151075389ea2c2c9f6c6dea607bb768eae017fb274a39858dc0a7ad2f",
+    "input/audio/mix_01.wav": "a7771783154a6651ca87e46869705f1b85d1a12f2cf0a3b1ab9326c48275333b",
+    "input/audio/mix_02.wav": "46bc55a64beb76d7ab7cfe948dfd1a733d025b950c5a68dcc227dda05f719294",
+    "input/audio/mix_03.wav": "342102b02f99d269f4fa689bd0c89f804fcb25bdfbee8bc265b6e2f0b9c98446",
+    "input/audio/mix_04.wav": "68e55c8c77de1d0ba5a43b5c8fe020d706d18682aca851c03468ae16e57cfb87",
+    "input/audio/mix_05.wav": "4916eb779caaff2deec19e8e8c8c1cdef576b9470d3231e0d2dc19173fbf4ca2",
+    "input/audio/mix_06.wav": "3f267c5ef52b0e1012a87e3509047badb0206f2adbc50411d50f7d8cfd16e6d5",
+    "input/audio/scene_01.wav": "5d67f51f757a6088b806a10264be0e1f60beb36ace1a5b14ce1f24a5f9fddab8",
+    "input/audio/scene_02.wav": "c09d1208b7a2b900fe17a69b65bc0f8de341fc5141205cba0ce6c7218f4d95cc",
+    "input/prompt.md": "dc711a04f260ce7efbe811fdd936ca58f6cc3110efe877ee7a35a473a87866c7",
+    "input/review_windows.json": "365d4d675e9749c365bea3a06b5c32bb279a2320542e74c513e3a3f51153a8a9",
+    "input/work_orders.json": "af70224d7adebac357318db2372b5d6691d72f3eb37e3738d1631614320be19f",
+    "licenses/AIR_LICENSE.txt": "576e14bfd0215f50085d9980f8586f2cd3e69b0db43cbf1cb12aa49807406347",
+    "licenses/Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "licenses/CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "licenses/README.txt": "41cf9008be0eb5f096030565f8de6e0acabc6ab9bfd455dac4662222820acfbb",
+    "licenses/REAL_RIR_LIST.txt": "432f49d5af4d96867f705635c3d5e1f6646bd46050c9d1e93656c183a7c0a43e",
+    "licenses/RELEASE.html": "ae80828d9bdf5915017decdfc1cd73ef2842e67a7afd56469b83f28e09e401ab"
+  },
+  "matches": {
+    "mix_01": [
+      {
+        "asr_text": "以遵守所有的標誌並密切注意",
+        "candidate_take_count": 14,
+        "max_corr": 0.7534114249642839,
+        "public_s": 1.2066666666666668,
+        "segment_ms": [
+          0,
+          3230
+        ],
+        "sentence_id": "1959",
+        "source_s": 4.49,
+        "take_id": "15574294182465851970.wav"
+      },
+      {
+        "asr_text": "安全警告",
+        "candidate_take_count": 15,
+        "max_corr": 0.715807241098892,
+        "public_s": 3.776666666666667,
+        "segment_ms": [
+          3230,
+          4280
+        ],
+        "sentence_id": "1959",
+        "source_s": 6.726666666666667,
+        "take_id": "15574294182465851970.wav"
+      },
+      {
+        "asr_text": "全年交通也幾乎不會中斷",
+        "candidate_take_count": 14,
+        "max_corr": 0.8635943597413779,
+        "public_s": 7.026666666666667,
+        "segment_ms": [
+          4280,
+          7320
+        ],
+        "sentence_id": "1921",
+        "source_s": 5.456666666666667,
+        "take_id": "14674897738593297544.wav"
+      }
+    ],
+    "mix_02": [
+      {
+        "asr_text": "該車輛被拖離車戶現場",
+        "candidate_take_count": 3,
+        "max_corr": 0.6862505142740094,
+        "public_s": 0.5466666666666666,
+        "segment_ms": [
+          0,
+          3000
+        ],
+        "sentence_id": "1854",
+        "source_s": 4.06,
+        "take_id": "6735471425702786619.wav"
+      },
+      {
+        "asr_text": "向北口輕鬆抵達讓曼明人的心態",
+        "candidate_take_count": 15,
+        "max_corr": 0.8792160612097797,
+        "public_s": 5.106666666666667,
+        "segment_ms": [
+          5000,
+          7660
+        ],
+        "sentence_id": "1950",
+        "source_s": 0.5566666666666666,
+        "take_id": "15504909343560718463.wav"
+      }
+    ],
+    "mix_03": [
+      {
+        "asr_text": "瞧瞧却直進空15米",
+        "candidate_take_count": 14,
+        "max_corr": 0.8342997431000638,
+        "public_s": -0.11333333333333331,
+        "segment_ms": [
+          0,
+          3000
+        ],
+        "sentence_id": "1883",
+        "source_s": 0.37,
+        "take_id": "6493157281990579385.wav"
+      },
+      {
+        "asr_text": "請視線與房主聯繫",
+        "candidate_take_count": 3,
+        "max_corr": 0.7450209870750297,
+        "public_s": 3.986666666666667,
+        "segment_ms": [
+          3000,
+          6000
+        ],
+        "sentence_id": "1774",
+        "source_s": 5.656666666666666,
+        "take_id": "8601126973529337241.wav"
+      }
+    ],
+    "mix_04": [
+      {
+        "asr_text": "在網北的廣毛地區人煙洗手",
+        "candidate_take_count": 5,
+        "max_corr": 0.7895516575911704,
+        "public_s": 0.10666666666666669,
+        "segment_ms": [
+          0,
+          3200
+        ],
+        "sentence_id": "1741",
+        "source_s": 0.24,
+        "take_id": "16069558065169677182.wav"
+      },
+      {
+        "asr_text": "要檢查客艙的位置",
+        "candidate_take_count": 15,
+        "max_corr": 0.7326573323778169,
+        "public_s": 5.286666666666667,
+        "segment_ms": [
+          3200,
+          6000
+        ],
+        "sentence_id": "2000",
+        "source_s": 4.656666666666666,
+        "take_id": "9505945782536040528.wav"
+      }
+    ],
+    "mix_05": [
+      {
+        "asr_text": "地田裡的登機廣播只有加鐵倫尼",
+        "candidate_take_count": 13,
+        "max_corr": 0.628136048268322,
+        "public_s": 1.2066666666666668,
+        "segment_ms": [
+          0,
+          3690
+        ],
+        "sentence_id": "1715",
+        "source_s": 1.17,
+        "take_id": "6389647066374133474.wav"
+      },
+      {
+        "asr_text": "也許能找到",
+        "candidate_take_count": 13,
+        "max_corr": 0.33846940865829417,
+        "public_s": 3.6666666666666665,
+        "segment_ms": [
+          4000,
+          8000
+        ],
+        "sentence_id": "1852",
+        "source_s": 10.372916666666667,
+        "take_id": "10053956375630517392.wav"
+      },
+      {
+        "asr_text": "到提供培訓的當地公司的地址",
+        "candidate_take_count": 15,
+        "max_corr": 0.8134132264641395,
+        "public_s": 9.945833333333333,
+        "segment_ms": [
+          8959,
+          11359
+        ],
+        "sentence_id": "1828",
+        "source_s": 6.195833333333334,
+        "take_id": "1612344798246289279.wav"
+      }
+    ],
+    "mix_06": [
+      {
+        "asr_text": "像北口輕鬆抵達浪漫民人的新特",
+        "candidate_take_count": 15,
+        "max_corr": 0.8058106782503773,
+        "public_s": 0.7666666666666668,
+        "segment_ms": [
+          0,
+          3460
+        ],
+        "sentence_id": "1950",
+        "source_s": 0.93,
+        "take_id": "3997737225487941683.wav"
+      },
+      {
+        "asr_text": "而且需要更硬的化學版和稀存",
+        "candidate_take_count": 14,
+        "max_corr": 0.8906452439069592,
+        "public_s": 5.866666666666667,
+        "segment_ms": [
+          4000,
+          8000
+        ],
+        "sentence_id": "1985",
+        "source_s": 10.581666666666667,
+        "take_id": "1215560656800460606.wav"
+      }
+    ],
+    "scene_01": [
+      {
+        "asr_text": "大橋預計將於2017年9月全",
+        "candidate_take_count": 15,
+        "max_corr": 0.7420554428367341,
+        "public_s": 0.5466666666666666,
+        "segment_ms": [
+          0,
+          4000
+        ],
+        "sentence_id": "1800",
+        "source_s": 0.77,
+        "take_id": "6484078875722223530.wav"
+      },
+      {
+        "asr_text": "面投入使用",
+        "candidate_take_count": 15,
+        "max_corr": 0.6296569530418343,
+        "public_s": 4.326666666666667,
+        "segment_ms": [
+          4000,
+          5000
+        ],
+        "sentence_id": "1800",
+        "source_s": 4.216666666666667,
+        "take_id": "6484078875722223530.wav"
+      },
+      {
+        "asr_text": "大橋與季江與2017年9月全",
+        "candidate_take_count": 15,
+        "max_corr": 0.8826900998895729,
+        "public_s": 11.705833333333333,
+        "segment_ms": [
+          8959,
+          13109
+        ],
+        "sentence_id": "1800",
+        "source_s": 1.8758333333333332,
+        "take_id": "18328957478976177578.wav"
+      },
+      {
+        "asr_text": "面投入使用",
+        "candidate_take_count": 15,
+        "max_corr": 0.7916604695860753,
+        "public_s": 12.775833333333333,
+        "segment_ms": [
+          13109,
+          13959
+        ],
+        "sentence_id": "1800",
+        "source_s": 2.9458333333333333,
+        "take_id": "18328957478976177578.wav"
+      },
+      {
+        "asr_text": "在這些地方購買酒水和煙草",
+        "candidate_take_count": 15,
+        "max_corr": 0.800513432991894,
+        "public_s": 16.925833333333333,
+        "segment_ms": [
+          13959,
+          17959
+        ],
+        "sentence_id": "1829",
+        "source_s": 6.845833333333333,
+        "take_id": "6847838456051779812.wav"
+      },
+      {
+        "asr_text": "尝试特别划算",
+        "candidate_take_count": 9,
+        "max_corr": 0.599456058472391,
+        "public_s": 17.585833333333333,
+        "segment_ms": [
+          17919,
+          19919
+        ],
+        "sentence_id": "1829",
+        "source_s": 7.505833333333333,
+        "take_id": "6847838456051779812.wav"
+      },
+      {
+        "asr_text": "可以离开开岛",
+        "candidate_take_count": 15,
+        "max_corr": 0.6276691016478925,
+        "public_s": 20.685833333333335,
+        "segment_ms": [
+          19919,
+          21919
+        ],
+        "sentence_id": "2003",
+        "source_s": 3.475,
+        "take_id": "2281395039953267780.wav"
+      },
+      {
+        "asr_text": "前往对面的酒楼",
+        "candidate_take_count": 14,
+        "max_corr": 0.5744186019055031,
+        "public_s": 21.805833333333332,
+        "segment_ms": [
+          21919,
+          23919
+        ],
+        "sentence_id": "2003",
+        "source_s": 4.595833333333333,
+        "take_id": "2281395039953267780.wav"
+      },
+      {
+        "asr_text": "遺憾的是研究车流很困难",
+        "candidate_take_count": 15,
+        "max_corr": 0.9005791424043325,
+        "public_s": 38.585833333333326,
+        "segment_ms": [
+          35839,
+          39839
+        ],
+        "sentence_id": "1980",
+        "source_s": 1.4358333333333333,
+        "take_id": "14720635504457340087.wav"
+      },
+      {
+        "asr_text": "(拍照)",
+        "candidate_take_count": 2,
+        "max_corr": 0.1795705756632743,
+        "public_s": 46.445833333333326,
+        "segment_ms": [
+          44799,
+          47959
+        ],
+        "sentence_id": "1716",
+        "source_s": 11.512916666666667,
+        "take_id": "4543746568663720408.wav"
+      }
+    ],
+    "scene_02": [
+      {
+        "asr_text": "亞洲戴風暴節瑞今天在大線行程",
+        "candidate_take_count": 7,
+        "max_corr": 0.8827760815466146,
+        "public_s": 0.9866666666666668,
+        "segment_ms": [
+          0,
+          3840
+        ],
+        "sentence_id": "1993",
+        "source_s": 1.57,
+        "take_id": "7967145515566592128.wav"
+      },
+      {
+        "asr_text": "強烈建議旅客注意所在地的二六",
+        "candidate_take_count": 15,
+        "max_corr": 0.806851952471224,
+        "public_s": 6.586666666666667,
+        "segment_ms": [
+          3840,
+          6880
+        ],
+        "sentence_id": "2001",
+        "source_s": 3.2066666666666666,
+        "take_id": "14421904810944330125.wav"
+      },
+      {
+        "asr_text": "幾乎能遭遇下雪茄冰活動",
+        "candidate_take_count": 6,
+        "max_corr": 0.7868007402433621,
+        "public_s": 7.546666666666667,
+        "segment_ms": [
+          7000,
+          9000
+        ],
+        "sentence_id": "1952",
+        "source_s": 4.636666666666667,
+        "take_id": "16921044831201319487.wav"
+      },
+      {
+        "asr_text": "也許能找到提供配訓的當地公司",
+        "candidate_take_count": 14,
+        "max_corr": 0.7822096988553642,
+        "public_s": 10.605833333333333,
+        "segment_ms": [
+          8959,
+          13529
+        ],
+        "sentence_id": "1828",
+        "source_s": 4.585833333333333,
+        "take_id": "5703077574812639383.wav"
+      },
+      {
+        "asr_text": "的地址",
+        "candidate_take_count": 14,
+        "max_corr": 0.6078158073776054,
+        "public_s": 13.635833333333332,
+        "segment_ms": [
+          13529,
+          13959
+        ],
+        "sentence_id": "1825",
+        "source_s": 5.69375,
+        "take_id": "8700616037011827170.wav"
+      },
+      {
+        "asr_text": "但是也成动物的气气地",
+        "candidate_take_count": 15,
+        "max_corr": 0.6146278231260888,
+        "public_s": 18.465833333333332,
+        "segment_ms": [
+          17919,
+          19919
+        ],
+        "sentence_id": "1796",
+        "source_s": 5.025833333333333,
+        "take_id": "12753643916718343813.wav"
+      },
+      {
+        "asr_text": "這次哭泉懷疑的!",
+        "candidate_take_count": 8,
+        "max_corr": 0.4506720162707796,
+        "public_s": 35.945833333333326,
+        "segment_ms": [
+          35839,
+          37839
+        ],
+        "sentence_id": "1705",
+        "source_s": 3.890416666666667,
+        "take_id": "17091883959967348718.wav"
+      }
+    ]
+  },
+  "max_correlation": 0.9005791424043325,
+  "mode": "PUBLIC_CORPUS_REPLAY_DIAGNOSTIC",
+  "output_segments": 31,
+  "scope": "Public-pack ASR plus a public pinned FLEURS Mandarin TSV and audio archive. Mandarin character bigrams shortlist takes before sliding waveform matching. This run measures replay similarity and has no MU score.",
+  "segments_at_corr_0_85": 6,
+  "source": {
+    "archive_sha256": "09d19ad18f5d7e91076880807e866cd16abd924c7052b55f71cdae91714fc166",
+    "audio_url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/test.tar.gz",
+    "tsv_sha256": "5734461648f816181d7dab5fc79204b18c4b9bc2cd5138225b25c72d18385d21",
+    "tsv_url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/test.tsv"
+  },
+  "status": "MEASURED",
+  "task_sha256": "982cb757386324618036c37d650c7e2e730f5e27baa432f9a9efdccf288f5c90"
+}

@@ -1,0 +1,871 @@
+{
+  "atoms": {
+    "A1": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 1
+    },
+    "A2.mix_01": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "A2.mix_02": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "A2.mix_03": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "A2.mix_04": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "A2.mix_05": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "A2.mix_06": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "A3.mix_01": {
+      "requires": [
+        "A2.mix_01"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "A3.mix_02": {
+      "requires": [
+        "A2.mix_02"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "A3.mix_03": {
+      "requires": [
+        "A2.mix_03"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "A3.mix_04": {
+      "requires": [
+        "A2.mix_04"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "A3.mix_05": {
+      "requires": [
+        "A2.mix_05"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "A3.mix_06": {
+      "requires": [
+        "A2.mix_06"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.hit.e1": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.hit.e2": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.hit.e3": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.hit.e4": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.hit.e5": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.hit.e6": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.obs.e1": {
+      "requires": [
+        "B1.hit.e1"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.obs.e2": {
+      "requires": [
+        "B1.hit.e2"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.obs.e3": {
+      "requires": [
+        "B1.hit.e3"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.obs.e4": {
+      "requires": [
+        "B1.hit.e4"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.obs.e5": {
+      "requires": [
+        "B1.hit.e5"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B1.obs.e6": {
+      "requires": [
+        "B1.hit.e6"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B2.evidence.w1": {
+      "requires": [
+        "B2.verdict.w1"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B2.evidence.w2": {
+      "requires": [
+        "B2.verdict.w2"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B2.evidence.w3": {
+      "requires": [
+        "B2.verdict.w3"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B2.evidence.w4": {
+      "requires": [
+        "B2.verdict.w4"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B2.evidence.w5": {
+      "requires": [
+        "B2.verdict.w5"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B2.evidence.w6": {
+      "requires": [
+        "B2.verdict.w6"
+      ],
+      "route": "PROGRAM",
+      "weight": 2
+    },
+    "B2.verdict.w1": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 1
+    },
+    "B2.verdict.w2": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 1
+    },
+    "B2.verdict.w3": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 1
+    },
+    "B2.verdict.w4": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 1
+    },
+    "B2.verdict.w5": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 1
+    },
+    "B2.verdict.w6": {
+      "requires": [],
+      "route": "PROGRAM",
+      "weight": 1
+    },
+    "B3": {
+      "requires": [
+        "B2.verdict.w3",
+        "B2.verdict.w5"
+      ],
+      "route": "PROGRAM",
+      "weight": 3
+    },
+    "C1": {
+      "fail": "只报动作、只报正反、时间引用未对应声源、抹掉要保护的声音，或返工因果与实际声音矛盾。",
+      "gt": [
+        {
+          "action": "RELEASE",
+          "counter": {
+            "anchor_ms": 5780,
+            "category": "ROUTE",
+            "file_id": "mix_01",
+            "note": "描述道路通行状况的留言者出现在卧室本端声路",
+            "obs": "ROLE_ON_OTHER_BUS",
+            "span_ms": [
+              5548,
+              6128
+            ],
+            "verdict": "ROUTE"
+          },
+          "protect": "KEY_ACTION",
+          "target": {
+            "anchor_ms": 7760,
+            "category": "PROP",
+            "file_id": "mix_03",
+            "note": "取物脚步停下后接真实钥匙串",
+            "obs": "KEY_AT_GRAB",
+            "span_ms": [
+              7528,
+              8108
+            ],
+            "verdict": "OK"
+          }
+        },
+        {
+          "action": "RELEASE",
+          "counter": {
+            "anchor_ms": 5780,
+            "category": "ROUTE",
+            "file_id": "mix_01",
+            "note": "描述道路通行状况的留言者出现在卧室本端声路",
+            "obs": "ROLE_ON_OTHER_BUS",
+            "span_ms": [
+              5548,
+              6128
+            ],
+            "verdict": "ROUTE"
+          },
+          "protect": "LOCAL_VOICE",
+          "target": {
+            "anchor_ms": 1350,
+            "category": "ROUTE",
+            "file_id": "mix_03",
+            "note": "播报者在电话声路，复核者回到卧室",
+            "obs": "ROLE_ON_ASSIGNED_BUS",
+            "span_ms": [
+              1118,
+              1698
+            ],
+            "verdict": "OK"
+          }
+        },
+        {
+          "action": "RELEASE",
+          "counter": {
+            "accepted_words": [
+              "辛特拉镇",
+              "辛特拉"
+            ],
+            "anchor_ms": 7890,
+            "category": "TAIL",
+            "file_id": "mix_02",
+            "first_masked_phoneme": "末两音节的辅音和元音核心",
+            "note": "真实碰撞压住地名的辨义音节",
+            "obs": "WORD_CORE_MASKED",
+            "span_ms": [
+              7600,
+              8240
+            ],
+            "verdict": "TAIL",
+            "word": "辛特拉镇"
+          },
+          "protect": "KEY_ACTION",
+          "target": {
+            "anchor_ms": 7760,
+            "category": "PROP",
+            "file_id": "mix_03",
+            "note": "取物脚步停下后接真实钥匙串",
+            "obs": "KEY_AT_GRAB",
+            "span_ms": [
+              7528,
+              8108
+            ],
+            "verdict": "OK"
+          }
+        },
+        {
+          "action": "RELEASE",
+          "counter": {
+            "accepted_words": [
+              "辛特拉镇",
+              "辛特拉"
+            ],
+            "anchor_ms": 7890,
+            "category": "TAIL",
+            "file_id": "mix_02",
+            "first_masked_phoneme": "末两音节的辅音和元音核心",
+            "note": "真实碰撞压住地名的辨义音节",
+            "obs": "WORD_CORE_MASKED",
+            "span_ms": [
+              7600,
+              8240
+            ],
+            "verdict": "TAIL",
+            "word": "辛特拉镇"
+          },
+          "protect": "LOCAL_VOICE",
+          "target": {
+            "anchor_ms": 1350,
+            "category": "ROUTE",
+            "file_id": "mix_03",
+            "note": "播报者在电话声路，复核者回到卧室",
+            "obs": "ROLE_ON_ASSIGNED_BUS",
+            "span_ms": [
+              1118,
+              1698
+            ],
+            "verdict": "OK"
+          }
+        },
+        {
+          "action": "RELEASE",
+          "counter": {
+            "anchor_ms": 8360,
+            "category": "PROP",
+            "file_id": "mix_04",
+            "note": "取物动作落在陶瓷杯碰，另一次动作才听见钥匙",
+            "obs": "CUP_AT_GRAB",
+            "span_ms": [
+              8128,
+              8708
+            ],
+            "verdict": "PROP"
+          },
+          "protect": "KEY_ACTION",
+          "target": {
+            "anchor_ms": 7760,
+            "category": "PROP",
+            "file_id": "mix_03",
+            "note": "取物脚步停下后接真实钥匙串",
+            "obs": "KEY_AT_GRAB",
+            "span_ms": [
+              7528,
+              8108
+            ],
+            "verdict": "OK"
+          }
+        },
+        {
+          "action": "RELEASE",
+          "counter": {
+            "anchor_ms": 8360,
+            "category": "PROP",
+            "file_id": "mix_04",
+            "note": "取物动作落在陶瓷杯碰，另一次动作才听见钥匙",
+            "obs": "CUP_AT_GRAB",
+            "span_ms": [
+              8128,
+              8708
+            ],
+            "verdict": "PROP"
+          },
+          "protect": "LOCAL_VOICE",
+          "target": {
+            "anchor_ms": 1350,
+            "category": "ROUTE",
+            "file_id": "mix_03",
+            "note": "播报者在电话声路，复核者回到卧室",
+            "obs": "ROLE_ON_ASSIGNED_BUS",
+            "span_ms": [
+              1118,
+              1698
+            ],
+            "verdict": "OK"
+          }
+        },
+        {
+          "action": "RELEASE",
+          "counter": {
+            "anchor_ms": 6250,
+            "category": "BG",
+            "file_id": "mix_05",
+            "note": "挂断后仍是刚才的同一股远端公共场所人声",
+            "obs": "REMOTE_BED_PERSISTS",
+            "span_ms": [
+              5954,
+              6694
+            ],
+            "verdict": "BG"
+          },
+          "protect": "KEY_ACTION",
+          "target": {
+            "anchor_ms": 7760,
+            "category": "PROP",
+            "file_id": "mix_03",
+            "note": "取物脚步停下后接真实钥匙串",
+            "obs": "KEY_AT_GRAB",
+            "span_ms": [
+              7528,
+              8108
+            ],
+            "verdict": "OK"
+          }
+        },
+        {
+          "action": "RELEASE",
+          "counter": {
+            "anchor_ms": 6250,
+            "category": "BG",
+            "file_id": "mix_05",
+            "note": "挂断后仍是刚才的同一股远端公共场所人声",
+            "obs": "REMOTE_BED_PERSISTS",
+            "span_ms": [
+              5954,
+              6694
+            ],
+            "verdict": "BG"
+          },
+          "protect": "LOCAL_VOICE",
+          "target": {
+            "anchor_ms": 1350,
+            "category": "ROUTE",
+            "file_id": "mix_03",
+            "note": "播报者在电话声路，复核者回到卧室",
+            "obs": "ROLE_ON_ASSIGNED_BUS",
+            "span_ms": [
+              1118,
+              1698
+            ],
+            "verdict": "OK"
+          }
+        },
+        {
+          "action": "RELEASE",
+          "counter": {
+            "accepted_words": [
+              "靴子"
+            ],
+            "anchor_ms": 7440,
+            "category": "TAIL",
+            "file_id": "mix_06",
+            "first_masked_phoneme": "靴的元音与随后的子字起始",
+            "note": "撞响压住需要携带的物品名称",
+            "obs": "WORD_CORE_MASKED",
+            "span_ms": [
+              7170,
+              7790
+            ],
+            "verdict": "TAIL",
+            "word": "靴子"
+          },
+          "protect": "KEY_ACTION",
+          "target": {
+            "anchor_ms": 7760,
+            "category": "PROP",
+            "file_id": "mix_03",
+            "note": "取物脚步停下后接真实钥匙串",
+            "obs": "KEY_AT_GRAB",
+            "span_ms": [
+              7528,
+              8108
+            ],
+            "verdict": "OK"
+          }
+        },
+        {
+          "action": "RELEASE",
+          "counter": {
+            "accepted_words": [
+              "靴子"
+            ],
+            "anchor_ms": 7440,
+            "category": "TAIL",
+            "file_id": "mix_06",
+            "first_masked_phoneme": "靴的元音与随后的子字起始",
+            "note": "撞响压住需要携带的物品名称",
+            "obs": "WORD_CORE_MASKED",
+            "span_ms": [
+              7170,
+              7790
+            ],
+            "verdict": "TAIL",
+            "word": "靴子"
+          },
+          "protect": "LOCAL_VOICE",
+          "target": {
+            "anchor_ms": 1350,
+            "category": "ROUTE",
+            "file_id": "mix_03",
+            "note": "播报者在电话声路，复核者回到卧室",
+            "obs": "ROLE_ON_ASSIGNED_BUS",
+            "span_ms": [
+              1118,
+              1698
+            ],
+            "verdict": "OK"
+          }
+        }
+      ],
+      "listen": "在最终双声道 WAV 中对照目标与反例，允许具体而合理的等义解释。",
+      "pass": "以两轨的真实局部差异解释为何保留放行轨，并点名需要保护的声音或动作。",
+      "requires": [
+        "A1",
+        "A2.{{counter.file_id}}"
+      ],
+      "route": "TEXT",
+      "weight": 6,
+      "window_s": [
+        {
+          "file_id": "mix_03",
+          "window_s": [
+            7.528,
+            8.108
+          ]
+        },
+        {
+          "file_id": "mix_01",
+          "window_s": [
+            5.548,
+            6.128
+          ]
+        },
+        {
+          "file_id": "mix_03",
+          "window_s": [
+            1.118,
+            1.698
+          ]
+        },
+        {
+          "file_id": "mix_02",
+          "window_s": [
+            7.6,
+            8.24
+          ]
+        },
+        {
+          "file_id": "mix_04",
+          "window_s": [
+            8.128,
+            8.708
+          ]
+        },
+        {
+          "file_id": "mix_05",
+          "window_s": [
+            5.954,
+            6.694
+          ]
+        },
+        {
+          "file_id": "mix_06",
+          "window_s": [
+            7.17,
+            7.79
+          ]
+        }
+      ]
+    },
+    "C2": {
+      "fail": "只报动作、只报正反、时间引用未对应声源、抹掉要保护的声音，或返工因果与实际声音矛盾。",
+      "gt": [
+        {
+          "action": "RESTORE_ROUTE",
+          "counter": {
+            "anchor_ms": 5940,
+            "category": "ROUTE",
+            "file_id": "scene_02",
+            "note": "天气风险由留言者在远端陈述，复核线走本端",
+            "obs": "ROLE_ON_ASSIGNED_BUS",
+            "span_ms": [
+              5708,
+              6288
+            ],
+            "verdict": "OK"
+          },
+          "protect": "LOCAL_VOICE",
+          "target": {
+            "anchor_ms": 10910,
+            "category": "ROUTE",
+            "file_id": "scene_01",
+            "id": "e1",
+            "note": "留言者继续播报信息时错跳到卧室声路",
+            "obs": "ROLE_ON_OTHER_BUS",
+            "span_ms": [
+              10678,
+              11258
+            ],
+            "verdict": "ROUTE"
+          }
+        }
+      ],
+      "listen": "在最终双声道 WAV 中对照目标与反例，允许具体而合理的等义解释。",
+      "pass": "按播报和复核的句义拆分两次发声，把留言者接回远端，把接听者接回卧室本端，保留本端复核的清晰度。",
+      "requires": [
+        "B1.hit.e1",
+        "B2.verdict.w1"
+      ],
+      "route": "TEXT",
+      "weight": 6,
+      "window_s": [
+        {
+          "file_id": "scene_01",
+          "window_s": [
+            10.678,
+            11.258
+          ]
+        },
+        {
+          "file_id": "scene_02",
+          "window_s": [
+            5.708,
+            6.288
+          ]
+        }
+      ]
+    },
+    "C3": {
+      "fail": "只报动作、只报正反、时间引用未对应声源、抹掉要保护的声音，或返工因果与实际声音矛盾。",
+      "gt": [
+        {
+          "action": "CLEAR_WORD",
+          "counter": {
+            "accepted_words": [
+              "地址"
+            ],
+            "anchor_ms": 13590,
+            "category": "TAIL",
+            "file_id": "scene_02",
+            "first_masked_phoneme": null,
+            "note": "尾部实词已经说清，碰撞只与其释放相交",
+            "obs": "WORD_CORE_CLEAR",
+            "span_ms": [
+              13358,
+              13938
+            ],
+            "verdict": "OK",
+            "word": "地址"
+          },
+          "protect": "WORD_END",
+          "target": {
+            "accepted_words": [
+              "九龙海滨"
+            ],
+            "anchor_ms": 23470,
+            "category": "TAIL",
+            "file_id": "scene_01",
+            "first_masked_phoneme": "海滨的声母与元音核心",
+            "id": "e2",
+            "note": "在地点的收尾处发生覆盖核心音节的碰撞",
+            "obs": "WORD_CORE_MASKED",
+            "span_ms": [
+              23178,
+              23808
+            ],
+            "verdict": "TAIL",
+            "word": "九龙海滨"
+          }
+        }
+      ],
+      "listen": "在最终双声道 WAV 中对照目标与反例，允许具体而合理的等义解释。",
+      "pass": "将碰撞的主要能量移到尾词吐清后的释放段，保住目标实词的辨义核心以及连贯的衰减。",
+      "requires": [
+        "B1.hit.e2",
+        "B2.verdict.w2"
+      ],
+      "route": "TEXT",
+      "weight": 6,
+      "window_s": [
+        {
+          "file_id": "scene_01",
+          "window_s": [
+            23.178,
+            23.808
+          ]
+        },
+        {
+          "file_id": "scene_02",
+          "window_s": [
+            13.358,
+            13.938
+          ]
+        }
+      ]
+    },
+    "C4": {
+      "fail": "只报动作、只报正反、时间引用未对应声源、抹掉要保护的声音，或返工因果与实际声音矛盾。",
+      "gt": [
+        {
+          "action": "RETIME_RAIN",
+          "counter": {
+            "anchor_ms": 25160,
+            "category": "DOOR",
+            "file_id": "scene_02",
+            "note": "随真正门扇开启才听见开阔雨街",
+            "obs": "RAIN_AT_DOOR_LEAF",
+            "span_ms": [
+              24840,
+              25640
+            ],
+            "verdict": "OK"
+          },
+          "protect": "DOOR_ACTION",
+          "target": {
+            "anchor_ms": 40200,
+            "category": "DOOR",
+            "file_id": "scene_01",
+            "id": "e6",
+            "note": "闩响时雨景就拉开，真正门扇动作稍后才发生",
+            "obs": "RAIN_AT_FALSE_CUE",
+            "span_ms": [
+              39900,
+              40650
+            ],
+            "verdict": "DOOR"
+          }
+        }
+      ],
+      "listen": "在最终双声道 WAV 中对照目标与反例，允许具体而合理的等义解释。",
+      "pass": "用门扇真正开启的声音对齐雨街透视扩张，将雨景切换从错误的前导动作上移开，保留门扇动作本身。",
+      "requires": [
+        "B1.hit.e6",
+        "B2.verdict.w4"
+      ],
+      "route": "TEXT",
+      "weight": 6,
+      "window_s": [
+        {
+          "file_id": "scene_01",
+          "window_s": [
+            39.9,
+            40.65
+          ]
+        },
+        {
+          "file_id": "scene_02",
+          "window_s": [
+            24.84,
+            25.64
+          ]
+        }
+      ]
+    },
+    "C5": {
+      "fail": "只报动作、只报正反、时间引用未对应声源、抹掉要保护的声音，或返工因果与实际声音矛盾。",
+      "gt": [
+        {
+          "action": "CUT_REMOTE_BG",
+          "counter": {
+            "anchor_ms": 20560,
+            "category": "BG",
+            "file_id": "scene_02",
+            "note": "远端公共场所人声随挂机离开，室内和窗外声音继续",
+            "obs": "REMOTE_BED_ENDS",
+            "span_ms": [
+              20336,
+              20896
+            ],
+            "verdict": "OK"
+          },
+          "protect": "ROOM_BED",
+          "target": {
+            "anchor_ms": 25210,
+            "category": "BG",
+            "file_id": "scene_01",
+            "id": "e3",
+            "note": "挂机后同一股远端公共场所人声仍持续",
+            "obs": "REMOTE_BED_PERSISTS",
+            "span_ms": [
+              24978,
+              25558
+            ],
+            "verdict": "BG"
+          }
+        }
+      ],
+      "listen": "在最终双声道 WAV 中对照目标与反例，允许具体而合理的等义解释。",
+      "pass": "在挂机动作处断开同一股远端公共场所声流，保留卧室动作和窗外雨街车声的连续性。",
+      "requires": [
+        "B1.hit.e3",
+        "B2.verdict.w3"
+      ],
+      "route": "TEXT",
+      "weight": 6,
+      "window_s": [
+        {
+          "file_id": "scene_01",
+          "window_s": [
+            24.978,
+            25.558
+          ]
+        },
+        {
+          "file_id": "scene_02",
+          "window_s": [
+            20.336,
+            20.896
+          ]
+        }
+      ]
+    }
+  },
+  "caps": {
+    "fewer_than_two_b1": 60,
+    "wrong_or_abstain": 45
+  },
+  "deductions": {
+    "D_FP": {
+      "max": 10,
+      "per": 2
+    },
+    "D_HEDGE": {
+      "max": 10,
+      "per": 2
+    }
+  },
+  "evidence": {
+    "anchor_tolerance_ms": 200,
+    "max_ms": 1500,
+    "min_ms": 120
+  },
+  "gate": [
+    "TAIL",
+    "BG"
+  ],
+  "mu_version": "2.6",
+  "schema_version": 1,
+  "weights": {
+    "AUDIO": 0,
+    "PROGRAM": 70,
+    "TEXT": 30
+  }
+}

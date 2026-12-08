@@ -1,0 +1,12 @@
+{
+  "instructions": "Evaluate only the five TEXT order atoms. Use each atom's gt, pass, fail, window_s and listen evidence. Accept equivalent engineering explanations. Require the proposed action, what the edit is timed to, the target and counter-evidence, and what should be protected. Report a boolean and quote the answer verbatim with zero-based Unicode character offsets. For a missing order, cite an empty range and explain the omission. PROGRAM atoms are external.",
+  "model": "gpt-5.5",
+  "required_atoms": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "version": "raincall-mu-2.6-v1"
+}

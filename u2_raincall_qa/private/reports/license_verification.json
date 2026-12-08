@@ -1,0 +1,51 @@
+{
+  "corpora": {
+    "FLEURS": 88,
+    "FSD50K.dev": 2,
+    "FSD50K.eval": 54,
+    "Freesound": 21,
+    "OpenSLR SLR28": 4,
+    "Wikimedia Commons": 8
+  },
+  "coverage_status": "PASS",
+  "failures": {},
+  "licenses": {
+    "Apache-2.0": 4,
+    "CC-BY-4.0": 88,
+    "CC0-1.0": 85
+  },
+  "missing_slots": {},
+  "slot_counts": {
+    "busy": 2,
+    "ceramic_decoy": 1,
+    "clatter": 4,
+    "clock": 3,
+    "connection": 2,
+    "counterfactual_rain_bed": 21,
+    "crowd": 6,
+    "cup": 4,
+    "device_beep": 1,
+    "dialogue": 88,
+    "disconnect": 2,
+    "door": 3,
+    "glass_contact": 1,
+    "heart": 3,
+    "keys": 3,
+    "latch": 2,
+    "metal_decoy": 3,
+    "music": 2,
+    "near_mono_street_ambience": 1,
+    "rain_bed": 3,
+    "rir": 4,
+    "steps": 3,
+    "street_ambience": 1,
+    "thunder": 3,
+    "traffic": 3,
+    "traffic_engine": 4,
+    "vibration": 2,
+    "wet_steps": 3
+  },
+  "status": "PASS",
+  "total": 177,
+  "verified": 177
+}

@@ -1,0 +1,87 @@
+{
+  "files": [
+    {
+      "ambiguity": "",
+      "dialogue_intelligibility": "",
+      "distortion": "",
+      "file_id": "mix_01",
+      "findings": [],
+      "listened": false,
+      "verdict": "REVIEW_REQUIRED",
+      "wav_sha256": "a7771783154a6651ca87e46869705f1b85d1a12f2cf0a3b1ab9326c48275333b"
+    },
+    {
+      "ambiguity": "",
+      "dialogue_intelligibility": "",
+      "distortion": "",
+      "file_id": "mix_02",
+      "findings": [],
+      "listened": false,
+      "verdict": "REVIEW_REQUIRED",
+      "wav_sha256": "46bc55a64beb76d7ab7cfe948dfd1a733d025b950c5a68dcc227dda05f719294"
+    },
+    {
+      "ambiguity": "",
+      "dialogue_intelligibility": "",
+      "distortion": "",
+      "file_id": "mix_03",
+      "findings": [],
+      "listened": false,
+      "verdict": "REVIEW_REQUIRED",
+      "wav_sha256": "342102b02f99d269f4fa689bd0c89f804fcb25bdfbee8bc265b6e2f0b9c98446"
+    },
+    {
+      "ambiguity": "",
+      "dialogue_intelligibility": "",
+      "distortion": "",
+      "file_id": "mix_04",
+      "findings": [],
+      "listened": false,
+      "verdict": "REVIEW_REQUIRED",
+      "wav_sha256": "68e55c8c77de1d0ba5a43b5c8fe020d706d18682aca851c03468ae16e57cfb87"
+    },
+    {
+      "ambiguity": "",
+      "dialogue_intelligibility": "",
+      "distortion": "",
+      "file_id": "mix_05",
+      "findings": [],
+      "listened": false,
+      "verdict": "REVIEW_REQUIRED",
+      "wav_sha256": "4916eb779caaff2deec19e8e8c8c1cdef576b9470d3231e0d2dc19173fbf4ca2"
+    },
+    {
+      "ambiguity": "",
+      "dialogue_intelligibility": "",
+      "distortion": "",
+      "file_id": "mix_06",
+      "findings": [],
+      "listened": false,
+      "verdict": "REVIEW_REQUIRED",
+      "wav_sha256": "3f267c5ef52b0e1012a87e3509047badb0206f2adbc50411d50f7d8cfd16e6d5"
+    },
+    {
+      "ambiguity": "",
+      "dialogue_intelligibility": "",
+      "distortion": "",
+      "file_id": "scene_01",
+      "findings": [],
+      "listened": false,
+      "verdict": "REVIEW_REQUIRED",
+      "wav_sha256": "5d67f51f757a6088b806a10264be0e1f60beb36ace1a5b14ce1f24a5f9fddab8"
+    },
+    {
+      "ambiguity": "",
+      "dialogue_intelligibility": "",
+      "distortion": "",
+      "file_id": "scene_02",
+      "findings": [],
+      "listened": false,
+      "verdict": "REVIEW_REQUIRED",
+      "wav_sha256": "c09d1208b7a2b900fe17a69b65bc0f8de341fc5141205cba0ce6c7218f4d95cc"
+    }
+  ],
+  "reviewer_id": "",
+  "schema_version": 1,
+  "task_sha256": "982cb757386324618036c37d650c7e2e730f5e27baa432f9a9efdccf288f5c90"
+}

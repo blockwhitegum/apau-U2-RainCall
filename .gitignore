@@ -1,0 +1,29 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Large downloaded open-dataset caches and full binary bundles (reproducible via CLI)
+staging_raincall/
+dist/*
+!dist/release_status.json
+work/*
+!work/final_listening.json
+!work/license_verification.json
+!work/source_review.md
+!work/public_fleurs_replay.json
+!work/rebuild/
+work/rebuild/*
+!work/rebuild/verify_rebuild.json
+!work/redteam_sim/
+work/redteam_sim/*
+!work/redteam_sim/attack_report.json
+!work/positive_controls/
+work/positive_controls/*
+!work/positive_controls/attack_controls_report.json

@@ -1,0 +1,48 @@
+{
+  "file_id": "scene_02",
+  "schema_version": 1,
+  "windows": [
+    {
+      "span_ms": [
+        2000,
+        7000
+      ],
+      "window_id": "w1"
+    },
+    {
+      "span_ms": [
+        9000,
+        14000
+      ],
+      "window_id": "w2"
+    },
+    {
+      "span_ms": [
+        16000,
+        21000
+      ],
+      "window_id": "w3"
+    },
+    {
+      "span_ms": [
+        23000,
+        28000
+      ],
+      "window_id": "w4"
+    },
+    {
+      "span_ms": [
+        30000,
+        35000
+      ],
+      "window_id": "w5"
+    },
+    {
+      "span_ms": [
+        36000,
+        41000
+      ],
+      "window_id": "w6"
+    }
+  ]
+}

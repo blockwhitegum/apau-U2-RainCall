@@ -1,0 +1,475 @@
+{
+  "actions": [
+    "RELEASE",
+    "REPLACE_PROP",
+    "RESTORE_ROUTE",
+    "CLEAR_WORD",
+    "RETIME_RAIN",
+    "RESTORE_PAUSE",
+    "CUT_REMOTE_BG"
+  ],
+  "evidence_ms": {
+    "interval": "left_closed_right_open",
+    "maximum_width": 1500,
+    "minimum_width": 120,
+    "origin": "file_start"
+  },
+  "file_ids": [
+    "mix_01",
+    "mix_02",
+    "mix_03",
+    "mix_04",
+    "mix_05",
+    "mix_06",
+    "scene_01",
+    "scene_02"
+  ],
+  "observations": {
+    "BG": [
+      "REMOTE_BED_ENDS",
+      "REMOTE_BED_PERSISTS"
+    ],
+    "DOOR": [
+      "RAIN_AT_DOOR_LEAF",
+      "RAIN_AT_FALSE_CUE"
+    ],
+    "PAUSE": [
+      "CLOCK_IN_HOLD",
+      "HEART_IN_HOLD"
+    ],
+    "PROP": [
+      "KEY_AT_GRAB",
+      "CUP_AT_GRAB"
+    ],
+    "ROUTE": [
+      "ROLE_ON_ASSIGNED_BUS",
+      "ROLE_ON_OTHER_BUS"
+    ],
+    "TAIL": [
+      "WORD_CORE_CLEAR",
+      "WORD_CORE_MASKED"
+    ]
+  },
+  "order_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "protect": [
+    "LOCAL_VOICE",
+    "REMOTE_VOICE",
+    "WORD_END",
+    "ROOM_BED",
+    "STREET_BED",
+    "DOOR_ACTION",
+    "CLOCK",
+    "HEARTBEAT",
+    "KEY_ACTION"
+  ],
+  "schema": {
+    "$defs": {
+      "evidence": {
+        "additionalProperties": false,
+        "properties": {
+          "file_id": {
+            "enum": [
+              "mix_01",
+              "mix_02",
+              "mix_03",
+              "mix_04",
+              "mix_05",
+              "mix_06",
+              "scene_01",
+              "scene_02"
+            ],
+            "type": "string"
+          },
+          "obs": {
+            "enum": [
+              "KEY_AT_GRAB",
+              "CUP_AT_GRAB",
+              "ROLE_ON_ASSIGNED_BUS",
+              "ROLE_ON_OTHER_BUS",
+              "WORD_CORE_CLEAR",
+              "WORD_CORE_MASKED",
+              "RAIN_AT_DOOR_LEAF",
+              "RAIN_AT_FALSE_CUE",
+              "CLOCK_IN_HOLD",
+              "HEART_IN_HOLD",
+              "REMOTE_BED_ENDS",
+              "REMOTE_BED_PERSISTS"
+            ],
+            "type": "string"
+          },
+          "span_ms": {
+            "items": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array"
+          }
+        },
+        "required": [
+          "file_id",
+          "span_ms",
+          "obs"
+        ],
+        "type": "object"
+      }
+    },
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "additionalProperties": false,
+    "properties": {
+      "part_a": {
+        "additionalProperties": false,
+        "properties": {
+          "assessments": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "evidence": {
+                  "$ref": "#/$defs/evidence"
+                },
+                "mix_id": {
+                  "enum": [
+                    "mix_01",
+                    "mix_02",
+                    "mix_03",
+                    "mix_04",
+                    "mix_05",
+                    "mix_06"
+                  ],
+                  "type": "string"
+                },
+                "obs": {
+                  "enum": [
+                    "KEY_AT_GRAB",
+                    "CUP_AT_GRAB",
+                    "ROLE_ON_ASSIGNED_BUS",
+                    "ROLE_ON_OTHER_BUS",
+                    "WORD_CORE_CLEAR",
+                    "WORD_CORE_MASKED",
+                    "RAIN_AT_DOOR_LEAF",
+                    "RAIN_AT_FALSE_CUE",
+                    "CLOCK_IN_HOLD",
+                    "HEART_IN_HOLD",
+                    "REMOTE_BED_ENDS",
+                    "REMOTE_BED_PERSISTS"
+                  ],
+                  "type": "string"
+                },
+                "verdict": {
+                  "enum": [
+                    "OK",
+                    "PROP",
+                    "ROUTE",
+                    "TAIL",
+                    "DOOR",
+                    "PAUSE",
+                    "BG"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "mix_id",
+                "verdict",
+                "obs",
+                "evidence"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "selected_mix": {
+            "anyOf": [
+              {
+                "enum": [
+                  "mix_01",
+                  "mix_02",
+                  "mix_03",
+                  "mix_04",
+                  "mix_05",
+                  "mix_06"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "selected_mix",
+          "assessments"
+        ],
+        "type": "object"
+      },
+      "part_b": {
+        "additionalProperties": false,
+        "properties": {
+          "compare": {
+            "additionalProperties": false,
+            "properties": {
+              "keep_window_id": {
+                "enum": [
+                  "w1",
+                  "w2",
+                  "w3",
+                  "w4",
+                  "w5",
+                  "w6"
+                ],
+                "type": "string"
+              },
+              "left_window_id": {
+                "enum": [
+                  "w1",
+                  "w2",
+                  "w3",
+                  "w4",
+                  "w5",
+                  "w6"
+                ],
+                "type": "string"
+              },
+              "right_window_id": {
+                "enum": [
+                  "w1",
+                  "w2",
+                  "w3",
+                  "w4",
+                  "w5",
+                  "w6"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "left_window_id",
+              "right_window_id",
+              "keep_window_id"
+            ],
+            "type": "object"
+          },
+          "events": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "event_id": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "evidence": {
+                  "$ref": "#/$defs/evidence"
+                },
+                "obs": {
+                  "enum": [
+                    "KEY_AT_GRAB",
+                    "CUP_AT_GRAB",
+                    "ROLE_ON_ASSIGNED_BUS",
+                    "ROLE_ON_OTHER_BUS",
+                    "WORD_CORE_CLEAR",
+                    "WORD_CORE_MASKED",
+                    "RAIN_AT_DOOR_LEAF",
+                    "RAIN_AT_FALSE_CUE",
+                    "CLOCK_IN_HOLD",
+                    "HEART_IN_HOLD",
+                    "REMOTE_BED_ENDS",
+                    "REMOTE_BED_PERSISTS"
+                  ],
+                  "type": "string"
+                },
+                "verdict": {
+                  "enum": [
+                    "OK",
+                    "PROP",
+                    "ROUTE",
+                    "TAIL",
+                    "DOOR",
+                    "PAUSE",
+                    "BG"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "event_id",
+                "verdict",
+                "obs",
+                "evidence"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "windows": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "evidence": {
+                  "$ref": "#/$defs/evidence"
+                },
+                "obs": {
+                  "enum": [
+                    "KEY_AT_GRAB",
+                    "CUP_AT_GRAB",
+                    "ROLE_ON_ASSIGNED_BUS",
+                    "ROLE_ON_OTHER_BUS",
+                    "WORD_CORE_CLEAR",
+                    "WORD_CORE_MASKED",
+                    "RAIN_AT_DOOR_LEAF",
+                    "RAIN_AT_FALSE_CUE",
+                    "CLOCK_IN_HOLD",
+                    "HEART_IN_HOLD",
+                    "REMOTE_BED_ENDS",
+                    "REMOTE_BED_PERSISTS"
+                  ],
+                  "type": "string"
+                },
+                "verdict": {
+                  "enum": [
+                    "OK",
+                    "PROP",
+                    "ROUTE",
+                    "TAIL",
+                    "DOOR",
+                    "PAUSE",
+                    "BG"
+                  ],
+                  "type": "string"
+                },
+                "window_id": {
+                  "enum": [
+                    "w1",
+                    "w2",
+                    "w3",
+                    "w4",
+                    "w5",
+                    "w6"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "window_id",
+                "verdict",
+                "obs",
+                "evidence"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "events",
+          "windows",
+          "compare"
+        ],
+        "type": "object"
+      },
+      "part_c": {
+        "additionalProperties": false,
+        "properties": {
+          "orders": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "enum": [
+                    "RELEASE",
+                    "REPLACE_PROP",
+                    "RESTORE_ROUTE",
+                    "CLEAR_WORD",
+                    "RETIME_RAIN",
+                    "RESTORE_PAUSE",
+                    "CUT_REMOTE_BG"
+                  ],
+                  "type": "string"
+                },
+                "counter": {
+                  "$ref": "#/$defs/evidence"
+                },
+                "order_id": {
+                  "enum": [
+                    "C1",
+                    "C2",
+                    "C3",
+                    "C4",
+                    "C5"
+                  ],
+                  "type": "string"
+                },
+                "protect": {
+                  "enum": [
+                    "LOCAL_VOICE",
+                    "REMOTE_VOICE",
+                    "WORD_END",
+                    "ROOM_BED",
+                    "STREET_BED",
+                    "DOOR_ACTION",
+                    "CLOCK",
+                    "HEARTBEAT",
+                    "KEY_ACTION"
+                  ],
+                  "type": "string"
+                },
+                "reason": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "target": {
+                  "$ref": "#/$defs/evidence"
+                }
+              },
+              "required": [
+                "order_id",
+                "action",
+                "protect",
+                "target",
+                "counter",
+                "reason"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "orders"
+        ],
+        "type": "object"
+      }
+    },
+    "required": [
+      "part_a",
+      "part_b",
+      "part_c"
+    ],
+    "type": "object"
+  },
+  "schema_version": 1,
+  "verdicts": [
+    "OK",
+    "PROP",
+    "ROUTE",
+    "TAIL",
+    "DOOR",
+    "PAUSE",
+    "BG"
+  ],
+  "window_ids": [
+    "w1",
+    "w2",
+    "w3",
+    "w4",
+    "w5",
+    "w6"
+  ]
+}

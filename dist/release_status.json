@@ -1,0 +1,13 @@
+{
+  "failures": [],
+  "final_listening": "PASS",
+  "formal_judges": "PENDING",
+  "pending": [
+    "external GPT-5.5 judges",
+    "independent pilot listening"
+  ],
+  "pilot_listening": "PENDING",
+  "schema_version": 1,
+  "status": "CANDIDATE_READY_FOR_LISTENING_AND_FORMAL_JUDGES",
+  "task_sha256": "982cb757386324618036c37d650c7e2e730f5e27baa432f9a9efdccf288f5c90"
+}

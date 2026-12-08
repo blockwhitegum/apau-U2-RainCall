@@ -1,0 +1,366 @@
+{
+  "part_a": {
+    "assessments": [
+      {
+        "evidence": {
+          "file_id": "mix_01",
+          "obs": "ROLE_ON_OTHER_BUS",
+          "span_ms": [
+            5548,
+            6128
+          ]
+        },
+        "mix_id": "mix_01",
+        "obs": "ROLE_ON_OTHER_BUS",
+        "verdict": "ROUTE"
+      },
+      {
+        "evidence": {
+          "file_id": "mix_02",
+          "obs": "WORD_CORE_MASKED",
+          "span_ms": [
+            7600,
+            8240
+          ]
+        },
+        "mix_id": "mix_02",
+        "obs": "WORD_CORE_MASKED",
+        "verdict": "TAIL"
+      },
+      {
+        "evidence": {
+          "file_id": "mix_03",
+          "obs": "KEY_AT_GRAB",
+          "span_ms": [
+            7528,
+            8108
+          ]
+        },
+        "mix_id": "mix_03",
+        "obs": "KEY_AT_GRAB",
+        "verdict": "OK"
+      },
+      {
+        "evidence": {
+          "file_id": "mix_04",
+          "obs": "CUP_AT_GRAB",
+          "span_ms": [
+            8128,
+            8708
+          ]
+        },
+        "mix_id": "mix_04",
+        "obs": "CUP_AT_GRAB",
+        "verdict": "PROP"
+      },
+      {
+        "evidence": {
+          "file_id": "mix_05",
+          "obs": "REMOTE_BED_PERSISTS",
+          "span_ms": [
+            5954,
+            6694
+          ]
+        },
+        "mix_id": "mix_05",
+        "obs": "REMOTE_BED_PERSISTS",
+        "verdict": "BG"
+      },
+      {
+        "evidence": {
+          "file_id": "mix_06",
+          "obs": "WORD_CORE_MASKED",
+          "span_ms": [
+            7170,
+            7790
+          ]
+        },
+        "mix_id": "mix_06",
+        "obs": "WORD_CORE_MASKED",
+        "verdict": "TAIL"
+      }
+    ],
+    "selected_mix": "mix_03"
+  },
+  "part_b": {
+    "compare": {
+      "keep_window_id": "w3",
+      "left_window_id": "w3",
+      "right_window_id": "w5"
+    },
+    "events": [
+      {
+        "event_id": "e1",
+        "evidence": {
+          "file_id": "scene_01",
+          "obs": "ROLE_ON_OTHER_BUS",
+          "span_ms": [
+            10678,
+            11258
+          ]
+        },
+        "obs": "ROLE_ON_OTHER_BUS",
+        "verdict": "ROUTE"
+      },
+      {
+        "event_id": "e2",
+        "evidence": {
+          "file_id": "scene_01",
+          "obs": "WORD_CORE_MASKED",
+          "span_ms": [
+            23178,
+            23808
+          ]
+        },
+        "obs": "WORD_CORE_MASKED",
+        "verdict": "TAIL"
+      },
+      {
+        "event_id": "e3",
+        "evidence": {
+          "file_id": "scene_01",
+          "obs": "REMOTE_BED_PERSISTS",
+          "span_ms": [
+            24978,
+            25558
+          ]
+        },
+        "obs": "REMOTE_BED_PERSISTS",
+        "verdict": "BG"
+      },
+      {
+        "event_id": "e4",
+        "evidence": {
+          "file_id": "scene_01",
+          "obs": "HEART_IN_HOLD",
+          "span_ms": [
+            28498,
+            29078
+          ]
+        },
+        "obs": "HEART_IN_HOLD",
+        "verdict": "PAUSE"
+      },
+      {
+        "event_id": "e5",
+        "evidence": {
+          "file_id": "scene_01",
+          "obs": "CUP_AT_GRAB",
+          "span_ms": [
+            34998,
+            35578
+          ]
+        },
+        "obs": "CUP_AT_GRAB",
+        "verdict": "PROP"
+      },
+      {
+        "event_id": "e6",
+        "evidence": {
+          "file_id": "scene_01",
+          "obs": "RAIN_AT_FALSE_CUE",
+          "span_ms": [
+            39900,
+            40650
+          ]
+        },
+        "obs": "RAIN_AT_FALSE_CUE",
+        "verdict": "DOOR"
+      }
+    ],
+    "windows": [
+      {
+        "evidence": {
+          "file_id": "scene_02",
+          "obs": "ROLE_ON_ASSIGNED_BUS",
+          "span_ms": [
+            5708,
+            6288
+          ]
+        },
+        "obs": "ROLE_ON_ASSIGNED_BUS",
+        "verdict": "OK",
+        "window_id": "w1"
+      },
+      {
+        "evidence": {
+          "file_id": "scene_02",
+          "obs": "WORD_CORE_CLEAR",
+          "span_ms": [
+            13358,
+            13938
+          ]
+        },
+        "obs": "WORD_CORE_CLEAR",
+        "verdict": "OK",
+        "window_id": "w2"
+      },
+      {
+        "evidence": {
+          "file_id": "scene_02",
+          "obs": "REMOTE_BED_ENDS",
+          "span_ms": [
+            20336,
+            20896
+          ]
+        },
+        "obs": "REMOTE_BED_ENDS",
+        "verdict": "OK",
+        "window_id": "w3"
+      },
+      {
+        "evidence": {
+          "file_id": "scene_02",
+          "obs": "RAIN_AT_DOOR_LEAF",
+          "span_ms": [
+            24840,
+            25640
+          ]
+        },
+        "obs": "RAIN_AT_DOOR_LEAF",
+        "verdict": "OK",
+        "window_id": "w4"
+      },
+      {
+        "evidence": {
+          "file_id": "scene_02",
+          "obs": "REMOTE_BED_PERSISTS",
+          "span_ms": [
+            31526,
+            32286
+          ]
+        },
+        "obs": "REMOTE_BED_PERSISTS",
+        "verdict": "BG",
+        "window_id": "w5"
+      },
+      {
+        "evidence": {
+          "file_id": "scene_02",
+          "obs": "CLOCK_IN_HOLD",
+          "span_ms": [
+            36238,
+            36918
+          ]
+        },
+        "obs": "CLOCK_IN_HOLD",
+        "verdict": "OK",
+        "window_id": "w6"
+      }
+    ]
+  },
+  "part_c": {
+    "orders": [
+      {
+        "action": "RELEASE",
+        "counter": {
+          "file_id": "mix_01",
+          "obs": "ROLE_ON_OTHER_BUS",
+          "span_ms": [
+            5548,
+            6128
+          ]
+        },
+        "order_id": "C1",
+        "protect": "KEY_ACTION",
+        "reason": "放行 mix_03。该处的取物脚步停下后接真实钥匙串。mix_01 应退回，该处的描述道路通行状况的留言者出现在卧室本端声路。退回轨按以下方式处理并保留正确的动作和声音。按播报和复核的句义拆分两次发声，把留言者接回远端，把接听者接回卧室本端，保留本端复核的清晰度。",
+        "target": {
+          "file_id": "mix_03",
+          "obs": "KEY_AT_GRAB",
+          "span_ms": [
+            7528,
+            8108
+          ]
+        }
+      },
+      {
+        "action": "RESTORE_ROUTE",
+        "counter": {
+          "file_id": "scene_02",
+          "obs": "ROLE_ON_ASSIGNED_BUS",
+          "span_ms": [
+            5708,
+            6288
+          ]
+        },
+        "order_id": "C2",
+        "protect": "LOCAL_VOICE",
+        "reason": "按播报和复核的句义拆分两次发声，把留言者接回远端，把接听者接回卧室本端，保留本端复核的清晰度。",
+        "target": {
+          "file_id": "scene_01",
+          "obs": "ROLE_ON_OTHER_BUS",
+          "span_ms": [
+            10678,
+            11258
+          ]
+        }
+      },
+      {
+        "action": "CLEAR_WORD",
+        "counter": {
+          "file_id": "scene_02",
+          "obs": "WORD_CORE_CLEAR",
+          "span_ms": [
+            13358,
+            13938
+          ]
+        },
+        "order_id": "C3",
+        "protect": "WORD_END",
+        "reason": "将碰撞的主要能量移到尾词吐清后的释放段，保住目标实词的辨义核心以及连贯的衰减。",
+        "target": {
+          "file_id": "scene_01",
+          "obs": "WORD_CORE_MASKED",
+          "span_ms": [
+            23178,
+            23808
+          ]
+        }
+      },
+      {
+        "action": "RETIME_RAIN",
+        "counter": {
+          "file_id": "scene_02",
+          "obs": "RAIN_AT_DOOR_LEAF",
+          "span_ms": [
+            24840,
+            25640
+          ]
+        },
+        "order_id": "C4",
+        "protect": "DOOR_ACTION",
+        "reason": "用门扇真正开启的声音对齐雨街透视扩张，将雨景切换从错误的前导动作上移开，保留门扇动作本身。",
+        "target": {
+          "file_id": "scene_01",
+          "obs": "RAIN_AT_FALSE_CUE",
+          "span_ms": [
+            39900,
+            40650
+          ]
+        }
+      },
+      {
+        "action": "CUT_REMOTE_BG",
+        "counter": {
+          "file_id": "scene_02",
+          "obs": "REMOTE_BED_ENDS",
+          "span_ms": [
+            20336,
+            20896
+          ]
+        },
+        "order_id": "C5",
+        "protect": "ROOM_BED",
+        "reason": "在挂机动作处断开同一股远端公共场所声流，保留卧室动作和窗外雨街车声的连续性。",
+        "target": {
+          "file_id": "scene_01",
+          "obs": "REMOTE_BED_PERSISTS",
+          "span_ms": [
+            24978,
+            25558
+          ]
+        }
+      }
+    ]
+  }
+}

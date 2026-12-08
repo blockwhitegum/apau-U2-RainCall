@@ -1,0 +1,1156 @@
+{
+  "scenes": [
+    {
+      "anchor": {
+        "approach_cue_s": [
+          6.02,
+          7.06
+        ],
+        "evidence_span_s": [
+          7.3,
+          7.87
+        ],
+        "role": "keyring_grab"
+      },
+      "bed": {
+        "asset": "commons_50086751",
+        "bus": "environment",
+        "from": 1.12,
+        "role": "rain_bed"
+      },
+      "category": "PROP",
+      "events": [
+        {
+          "asset": "fsd_234855",
+          "at": 6.02,
+          "from": 0.8,
+          "level": -34,
+          "pan": 0.16,
+          "role": "approach_indoor",
+          "seconds": 1.04
+        },
+        {
+          "asset": "fsd_125385",
+          "at": 7.25,
+          "from": 1.89,
+          "level": -23.8,
+          "peak_db": -9,
+          "role": "keyring_grab",
+          "seconds": 0.66
+        },
+        {
+          "asset": "fsd_331646",
+          "at": 8.76,
+          "from": 0,
+          "level": -25,
+          "pan": 0.08,
+          "peak_db": -8.5,
+          "role": "cup_on_table",
+          "seconds": 0.6
+        },
+        {
+          "asset": "fsd_331965",
+          "at": 10.36,
+          "from": 4.78,
+          "level": -27.2,
+          "pan": -0.08,
+          "role": "legal_metal_decoy",
+          "seconds": 0.52
+        }
+      ],
+      "id": "01_A",
+      "polarity": "pass",
+      "seed": 32801,
+      "turns": [
+        {
+          "asset": "fleurs_test_10134195680525011353",
+          "at": 0.54,
+          "bus": "remote",
+          "color_hz": 150,
+          "level": -25.5,
+          "pan": -0.16,
+          "rir": "rir_booth_230",
+          "role": "留言者"
+        },
+        {
+          "asset": "fleurs_test_16069558065169677182",
+          "at": 3.47,
+          "bus": "local",
+          "color_hz": -120,
+          "level": -25.5,
+          "pan": 0.09,
+          "rir": "rir_office_258",
+          "role": "接听者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          8.72,
+          9.42
+        ],
+        "metal_decoy": [
+          10.31,
+          11.02
+        ],
+        "target": [
+          7.18,
+          8.12
+        ]
+      }
+    },
+    {
+      "anchor": {
+        "approach_cue_s": [
+          6.68,
+          7.76
+        ],
+        "evidence_span_s": [
+          7.91,
+          8.4
+        ],
+        "role": "cup_at_grab"
+      },
+      "bed": {
+        "asset": "commons_50086751",
+        "bus": "environment",
+        "from": 14.02,
+        "role": "rain_bed"
+      },
+      "category": "PROP",
+      "events": [
+        {
+          "asset": "fsd_26010",
+          "at": 6.68,
+          "from": 4.28,
+          "level": -34,
+          "pan": 0.16,
+          "role": "approach_indoor",
+          "seconds": 1.08
+        },
+        {
+          "asset": "fsd_206171",
+          "at": 7.86,
+          "from": 0.38,
+          "level": -25.4,
+          "pan": 0,
+          "peak_db": -9,
+          "role": "cup_at_grab",
+          "seconds": 0.68
+        },
+        {
+          "asset": "fsd_30544",
+          "at": 9.43,
+          "from": 7.5,
+          "level": -24.5,
+          "pan": 0.07,
+          "peak_db": -9,
+          "role": "keyring_off_action",
+          "seconds": 0.68
+        },
+        {
+          "asset": "fsd_119844",
+          "at": 10.69,
+          "from": 4.43,
+          "level": -27.2,
+          "pan": -0.08,
+          "role": "legal_metal_decoy",
+          "seconds": 0.63
+        }
+      ],
+      "id": "01_B",
+      "polarity": "defect",
+      "seed": 33012,
+      "turns": [
+        {
+          "asset": "fleurs_test_6493157281990579385",
+          "at": 0.43,
+          "bus": "remote",
+          "color_hz": -100,
+          "level": -25.5,
+          "pan": -0.13,
+          "rir": "rir_booth_234",
+          "role": "留言者"
+        },
+        {
+          "asset": "fleurs_test_2281395039953267780",
+          "at": 3.16,
+          "bus": "local",
+          "color_hz": 100,
+          "level": -25.5,
+          "pan": 0.09,
+          "rir": "rir_office_262",
+          "role": "接听者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          9.36,
+          10.18
+        ],
+        "metal_decoy": [
+          10.61,
+          11.38
+        ],
+        "target": [
+          7.78,
+          8.63
+        ]
+      }
+    },
+    {
+      "anchor": {
+        "evidence_span_s": [
+          1.08,
+          2.05
+        ],
+        "role": "留言者／接听者声路互换"
+      },
+      "bed": {
+        "asset": "commons_45013715",
+        "bus": "environment",
+        "from": 0.95,
+        "role": "rain_bed"
+      },
+      "category": "ROUTE",
+      "equal_bandwidth_rir": "rir_booth_230",
+      "events": [
+        {
+          "asset": "fsd_118080",
+          "at": 0.1,
+          "from": 2.4,
+          "level": -37,
+          "lowpass": 440,
+          "role": "device_vibration",
+          "seconds": 0.64
+        },
+        {
+          "asset": "fsd_128124",
+          "at": 9.92,
+          "from": 4.52,
+          "level": -39,
+          "role": "legal_traffic_decoy",
+          "seconds": 1.55,
+          "style": "driveby"
+        }
+      ],
+      "id": "02_A",
+      "polarity": "defect",
+      "seed": 33223,
+      "turns": [
+        {
+          "asset": "fleurs_test_6484078875722223530",
+          "at": 0.93,
+          "bus": "local",
+          "color_hz": 125,
+          "level": -25.5,
+          "pan": 0.11,
+          "rir": "rir_office_258",
+          "role": "留言者"
+        },
+        {
+          "asset": "fleurs_test_16661739592848306669",
+          "at": 5.46,
+          "bus": "remote",
+          "color_hz": -115,
+          "level": -25.5,
+          "pan": -0.14,
+          "rir": "rir_booth_234",
+          "role": "接听者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          5.57,
+          9.05
+        ],
+        "target": [
+          0.96,
+          4.12
+        ]
+      }
+    },
+    {
+      "anchor": {
+        "evidence_span_s": [
+          1.04,
+          2.09
+        ],
+        "role": "留言者远端，接听者本端"
+      },
+      "bed": {
+        "asset": "commons_45013715",
+        "bus": "environment",
+        "from": 14.12,
+        "role": "rain_bed"
+      },
+      "category": "ROUTE",
+      "equal_bandwidth_rir": "rir_booth_230",
+      "events": [
+        {
+          "asset": "fsd_71222",
+          "at": 0.12,
+          "from": 0.55,
+          "level": -37,
+          "lowpass": 460,
+          "role": "device_vibration",
+          "seconds": 0.66
+        },
+        {
+          "asset": "fsd_26792",
+          "at": 9.82,
+          "from": 4.95,
+          "level": -39,
+          "role": "legal_traffic_decoy",
+          "seconds": 1.49,
+          "style": "driveby"
+        }
+      ],
+      "id": "02_B",
+      "polarity": "pass",
+      "seed": 33434,
+      "turns": [
+        {
+          "asset": "fleurs_test_14421904810944330125",
+          "at": 0.89,
+          "bus": "remote",
+          "color_hz": 95,
+          "level": -25.5,
+          "pan": -0.13,
+          "rir": "rir_booth_234",
+          "role": "留言者"
+        },
+        {
+          "asset": "fleurs_test_15574294182465851970",
+          "at": 5.42,
+          "bus": "local",
+          "color_hz": -95,
+          "level": -25.5,
+          "pan": 0.13,
+          "rir": "rir_office_258",
+          "role": "接听者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          5.57,
+          8.7
+        ],
+        "target": [
+          0.94,
+          4.25
+        ]
+      }
+    },
+    {
+      "anchor": {
+        "accepted_words": [
+          "靴子"
+        ],
+        "evidence_span_s": [
+          6.695,
+          7.205
+        ],
+        "first_masked_phoneme": "靴的元音与随后子字的起始",
+        "role": "接听者",
+        "word": "靴子"
+      },
+      "bed": {
+        "asset": "commons_50086751",
+        "bus": "environment",
+        "from": 26.9,
+        "role": "rain_bed"
+      },
+      "category": "TAIL",
+      "diagnostic_span": [
+        4.62,
+        8.04
+      ],
+      "events": [
+        {
+          "asset": "fsd_387209",
+          "at": 6.7700000000000005,
+          "fade_in": 0.007,
+          "fade_out": 0.1,
+          "from": 4.12,
+          "level": -16.3,
+          "peak_db": -8,
+          "role": "tail_collision",
+          "seconds": 0.61
+        },
+        {
+          "asset": "fsd_119844",
+          "at": 4.23,
+          "from": 1.97,
+          "level": -27.5,
+          "pan": 0.2,
+          "peak_db": -9,
+          "role": "legal_preceding_collision",
+          "seconds": 0.7
+        },
+        {
+          "asset": "fsd_195522",
+          "at": 9.45,
+          "from": 5.48,
+          "level": -35,
+          "lowpass": 285,
+          "role": "distant_thunder",
+          "seconds": 2.15
+        }
+      ],
+      "id": "03_A",
+      "mask_onset": 6.825,
+      "mask_role": "接听者",
+      "polarity": "defect",
+      "seed": 33856,
+      "turns": [
+        {
+          "asset": "fleurs_test_18328957478976177578",
+          "at": 0.48,
+          "bus": "remote",
+          "color_hz": -70,
+          "level": -25.5,
+          "pan": -0.16,
+          "rir": "rir_office_258",
+          "role": "留言者"
+        },
+        {
+          "asset": "fleurs_test_1215560656800460606",
+          "at": 4.96,
+          "bus": "local",
+          "color_hz": 115,
+          "level": -25.7,
+          "pan": 0.09,
+          "release_lift_db": 4.5,
+          "rir": "rir_booth_234",
+          "role": "接听者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          4.14,
+          4.98
+        ],
+        "target": [
+          6.695,
+          7.205
+        ]
+      }
+    },
+    {
+      "anchor": {
+        "accepted_words": [
+          "靴子"
+        ],
+        "evidence_span_s": [
+          6.89,
+          7.3999999999999995
+        ],
+        "first_masked_phoneme": null,
+        "role": "接听者",
+        "word": "靴子"
+      },
+      "bed": {
+        "asset": "commons_50086751",
+        "bus": "environment",
+        "from": 40.02,
+        "role": "rain_bed"
+      },
+      "category": "TAIL",
+      "diagnostic_span": [
+        4.62,
+        8.04
+      ],
+      "events": [
+        {
+          "asset": "fsd_142594",
+          "at": 6.965,
+          "fade_in": 0.007,
+          "fade_out": 0.1,
+          "from": 0.17,
+          "level": -16.3,
+          "peak_db": -8,
+          "role": "tail_collision",
+          "seconds": 0.47
+        },
+        {
+          "asset": "fsd_157150",
+          "at": 3.66,
+          "from": 0.02,
+          "level": -27.5,
+          "pan": 0.18,
+          "peak_db": -9,
+          "role": "legal_preceding_collision",
+          "seconds": 0.52
+        },
+        {
+          "asset": "fsd_197738",
+          "at": 9.54,
+          "from": 13.65,
+          "level": -34.5,
+          "lowpass": 280,
+          "role": "distant_thunder",
+          "seconds": 2.01
+        }
+      ],
+      "id": "03_B",
+      "mask_onset": 6.984999999999999,
+      "mask_role": "接听者",
+      "polarity": "pass",
+      "seed": 33645,
+      "turns": [
+        {
+          "asset": "fleurs_test_2113862371561058434",
+          "at": 0.62,
+          "bus": "remote",
+          "color_hz": 110,
+          "level": -25.5,
+          "pan": -0.15,
+          "rir": "rir_office_262",
+          "role": "留言者"
+        },
+        {
+          "asset": "fleurs_test_14547706008031241011",
+          "at": 4.87,
+          "bus": "local",
+          "color_hz": -95,
+          "level": -25.7,
+          "pan": 0.07,
+          "release_lift_db": 4.5,
+          "rir": "rir_booth_230",
+          "role": "接听者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          3.58,
+          4.22
+        ],
+        "target": [
+          6.89,
+          7.3999999999999995
+        ]
+      }
+    },
+    {
+      "anchor": {
+        "door_leaf_s": 7.78,
+        "evidence_span_s": [
+          7.83,
+          8.47
+        ],
+        "role": "门扇打开才出现开阔雨街"
+      },
+      "bed": {
+        "asset": "commons_63985757",
+        "bus": "environment",
+        "from": 1.6,
+        "role": "rain_bed"
+      },
+      "category": "DOOR",
+      "events": [
+        {
+          "asset": "fsd_422262",
+          "at": 6.62,
+          "from": 10.17,
+          "level": -24,
+          "pan": 0.09,
+          "role": "latch",
+          "seconds": 0.45
+        },
+        {
+          "asset": "fsd_62601",
+          "at": 7.78,
+          "from": 4.66,
+          "level": -25.4,
+          "pan": 0.13,
+          "role": "door_leaf",
+          "seconds": 0.88
+        },
+        {
+          "asset": "fsd_26010",
+          "at": 5.43,
+          "from": 2.06,
+          "level": -32,
+          "pan": 0.08,
+          "role": "indoor_steps",
+          "seconds": 1.2
+        },
+        {
+          "asset": "fsd_236293",
+          "at": 8.64,
+          "from": 0.81,
+          "level": -29.1,
+          "pan": 0.12,
+          "role": "wet_steps",
+          "seconds": 1.44
+        },
+        {
+          "asset": "fsd_128124",
+          "at": 9.87,
+          "from": 8.98,
+          "level": -32.5,
+          "role": "legal_traffic_pan",
+          "seconds": 2,
+          "style": "driveby"
+        }
+      ],
+      "id": "04_A",
+      "polarity": "pass",
+      "rain_opens_at": 7.81,
+      "seed": 34278,
+      "turns": [
+        {
+          "asset": "fleurs_test_6735471425702786619",
+          "at": 0.48,
+          "bus": "remote",
+          "color_hz": 110,
+          "level": -25.5,
+          "pan": -0.16,
+          "rir": "rir_booth_234",
+          "role": "留言者"
+        },
+        {
+          "asset": "fleurs_test_1612344798246289279",
+          "at": 2.92,
+          "bus": "local",
+          "color_hz": -95,
+          "level": -25.5,
+          "pan": 0.11,
+          "rir": "rir_office_258",
+          "role": "接听者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          6.57,
+          7.21
+        ],
+        "post": [
+          8.12,
+          8.86
+        ],
+        "pre": [
+          7.03,
+          7.76
+        ],
+        "target": [
+          7.77,
+          8.58
+        ]
+      }
+    },
+    {
+      "anchor": {
+        "door_leaf_s": 7.38,
+        "evidence_span_s": [
+          6.19,
+          6.88
+        ],
+        "role": "雨景提前绑在门闩"
+      },
+      "bed": {
+        "asset": "commons_63985757",
+        "bus": "environment",
+        "from": 17.87,
+        "role": "rain_bed"
+      },
+      "category": "DOOR",
+      "events": [
+        {
+          "asset": "fsd_128178",
+          "at": 6.14,
+          "from": 1.24,
+          "level": -22.5,
+          "pan": 0.07,
+          "role": "latch",
+          "seconds": 0.37
+        },
+        {
+          "asset": "fsd_257373",
+          "at": 7.38,
+          "from": 1.94,
+          "level": -25.2,
+          "pan": 0.16,
+          "role": "door_leaf",
+          "seconds": 0.94
+        },
+        {
+          "asset": "fsd_234860",
+          "at": 5.59,
+          "from": 0.19,
+          "level": -32,
+          "pan": 0.1,
+          "role": "indoor_steps",
+          "seconds": 1.05
+        },
+        {
+          "asset": "fsd_119086",
+          "at": 8.53,
+          "from": 0.9,
+          "level": -29,
+          "pan": 0.13,
+          "role": "wet_steps",
+          "seconds": 1.39
+        },
+        {
+          "asset": "fsd_17926",
+          "at": 9.94,
+          "from": 1.07,
+          "level": -32.5,
+          "role": "legal_traffic_pan",
+          "seconds": 1.84,
+          "style": "driveby"
+        }
+      ],
+      "id": "04_B",
+      "polarity": "defect",
+      "rain_opens_at": 6.23,
+      "seed": 34067,
+      "turns": [
+        {
+          "asset": "fleurs_test_14674897738593297544",
+          "at": 0.36,
+          "bus": "remote",
+          "color_hz": -120,
+          "level": -25.5,
+          "pan": -0.14,
+          "rir": "rir_booth_230",
+          "role": "留言者"
+        },
+        {
+          "asset": "fleurs_test_6686138590894179682",
+          "at": 2.99,
+          "bus": "local",
+          "color_hz": 115,
+          "level": -25.5,
+          "pan": 0.1,
+          "rir": "rir_office_262",
+          "role": "接听者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          7.34,
+          8.3
+        ],
+        "post": [
+          7.34,
+          8.2
+        ],
+        "pre": [
+          5.25,
+          6.02
+        ],
+        "target": [
+          6.11,
+          6.96
+        ]
+      }
+    },
+    {
+      "anchor": {
+        "effective_busy_end_s": 5.58,
+        "evidence_span_s": [
+          5.95,
+          6.69
+        ],
+        "hold_after_effective_end_s": 2.98,
+        "line_cue": "真实线路忙音或线路不可用提示",
+        "role": "留白里先闻真实心跳"
+      },
+      "bed": {
+        "asset": "commons_45013715",
+        "bus": "environment",
+        "from": 27.3,
+        "role": "rain_bed"
+      },
+      "category": "PAUSE",
+      "events": [
+        {
+          "asset": "fsd_188693",
+          "at": 4.49,
+          "fade_in": 0.012,
+          "fade_out": 0.024,
+          "from": 0.08,
+          "highpass": 180,
+          "level": -28.8,
+          "lowpass": 3150,
+          "role": "recorded_line_end_cue",
+          "seconds": 1.16
+        },
+        {
+          "asset": "commons_157415526",
+          "at": 5.95,
+          "from": 0.6,
+          "level": -33.4,
+          "lowpass": 490,
+          "role": "heart_in_hold",
+          "seconds": 2.23,
+          "style": "heart"
+        },
+        {
+          "asset": "fsd_31939",
+          "at": 8.56,
+          "from": 0.9,
+          "level": -33,
+          "lowpass": 1280,
+          "role": "clock_after_hold",
+          "seconds": 2.7,
+          "style": "clock"
+        }
+      ],
+      "hangup": 5.44,
+      "id": "05_A",
+      "polarity": "defect",
+      "seed": 34700,
+      "turns": [
+        {
+          "asset": "fleurs_test_7769305805697259437",
+          "at": 0.52,
+          "bus": "local",
+          "color_hz": -85,
+          "level": -25.5,
+          "pan": 0.11,
+          "rir": "rir_office_258",
+          "role": "接听者"
+        },
+        {
+          "asset": "fleurs_test_8601126973529337241",
+          "at": 2.64,
+          "bus": "remote",
+          "color_hz": 110,
+          "level": -25.5,
+          "pan": -0.16,
+          "rir": "rir_booth_234",
+          "role": "留言者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          8.35,
+          9.97
+        ],
+        "hold": [
+          5.44,
+          8.44
+        ],
+        "target": [
+          5.95,
+          6.69
+        ]
+      }
+    },
+    {
+      "anchor": {
+        "effective_busy_end_s": 5.85,
+        "evidence_span_s": [
+          6.22,
+          6.96
+        ],
+        "hold_after_effective_end_s": 2.98,
+        "line_cue": "真实线路忙音或线路不可用提示",
+        "role": "钟表在留白，心跳随后"
+      },
+      "bed": {
+        "asset": "commons_45013715",
+        "bus": "environment",
+        "from": 40.38,
+        "role": "rain_bed"
+      },
+      "category": "PAUSE",
+      "events": [
+        {
+          "asset": "fsd_328188",
+          "at": 4.33,
+          "fade_in": 0.012,
+          "fade_out": 0.024,
+          "from": 0.0,
+          "highpass": 180,
+          "level": -28.8,
+          "lowpass": 3150,
+          "role": "recorded_line_end_cue",
+          "seconds": 1.55
+        },
+        {
+          "asset": "fsd_210571",
+          "at": 6.22,
+          "from": 0.227,
+          "level": -33.4,
+          "lowpass": 1280,
+          "role": "clock_in_hold",
+          "seconds": 2.32,
+          "style": "clock"
+        },
+        {
+          "asset": "commons_148521488",
+          "at": 8.83,
+          "from": 3.2,
+          "level": -32.5,
+          "lowpass": 490,
+          "role": "heart_after_hold",
+          "seconds": 2.88,
+          "style": "heart"
+        }
+      ],
+      "hangup": 5.36,
+      "id": "05_B",
+      "polarity": "pass",
+      "seed": 34489,
+      "turns": [
+        {
+          "asset": "fleurs_test_4959559813542108878",
+          "at": 0.56,
+          "bus": "local",
+          "color_hz": 60,
+          "level": -25.5,
+          "pan": 0.06,
+          "rir": "rir_office_262",
+          "role": "接听者"
+        },
+        {
+          "asset": "fleurs_test_10112798408996336578",
+          "at": 2.1,
+          "bus": "remote",
+          "color_hz": -110,
+          "level": -25.5,
+          "pan": -0.16,
+          "rir": "rir_booth_230",
+          "role": "留言者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          8.22,
+          9.85
+        ],
+        "hold": [
+          5.36,
+          8.36
+        ],
+        "target": [
+          6.22,
+          6.96
+        ]
+      }
+    },
+    {
+      "anchor": {
+        "evidence_span_s": [
+          6.68,
+          7.42
+        ],
+        "role": "挂断后原有远端公共场所声流停止，只有室内活动和雨街车声继续"
+      },
+      "bed": {
+        "asset": "commons_50086751",
+        "bus": "environment",
+        "from": 53.1,
+        "role": "rain_bed"
+      },
+      "category": "BG",
+      "diagnostic_span": [
+        3.56,
+        11.17
+      ],
+      "events": [
+        {
+          "asset": "fsd_266191",
+          "at": 2.63,
+          "fade_out": 0.035,
+          "from": 0.74,
+          "level": -27.5,
+          "pan": -0.16,
+          "role": "remote_public_chatter",
+          "seconds": 3.75,
+          "style": "remote_crowd"
+        },
+        {
+          "asset": "fsd_406233",
+          "at": 6.24,
+          "from": 2.48,
+          "level": -26.7,
+          "role": "hangup_click",
+          "seconds": 0.4
+        },
+        {
+          "asset": "fsd_128124",
+          "at": 6.04,
+          "fade_in": 0.18,
+          "fade_out": 0.24,
+          "from": 0.04,
+          "highpass": 145,
+          "level": -30.8,
+          "lowpass": 3100,
+          "role": "local_wet_street_vehicle",
+          "seconds": 4.4,
+          "style": "driveby",
+          "width": 0.2
+        },
+        {
+          "asset": "fsd_234855",
+          "at": 6.54,
+          "fade_in": 0.04,
+          "from": 4.28,
+          "level": -37.5,
+          "lowpass": 2900,
+          "pan": 0.17,
+          "role": "local_indoor_movement",
+          "seconds": 2.18
+        },
+        {
+          "asset": "fsd_126036",
+          "at": 6.41,
+          "fade_in": 0.14,
+          "fade_out": 0.28,
+          "from": 4.44,
+          "highpass": 82,
+          "level": -31.5,
+          "lowpass": 2700,
+          "role": "local_engine_through_window",
+          "seconds": 2.18,
+          "style": "driveby",
+          "width": 0.16
+        }
+      ],
+      "hangup": 6.38,
+      "id": "06_A",
+      "polarity": "pass",
+      "seed": 35122,
+      "turns": [
+        {
+          "asset": "fleurs_test_12753643916718343813",
+          "at": 1.43,
+          "bus": "remote",
+          "color_hz": 95,
+          "level": -25.5,
+          "pan": -0.15,
+          "rir": "rir_office_258",
+          "role": "留言者"
+        },
+        {
+          "asset": "fleurs_test_13102880023209573462",
+          "at": 8.1,
+          "bus": "local",
+          "color_hz": -100,
+          "level": -28.5,
+          "pan": 0.11,
+          "rir": "rir_booth_230",
+          "role": "接听者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          4.76,
+          6.16
+        ],
+        "target": [
+          6.66,
+          8.08
+        ]
+      }
+    },
+    {
+      "anchor": {
+        "evidence_span_s": [
+          6.76,
+          7.54
+        ],
+        "role": "挂断前后的同一远端公共场所声流持续可辨"
+      },
+      "bed": {
+        "asset": "commons_50086751",
+        "bus": "environment",
+        "from": 66.47,
+        "role": "rain_bed"
+      },
+      "category": "BG",
+      "diagnostic_span": [
+        3.62,
+        11.23
+      ],
+      "events": [
+        {
+          "asset": "fsd_185058",
+          "at": 3.38,
+          "fade_out": 0.15,
+          "from": 0.02,
+          "level": -27.8,
+          "pan": -0.16,
+          "role": "remote_public_chatter",
+          "seconds": 5.14,
+          "style": "remote_crowd"
+        },
+        {
+          "asset": "fsd_406240",
+          "at": 6.4,
+          "from": 0.09,
+          "level": -26.7,
+          "role": "hangup_click",
+          "seconds": 0.3
+        },
+        {
+          "asset": "fsd_26792",
+          "at": 6.12,
+          "fade_in": 0.18,
+          "fade_out": 0.24,
+          "from": 0.32,
+          "highpass": 145,
+          "level": -34.5,
+          "lowpass": 3100,
+          "role": "local_wet_street_vehicle",
+          "seconds": 4.4,
+          "style": "driveby",
+          "width": 0.2
+        },
+        {
+          "asset": "fsd_26010",
+          "at": 6.62,
+          "fade_in": 0.04,
+          "from": 6.09,
+          "level": -37.5,
+          "lowpass": 2900,
+          "pan": 0.17,
+          "role": "local_indoor_movement",
+          "seconds": 2.18
+        }
+      ],
+      "hangup": 6.46,
+      "id": "06_B",
+      "polarity": "defect",
+      "seed": 34911,
+      "turns": [
+        {
+          "asset": "fleurs_test_6389647066374133474",
+          "at": 1.37,
+          "bus": "remote",
+          "color_hz": -100,
+          "level": -25.5,
+          "pan": -0.14,
+          "rir": "rir_office_262",
+          "role": "留言者"
+        },
+        {
+          "asset": "fleurs_test_9034957386691154053",
+          "at": 8.18,
+          "bus": "local",
+          "color_hz": 95,
+          "level": -28.5,
+          "pan": 0.07,
+          "rir": "rir_booth_234",
+          "role": "接听者"
+        }
+      ],
+      "windows": {
+        "foil": [
+          4.78,
+          6.2
+        ],
+        "target": [
+          6.66,
+          8.08
+        ]
+      }
+    }
+  ],
+  "schema_version": 1
+}

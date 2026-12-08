@@ -1,0 +1,1937 @@
+{
+  "files": {
+    "mix_01": {
+      "events": [
+        {
+          "asset_id": "fsd_118080",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -12.094669481362427,
+            "hf_8000_16000_db": -6.611730432623305,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -35.17868715244901,
+            "sample_peak_dbfs": -18.721830752942545,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 1462.0192728848974
+          },
+          "role": "phone_movement",
+          "span_s": [
+            0.06,
+            0.6
+          ]
+        },
+        {
+          "asset_id": "fsd_17926",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -19.168079685137364,
+            "hf_8000_16000_db": -74.68658523891412,
+            "ild_db": -1.0373321156494573,
+            "lr_correlation": 0.9889149245337225,
+            "rms_dbfs": -37.147330255315936,
+            "sample_peak_dbfs": -19.153758944808125,
+            "side_to_mid_db": -20.395051103057817,
+            "spectral_centroid_hz": 1399.147129222862
+          },
+          "role": "rain_street_vehicle",
+          "span_s": [
+            4.5,
+            5.78
+          ]
+        },
+        {
+          "asset_id": "fsd_195522",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -34.12005900802255,
+            "hf_8000_16000_db": -34.64469448057568,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -35.19914038545877,
+            "sample_peak_dbfs": -21.696048393752434,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 58.249169252157714
+          },
+          "role": "distant_roll",
+          "span_s": [
+            9.25,
+            11.15
+          ]
+        },
+        {
+          "asset_id": "fsd_331965",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -5.801224513950044,
+            "hf_8000_16000_db": -4.168060158847943,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -30.00154057160563,
+            "sample_peak_dbfs": -4.937712871589213,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 11306.037338014807
+          },
+          "role": "legitimate_metal_handling",
+          "span_s": [
+            8.44,
+            8.91
+          ]
+        }
+      ],
+      "frames": 576000,
+      "ltas_eq_gains_db": [
+        0.6495391313535592,
+        0.5070738792122312,
+        0.4842314729904765,
+        1.1864742048898265,
+        1.846809908109603,
+        3.2524294500357787,
+        12.391328838251187
+      ],
+      "tail_placements": [],
+      "target_and_decoy_spans_ms": [
+        [
+          5548,
+          6128
+        ]
+      ],
+      "timeline_notes": {},
+      "turns": [
+        {
+          "asset_id": "fleurs_test_15574294182465851970",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/mix_01_turn01.wav",
+          "role": "接听者",
+          "room_response": "rir_booth_234",
+          "selected_text": "遵守所有的标志并密切注意安全警告",
+          "source_native_frames": [
+            60320,
+            116320
+          ],
+          "span_s": [
+            0.82,
+            4.32
+          ],
+          "turn_order": 1,
+          "voice": "A"
+        },
+        {
+          "asset_id": "fleurs_test_14674897738593297544",
+          "bus": "local",
+          "dry_reference": "dry_dialogue/mix_01_turn02.wav",
+          "role": "留言者",
+          "room_response": "rir_booth_230",
+          "selected_text": "全年交通也几乎不会中断",
+          "source_native_frames": [
+            58080,
+            96000
+          ],
+          "span_s": [
+            5.2,
+            7.57
+          ],
+          "turn_order": 2,
+          "voice": "B"
+        }
+      ]
+    },
+    "mix_02": {
+      "events": [
+        {
+          "asset_id": "fsd_275580",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -16.260945282415694,
+            "hf_8000_16000_db": -4.99390522842295,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -17.646462170912784,
+            "sample_peak_dbfs": -6.700147022230302,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 2420.398361466572
+          },
+          "role": "broadband_collision",
+          "span_s": [
+            7.743,
+            8.223
+          ]
+        },
+        {
+          "asset_id": "fsd_157150",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -52.612100722485565,
+            "hf_8000_16000_db": -53.17852406750993,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -20.404686560911358,
+            "sample_peak_dbfs": -12.852211403623876,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 535.771371212856
+          },
+          "role": "legal_midroom_clatter",
+          "span_s": [
+            4.1,
+            4.66
+          ]
+        },
+        {
+          "asset_id": "fsd_195522",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -55.0939712927433,
+            "hf_8000_16000_db": -55.517147596636285,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -36.03204924626774,
+            "sample_peak_dbfs": -17.675821941008905,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 225.82379452460336
+          },
+          "role": "distant_roll",
+          "span_s": [
+            9.22,
+            11.37
+          ]
+        },
+        {
+          "asset_id": "fsd_275585",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -3.7136056930914174,
+            "hf_8000_16000_db": -12.127470666479205,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -21.438759149985952,
+            "sample_peak_dbfs": -9.003227102641187,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 5082.900370423388
+          },
+          "role": "collision_followthrough",
+          "span_s": [
+            7.866,
+            8.236
+          ]
+        }
+      ],
+      "frames": 576000,
+      "ltas_eq_gains_db": [
+        0.3874111160759995,
+        0.192257761528289,
+        -0.5795221054500708,
+        -0.06438464149591426,
+        -0.20297445321693033,
+        -0.21527844087648731,
+        1.0864095984446636
+      ],
+      "tail_placements": [
+        {
+          "asset_id": "fleurs_test_15504909343560718463",
+          "defect": true,
+          "dry_voiced_overlap_ms": 200,
+          "mask_onset_s": 7.772,
+          "sample_interval_s": 0.46
+        }
+      ],
+      "target_and_decoy_spans_ms": [
+        [
+          7600,
+          8240
+        ]
+      ],
+      "timeline_notes": {
+        "mask_onsets_s": [
+          7.772
+        ]
+      },
+      "turns": [
+        {
+          "asset_id": "fleurs_test_6735471425702786619",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/mix_02_turn01.wav",
+          "role": "留言者",
+          "room_response": "rir_office_262",
+          "selected_text": "该车辆被拖离事故现场",
+          "source_native_frames": [
+            59680,
+            96640
+          ],
+          "span_s": [
+            0.55,
+            2.86
+          ],
+          "turn_order": 1,
+          "voice": "A"
+        },
+        {
+          "asset_id": "fleurs_test_15504909343560718463",
+          "bus": "local",
+          "dry_reference": "dry_dialogue/mix_02_turn02.wav",
+          "role": "接听者",
+          "room_response": "rir_office_258",
+          "selected_text": "向北可轻松抵达浪漫迷人的辛特拉镇",
+          "source_native_frames": [
+            9120,
+            56960
+          ],
+          "span_s": [
+            5.12,
+            8.11
+          ],
+          "turn_order": 2,
+          "voice": "B"
+        }
+      ]
+    },
+    "mix_03": {
+      "events": [
+        {
+          "asset_id": "fsd_206171",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -6.8214754411675935,
+            "hf_8000_16000_db": -19.805199012945288,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -28.013405816201104,
+            "sample_peak_dbfs": -5.27929631800406,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 2616.0646296099967
+          },
+          "role": "cup_at_desk",
+          "span_s": [
+            5.7,
+            6.25
+          ]
+        },
+        {
+          "asset_id": "fsd_234855",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -12.980639471728727,
+            "hf_8000_16000_db": -13.723619458515145,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -33.00190240605366,
+            "sample_peak_dbfs": -4.5867987476348935,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 597.643638361523
+          },
+          "role": "walk_to_grab",
+          "span_s": [
+            6.23,
+            7.42
+          ]
+        },
+        {
+          "asset_id": "fsd_125385",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -10.914522521860901,
+            "hf_8000_16000_db": -4.843269870020425,
+            "ild_db": -2.489269024887293,
+            "lr_correlation": 1.0000000000000016,
+            "rms_dbfs": -23.00468327463729,
+            "sample_peak_dbfs": 5.967575567331542,
+            "side_to_mid_db": -16.93461564782401,
+            "spectral_centroid_hz": 10508.368230248536
+          },
+          "role": "keyring_grab",
+          "span_s": [
+            7.48,
+            8.05
+          ]
+        },
+        {
+          "asset_id": "fsd_119844",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -5.415632664669879,
+            "hf_8000_16000_db": -8.741901395692851,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -29.074998789589948,
+            "sample_peak_dbfs": -6.7000267155393285,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 7171.171818509217
+          },
+          "role": "legitimate_small_metal",
+          "span_s": [
+            9.47,
+            10.0
+          ]
+        },
+        {
+          "asset_id": "fsd_26792",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -27.334315939465228,
+            "hf_8000_16000_db": -48.15879649615744,
+            "ild_db": 0.507580317038992,
+            "lr_correlation": 0.9844965937832831,
+            "rms_dbfs": -36.94934591865614,
+            "sample_peak_dbfs": -22.296619260628926,
+            "side_to_mid_db": -20.622089399570566,
+            "spectral_centroid_hz": 627.0703527588013
+          },
+          "role": "rain_street_vehicle",
+          "span_s": [
+            10.06,
+            11.88
+          ]
+        }
+      ],
+      "frames": 576000,
+      "ltas_eq_gains_db": [
+        -1.0134817246939278,
+        1.6158963183970498,
+        1.3776763169011432,
+        -0.3978949618574433,
+        -1.540913440802524,
+        -3.577987807229816,
+        -1.2783927722531274
+      ],
+      "tail_placements": [],
+      "target_and_decoy_spans_ms": [
+        [
+          7528,
+          8108
+        ],
+        [
+          1118,
+          1698
+        ]
+      ],
+      "timeline_notes": {},
+      "turns": [
+        {
+          "asset_id": "fleurs_test_6493157281990579385",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/mix_03_turn01.wav",
+          "role": "留言者",
+          "room_response": "rir_booth_234",
+          "selected_text": "桥下垂直净空 15 米",
+          "source_native_frames": [
+            10720,
+            48800
+          ],
+          "span_s": [
+            0.52,
+            2.9
+          ],
+          "turn_order": 1,
+          "voice": "B"
+        },
+        {
+          "asset_id": "fleurs_test_8601126973529337241",
+          "bus": "local",
+          "dry_reference": "dry_dialogue/mix_03_turn02.wav",
+          "role": "接听者",
+          "room_response": "rir_booth_230",
+          "selected_text": "请事先与房主联系",
+          "source_native_frames": [
+            83360,
+            112160
+          ],
+          "span_s": [
+            3.54,
+            5.34
+          ],
+          "turn_order": 2,
+          "voice": "A"
+        }
+      ]
+    },
+    "mix_04": {
+      "events": [
+        {
+          "asset_id": "fsd_30544",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -10.13772599483114,
+            "hf_8000_16000_db": -5.868774337320598,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -25.000690536973053,
+            "sample_peak_dbfs": -1.944356716749839,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 10173.662832848706
+          },
+          "role": "keys_at_independent_handling",
+          "span_s": [
+            5.68,
+            6.23
+          ]
+        },
+        {
+          "asset_id": "fsd_26010",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -12.802680850997394,
+            "hf_8000_16000_db": -14.580098878989867,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -33.06912731034232,
+            "sample_peak_dbfs": -3.4681926089548405,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 786.291656605927
+          },
+          "role": "walk_to_grab",
+          "span_s": [
+            6.64,
+            8.22
+          ]
+        },
+        {
+          "asset_id": "fsd_369910",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -2.7073217528777955,
+            "hf_8000_16000_db": -9.948242135812146,
+            "ild_db": -1.9257116527521443,
+            "lr_correlation": 0.9999999999999977,
+            "rms_dbfs": -22.800086914443188,
+            "sample_peak_dbfs": 1.1047032677673343,
+            "side_to_mid_db": -19.14053766752395,
+            "spectral_centroid_hz": 8063.361703364322
+          },
+          "role": "cup_at_grab",
+          "span_s": [
+            8.31,
+            8.65
+          ]
+        },
+        {
+          "asset_id": "fsd_390340",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -9.701899609253834,
+            "hf_8000_16000_db": -7.410034660345981,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -28.000138564968232,
+            "sample_peak_dbfs": -4.988473615762055,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 1791.6410492685511
+          },
+          "role": "legitimate_small_clink",
+          "span_s": [
+            9.45,
+            10.11
+          ]
+        },
+        {
+          "asset_id": "fsd_128124",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -28.875691673789564,
+            "hf_8000_16000_db": -50.46625801204069,
+            "ild_db": -0.06845652086860143,
+            "lr_correlation": 0.9818506375347075,
+            "rms_dbfs": -37.30354958118329,
+            "sample_peak_dbfs": -24.152611820988838,
+            "side_to_mid_db": -20.374738038303818,
+            "spectral_centroid_hz": 408.13815017467095
+          },
+          "role": "rain_street_vehicle",
+          "span_s": [
+            10.0,
+            11.87
+          ]
+        }
+      ],
+      "frames": 576000,
+      "ltas_eq_gains_db": [
+        -1.1100764139130448,
+        -0.24335843908803556,
+        0.5795221054500715,
+        0.06438464149591568,
+        0.20297445321693033,
+        -0.02951207824131501,
+        -1.1912473414486031
+      ],
+      "tail_placements": [],
+      "target_and_decoy_spans_ms": [
+        [
+          8128,
+          8708
+        ]
+      ],
+      "timeline_notes": {},
+      "turns": [
+        {
+          "asset_id": "fleurs_test_16069558065169677182",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/mix_04_turn01.wav",
+          "role": "留言者",
+          "room_response": "rir_office_262",
+          "selected_text": "再往北的广袤地区人烟稀少",
+          "source_native_frames": [
+            7040,
+            43360
+          ],
+          "span_s": [
+            0.64,
+            2.91
+          ],
+          "turn_order": 1,
+          "voice": "B"
+        },
+        {
+          "asset_id": "fleurs_test_9505945782536040528",
+          "bus": "local",
+          "dry_reference": "dry_dialogue/mix_04_turn02.wav",
+          "role": "接听者",
+          "room_response": "rir_office_258",
+          "selected_text": "要检查客舱的位置",
+          "source_native_frames": [
+            56000,
+            83520
+          ],
+          "span_s": [
+            4.13,
+            5.85
+          ],
+          "turn_order": 2,
+          "voice": "A"
+        }
+      ]
+    },
+    "mix_05": {
+      "events": [
+        {
+          "asset_id": "fsd_266191",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -39.249980600205944,
+            "hf_8000_16000_db": -53.32247914962748,
+            "ild_db": 2.0657680232622617,
+            "lr_correlation": 0.9999999999999929,
+            "rms_dbfs": -29.49361283468597,
+            "sample_peak_dbfs": -14.02951583123224,
+            "side_to_mid_db": -18.53606234585421,
+            "spectral_centroid_hz": 558.2444819484443
+          },
+          "role": "remote_public_place",
+          "span_s": [
+            0.86,
+            9.99
+          ]
+        },
+        {
+          "asset_id": "fsd_406240",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -13.150581457914505,
+            "hf_8000_16000_db": -20.891919833324067,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -25.01896932839353,
+            "sample_peak_dbfs": -3.1223203187551714,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 1338.33267733976
+          },
+          "role": "hangup",
+          "span_s": [
+            5.51,
+            5.84
+          ]
+        },
+        {
+          "asset_id": "fsd_128124",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -29.13173844398625,
+            "hf_8000_16000_db": -54.150201170045335,
+            "ild_db": 1.556748612610754,
+            "lr_correlation": 0.984030261570002,
+            "rms_dbfs": -39.15782388298307,
+            "sample_peak_dbfs": -21.406823333695296,
+            "side_to_mid_db": -17.94906186071963,
+            "spectral_centroid_hz": 457.0875105664803
+          },
+          "role": "rain_street_vehicle",
+          "span_s": [
+            5.44,
+            8.04
+          ]
+        },
+        {
+          "asset_id": "fsd_234855",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -23.383902347866922,
+            "hf_8000_16000_db": -37.722195676391614,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -36.0010883666811,
+            "sample_peak_dbfs": -7.170364570809561,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 384.4602556870776
+          },
+          "role": "local_movement",
+          "span_s": [
+            6.74,
+            8.0
+          ]
+        },
+        {
+          "asset_id": "fsd_353105",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -11.842156659189062,
+            "hf_8000_16000_db": -20.412249414649203,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -40.86363442241307,
+            "sample_peak_dbfs": -21.46647422883433,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 1431.9527217117836
+          },
+          "role": "legitimate_table_contact",
+          "span_s": [
+            7.77,
+            8.24
+          ]
+        }
+      ],
+      "frames": 576000,
+      "ltas_eq_gains_db": [
+        0.021271769363133297,
+        -2.6147839675756743,
+        -5.241862967294478,
+        -1.0419432798178336,
+        -1.0253343497704153,
+        -0.3532227170226587,
+        15.0
+      ],
+      "tail_placements": [],
+      "target_and_decoy_spans_ms": [
+        [
+          5954,
+          6694
+        ]
+      ],
+      "timeline_notes": {
+        "hangups_s": [
+          5.67
+        ]
+      },
+      "turns": [
+        {
+          "asset_id": "fleurs_test_6389647066374133474",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/mix_05_turn01.wav",
+          "role": "留言者",
+          "room_response": "rir_office_262",
+          "selected_text": "地铁里的定期广播只有加泰罗尼亚语",
+          "source_native_frames": [
+            10560,
+            58720
+          ],
+          "span_s": [
+            1.03,
+            4.04
+          ],
+          "turn_order": 1,
+          "voice": "A"
+        },
+        {
+          "asset_id": "fleurs_test_1612344798246289279",
+          "bus": "local",
+          "dry_reference": "dry_dialogue/mix_05_turn02.wav",
+          "role": "接听者",
+          "room_response": "rir_office_258",
+          "selected_text": "也许能找到提供培训的当地公司的地址",
+          "source_native_frames": [
+            72000,
+            121920
+          ],
+          "span_s": [
+            8.25,
+            11.37
+          ],
+          "turn_order": 2,
+          "voice": "B"
+        }
+      ]
+    },
+    "mix_06": {
+      "events": [
+        {
+          "asset_id": "fsd_387209",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -10.066351103368342,
+            "hf_8000_16000_db": -2.3967824640158715,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -16.544085249760844,
+            "sample_peak_dbfs": -7.229230149572421,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 8755.621969656788
+          },
+          "role": "broadband_collision",
+          "span_s": [
+            7.222,
+            7.912
+          ]
+        },
+        {
+          "asset_id": "fsd_331965",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -5.380438201021089,
+            "hf_8000_16000_db": -4.041632573217388,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -20.094626514787652,
+            "sample_peak_dbfs": 8.121075653513115,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 9819.2157673149
+          },
+          "role": "independent_clatter",
+          "span_s": [
+            4.37,
+            4.92
+          ]
+        },
+        {
+          "asset_id": "fsd_17926",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -21.36306336648161,
+            "hf_8000_16000_db": -68.1930528414558,
+            "ild_db": 1.7699020139097645,
+            "lr_correlation": 0.9929111569190735,
+            "rms_dbfs": -36.192869784639456,
+            "sample_peak_dbfs": -17.112941726200958,
+            "side_to_mid_db": -18.58067417430993,
+            "spectral_centroid_hz": 1629.1169058228627
+          },
+          "role": "rain_street_vehicle",
+          "span_s": [
+            9.29,
+            11.34
+          ]
+        },
+        {
+          "asset_id": "fsd_331965",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -7.294301239408105,
+            "hf_8000_16000_db": -3.259252445889145,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -25.05638079618043,
+            "sample_peak_dbfs": -9.100012425973537,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 10396.937601191488
+          },
+          "role": "collision_followthrough",
+          "span_s": [
+            7.41,
+            7.77
+          ]
+        }
+      ],
+      "frames": 576000,
+      "ltas_eq_gains_db": [
+        2.288119140290965,
+        3.2851207042309305,
+        2.546044558850457,
+        1.9351397121563254,
+        -1.5076420458216702,
+        0.45007062776960116,
+        -5.131910885195011
+      ],
+      "tail_placements": [
+        {
+          "asset_id": "fleurs_test_1215560656800460606",
+          "defect": true,
+          "dry_voiced_overlap_ms": 200,
+          "mask_onset_s": 7.326,
+          "sample_interval_s": 0.46
+        }
+      ],
+      "target_and_decoy_spans_ms": [
+        [
+          7170,
+          7790
+        ]
+      ],
+      "timeline_notes": {
+        "mask_onsets_s": [
+          7.326
+        ]
+      },
+      "turns": [
+        {
+          "asset_id": "fleurs_test_3997737225487941683",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/mix_06_turn01.wav",
+          "role": "留言者",
+          "room_response": "rir_booth_234",
+          "selected_text": "向北可轻松抵达浪漫迷人的辛特拉镇",
+          "source_native_frames": [
+            9600,
+            60480
+          ],
+          "span_s": [
+            0.77,
+            3.95
+          ],
+          "turn_order": 1,
+          "voice": "A"
+        },
+        {
+          "asset_id": "fleurs_test_1215560656800460606",
+          "bus": "local",
+          "dry_reference": "dry_dialogue/mix_06_turn02.wav",
+          "role": "接听者",
+          "room_response": "rir_booth_230",
+          "selected_text": "而且需要更硬的滑雪板和靴子",
+          "source_native_frames": [
+            163600,
+            200960
+          ],
+          "span_s": [
+            5.51,
+            7.845
+          ],
+          "turn_order": 2,
+          "voice": "B"
+        }
+      ]
+    },
+    "scene_01": {
+      "events": [
+        {
+          "asset_id": "fsd_71222",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -14.712163005718391,
+            "hf_8000_16000_db": -12.778548921183916,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -33.38239900320836,
+            "sample_peak_dbfs": -16.272148718180492,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 302.5054485946086
+          },
+          "role": "phone_vibration",
+          "span_s": [
+            0.08,
+            0.74
+          ]
+        },
+        {
+          "asset_id": "fsd_17926",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -21.50423435862193,
+            "hf_8000_16000_db": -64.4205755654998,
+            "ild_db": 0.2833946113169588,
+            "lr_correlation": 0.9856678869495852,
+            "rms_dbfs": -32.68562384645829,
+            "sample_peak_dbfs": -17.147267015549673,
+            "side_to_mid_db": -21.258750179834777,
+            "spectral_centroid_hz": 1043.6624378879594
+          },
+          "role": "rain_street_vehicle",
+          "span_s": [
+            5.15,
+            6.44
+          ]
+        },
+        {
+          "asset_id": "fsd_331965",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -5.572567648554758,
+            "hf_8000_16000_db": -2.541040187194628,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -28.157569177665497,
+            "sample_peak_dbfs": -2.2023089890168883,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 10070.116588136323
+          },
+          "role": "legitimate_metal_contact",
+          "span_s": [
+            6.67,
+            7.26
+          ]
+        },
+        {
+          "asset_id": "fsd_97769",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -19.726032986843055,
+            "hf_8000_16000_db": -56.371400459958814,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -35.49986185170995,
+            "sample_peak_dbfs": -19.4576818102644,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 342.53207182524096
+          },
+          "role": "recorded_arpeggio",
+          "span_s": [
+            13.25,
+            15.89
+          ]
+        },
+        {
+          "asset_id": "fsd_69307",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -24.65613174775248,
+            "hf_8000_16000_db": -67.83445462341982,
+            "ild_db": 2.0657680232622635,
+            "lr_correlation": 1.0000000000000069,
+            "rms_dbfs": -30.163443539333464,
+            "sample_peak_dbfs": -12.377828380212108,
+            "side_to_mid_db": -18.53606234585421,
+            "spectral_centroid_hz": 1075.7890961093892
+          },
+          "role": "remote_public_place",
+          "span_s": [
+            17.76,
+            27.42
+          ]
+        },
+        {
+          "asset_id": "fsd_387209",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -11.46689181544571,
+            "hf_8000_16000_db": -6.148508779784121,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -17.657646314169607,
+            "sample_peak_dbfs": -7.200016825905056,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 5822.229142594297
+          },
+          "role": "broadband_collision",
+          "span_s": [
+            23.218,
+            24.048
+          ]
+        },
+        {
+          "asset_id": "fsd_406233",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -15.384038920018682,
+            "hf_8000_16000_db": -19.714531030037744,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -27.340876569207154,
+            "sample_peak_dbfs": -6.292208510149622,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 793.1496731029584
+          },
+          "role": "hangup",
+          "span_s": [
+            24.34,
+            24.74
+          ]
+        },
+        {
+          "asset_id": "fsd_26792",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -27.626339840979277,
+            "hf_8000_16000_db": -47.129488434421354,
+            "ild_db": -1.0608208305021902,
+            "lr_correlation": 0.9827761085608574,
+            "rms_dbfs": -38.50012717921982,
+            "sample_peak_dbfs": -22.980480378174818,
+            "side_to_mid_db": -19.063636595853644,
+            "spectral_centroid_hz": 555.9788284970062
+          },
+          "role": "rain_street_vehicle",
+          "span_s": [
+            24.18,
+            27.62
+          ]
+        },
+        {
+          "asset_id": "fsd_328188",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -22.312494991314338,
+            "hf_8000_16000_db": -42.641041210273116,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -28.93073946987847,
+            "sample_peak_dbfs": -21.539919513339306,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 432.78650084585814
+          },
+          "role": "recorded_busy",
+          "span_s": [
+            26.37,
+            28.0
+          ]
+        },
+        {
+          "asset_id": "commons_157415526",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -42.13024398856576,
+            "hf_8000_16000_db": -55.46938384008164,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -32.52997670816123,
+            "sample_peak_dbfs": -10.588796645494154,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 69.74937312279339
+          },
+          "role": "heartbeat",
+          "span_s": [
+            28.28,
+            30.51
+          ]
+        },
+        {
+          "asset_id": "fsd_31939",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -22.489274142746794,
+            "hf_8000_16000_db": -38.968327740860964,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -32.205566407905735,
+            "sample_peak_dbfs": -4.433210389390252,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 1939.3708946398676
+          },
+          "role": "room_clock",
+          "span_s": [
+            31.22,
+            33.4
+          ]
+        },
+        {
+          "asset_id": "fsd_234855",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -13.561196684295702,
+            "hf_8000_16000_db": -14.232980576796477,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -30.8055414482795,
+            "sample_peak_dbfs": -0.2592307683519612,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 370.6666733614068
+          },
+          "role": "walk_to_grab",
+          "span_s": [
+            33.06,
+            34.83
+          ]
+        },
+        {
+          "asset_id": "fsd_35835",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -8.077827246973046,
+            "hf_8000_16000_db": -17.502446014949573,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -24.01519565207678,
+            "sample_peak_dbfs": 1.7781264317473766,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 4140.110988638998
+          },
+          "role": "cup_at_grab",
+          "span_s": [
+            34.93,
+            35.55
+          ]
+        },
+        {
+          "asset_id": "fsd_157916",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -9.344254450123415,
+            "hf_8000_16000_db": -2.051273041966729,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -26.593334572151072,
+            "sample_peak_dbfs": -1.1884280801888187,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 11984.100869243895
+          },
+          "role": "keys_at_separate_action",
+          "span_s": [
+            36.09,
+            36.99
+          ]
+        },
+        {
+          "asset_id": "fsd_128178",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -11.484109418128304,
+            "hf_8000_16000_db": -12.248415207825335,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -25.500026913133482,
+            "sample_peak_dbfs": -2.925071120550161,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 2467.2692801456215
+          },
+          "role": "misleading_latch",
+          "span_s": [
+            39.72,
+            40.62
+          ]
+        },
+        {
+          "asset_id": "fsd_257373",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -17.52311493475069,
+            "hf_8000_16000_db": -18.634490870867083,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -24.301649429379463,
+            "sample_peak_dbfs": -7.852697494156341,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 629.8268259156132
+          },
+          "role": "door_leaf",
+          "span_s": [
+            41.62,
+            42.92
+          ]
+        },
+        {
+          "asset_id": "fsd_236293",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -9.243152482196711,
+            "hf_8000_16000_db": -8.866444612791472,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -28.31280236930269,
+            "sample_peak_dbfs": -0.03355453429404278,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 3796.4529548670735
+          },
+          "role": "water_steps",
+          "span_s": [
+            43.41,
+            46.02
+          ]
+        },
+        {
+          "asset_id": "fsd_197738",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -18.910152004904923,
+            "hf_8000_16000_db": -26.043696977370566,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -35.86120674772771,
+            "sample_peak_dbfs": -23.25402621803527,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 307.93913940887745
+          },
+          "role": "distant_thunder",
+          "span_s": [
+            45.07,
+            47.32
+          ]
+        }
+      ],
+      "frames": 2304000,
+      "ltas_eq_gains_db": [
+        -0.4779253696639927,
+        0.7971498068213307,
+        0.34774303731905293,
+        0.22337777615115542,
+        -0.40779980104086777,
+        -0.44585634825940734,
+        -1.1208143662969121
+      ],
+      "tail_placements": [
+        {
+          "asset_id": "fleurs_test_2281395039953267780",
+          "defect": true,
+          "dry_voiced_overlap_ms": 180,
+          "mask_onset_s": 23.318,
+          "sample_interval_s": 0.46
+        }
+      ],
+      "target_and_decoy_spans_ms": [
+        [
+          10678,
+          11258
+        ],
+        [
+          23178,
+          23808
+        ],
+        [
+          24978,
+          25558
+        ],
+        [
+          28498,
+          29078
+        ],
+        [
+          34998,
+          35578
+        ],
+        [
+          39900,
+          40650
+        ],
+        [
+          5544,
+          6284
+        ]
+      ],
+      "timeline_notes": {
+        "busy_end_s": 27.94,
+        "hangups_s": [
+          24.57
+        ],
+        "mask_onsets_s": [
+          23.318
+        ]
+      },
+      "turns": [
+        {
+          "asset_id": "fleurs_test_6484078875722223530",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/scene_01_turn01.wav",
+          "role": "留言者",
+          "room_response": "rir_office_262",
+          "selected_text": "大桥预计将于 2017 年 9 月全面投入使用",
+          "source_native_frames": [
+            10560,
+            76800
+          ],
+          "span_s": [
+            0.77,
+            4.91
+          ],
+          "turn_order": 1,
+          "voice": "A"
+        },
+        {
+          "asset_id": "fleurs_test_10112798408996336578",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/scene_01_turn02.wav",
+          "role": "接听者",
+          "room_response": "rir_booth_234",
+          "selected_text": "在罗卡角停靠",
+          "source_native_frames": [
+            87680,
+            111520
+          ],
+          "span_s": [
+            8.06,
+            9.55
+          ],
+          "turn_order": 2,
+          "voice": "B"
+        },
+        {
+          "asset_id": "fleurs_test_18328957478976177578",
+          "bus": "local",
+          "dry_reference": "dry_dialogue/scene_01_turn03.wav",
+          "role": "留言者",
+          "room_response": "rir_booth_230",
+          "selected_text": "大桥预计将于 2017 年 9 月全面投入使用",
+          "source_native_frames": [
+            9440,
+            68160
+          ],
+          "span_s": [
+            10.42,
+            14.09
+          ],
+          "turn_order": 3,
+          "voice": "A"
+        },
+        {
+          "asset_id": "fleurs_test_6847838456051779812",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/scene_01_turn04.wav",
+          "role": "留言者",
+          "room_response": "rir_booth_234",
+          "selected_text": "在这些地方购买酒水和烟草等产品特别划算",
+          "source_native_frames": [
+            85120,
+            154080
+          ],
+          "span_s": [
+            15.4,
+            19.71
+          ],
+          "turn_order": 4,
+          "voice": "A"
+        },
+        {
+          "asset_id": "fleurs_test_2281395039953267780",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/scene_01_turn05.wav",
+          "role": "留言者",
+          "room_response": "rir_office_262",
+          "selected_text": "可以离开该岛，前往对面的九龙海滨",
+          "source_native_frames": [
+            54240,
+            109280
+          ],
+          "span_s": [
+            20.6,
+            24.04
+          ],
+          "turn_order": 5,
+          "voice": "A"
+        },
+        {
+          "asset_id": "fleurs_test_14720635504457340087",
+          "bus": "local",
+          "dry_reference": "dry_dialogue/scene_01_turn06.wav",
+          "role": "接听者",
+          "room_response": "rir_office_258",
+          "selected_text": "遗憾的是，研究车流很困难",
+          "source_native_frames": [
+            9280,
+            38080
+          ],
+          "span_s": [
+            37.73,
+            39.53
+          ],
+          "turn_order": 6,
+          "voice": "B"
+        }
+      ]
+    },
+    "scene_02": {
+      "events": [
+        {
+          "asset_id": "fsd_118080",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -40.081094239277775,
+            "hf_8000_16000_db": -33.10393138604311,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -36.68836343012458,
+            "sample_peak_dbfs": -30.07978848916395,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 246.0604175675981
+          },
+          "role": "device_vibration",
+          "span_s": [
+            0.06,
+            0.6
+          ]
+        },
+        {
+          "asset_id": "fsd_142594",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -16.938549924638316,
+            "hf_8000_16000_db": -9.611675062508596,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -23.706429073778793,
+            "sample_peak_dbfs": -6.765837811951286,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 685.6596083657101
+          },
+          "role": "post_word_release_clatter",
+          "span_s": [
+            13.593,
+            13.878
+          ]
+        },
+        {
+          "asset_id": "fsd_387209",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -7.860256055139365,
+            "hf_8000_16000_db": -3.5480728000851864,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -20.79485452748306,
+            "sample_peak_dbfs": -8.715869709949772,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 8870.34342349318
+          },
+          "role": "post_word_release_impact",
+          "span_s": [
+            13.58,
+            14.16
+          ]
+        },
+        {
+          "asset_id": "fsd_185058",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -24.496114109356576,
+            "hf_8000_16000_db": -45.337520654006376,
+            "ild_db": 2.0657680232622635,
+            "lr_correlation": 0.9999999999999855,
+            "rms_dbfs": -29.670436495038768,
+            "sample_peak_dbfs": -14.10439406533115,
+            "side_to_mid_db": -18.53606234585421,
+            "spectral_centroid_hz": 833.1512526620925
+          },
+          "role": "remote_public_place",
+          "span_s": [
+            16.64,
+            20.01
+          ]
+        },
+        {
+          "asset_id": "fsd_406233",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -15.698897325587758,
+            "hf_8000_16000_db": -19.50539339807625,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -25.003047344506484,
+            "sample_peak_dbfs": -3.166213721263676,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 1364.0479927660665
+          },
+          "role": "hangup_first",
+          "span_s": [
+            19.89,
+            20.26
+          ]
+        },
+        {
+          "asset_id": "fsd_128124",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -28.08720176205224,
+            "hf_8000_16000_db": -51.45470646836658,
+            "ild_db": 0.8299093979433735,
+            "lr_correlation": 0.9811832803054868,
+            "rms_dbfs": -32.44326957931639,
+            "sample_peak_dbfs": -17.218008588752703,
+            "side_to_mid_db": -19.289913252369548,
+            "spectral_centroid_hz": 540.9757121231181
+          },
+          "role": "rain_street_vehicle",
+          "span_s": [
+            19.72,
+            23.02
+          ]
+        },
+        {
+          "asset_id": "fsd_126036",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -29.526390442082725,
+            "hf_8000_16000_db": -54.04426523929963,
+            "ild_db": 0.43963292511401,
+            "lr_correlation": 0.9963602067860877,
+            "rms_dbfs": -35.03059919369944,
+            "sample_peak_dbfs": -18.969251266488016,
+            "side_to_mid_db": -26.084653898838095,
+            "spectral_centroid_hz": 354.68067788977135
+          },
+          "role": "local_engine_through_window",
+          "span_s": [
+            20.06,
+            22.19
+          ]
+        },
+        {
+          "asset_id": "fsd_234855",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -14.516478614802633,
+            "hf_8000_16000_db": -14.864851735326521,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -36.02396900806785,
+            "sample_peak_dbfs": -9.719258182661434,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 365.91523379462365
+          },
+          "role": "local_room_movement",
+          "span_s": [
+            20.09,
+            21.27
+          ]
+        },
+        {
+          "asset_id": "fsd_422262",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -8.02798866868722,
+            "hf_8000_16000_db": -3.2199704713718678,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -29.62468980499604,
+            "sample_peak_dbfs": -8.267369197602658,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 12903.910999004705
+          },
+          "role": "latch",
+          "span_s": [
+            23.5,
+            24.45
+          ]
+        },
+        {
+          "asset_id": "fsd_69387",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -5.0181265925555465,
+            "hf_8000_16000_db": -14.246023881012256,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -25.97406122785773,
+            "sample_peak_dbfs": -7.950120576149557,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 2945.486850434321
+          },
+          "role": "door_leaf",
+          "span_s": [
+            24.85,
+            25.79
+          ]
+        },
+        {
+          "asset_id": "fsd_321594",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -15.309086705764901,
+            "hf_8000_16000_db": -27.562603585755706,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -32.06669123246924,
+            "sample_peak_dbfs": -14.733140736792787,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 493.32923302790493
+          },
+          "role": "wet_steps",
+          "span_s": [
+            26.18,
+            27.9
+          ]
+        },
+        {
+          "asset_id": "fsd_69307",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -27.496900715650856,
+            "hf_8000_16000_db": -74.24959705476114,
+            "ild_db": 2.0657680232622617,
+            "lr_correlation": 1.0000000000000004,
+            "rms_dbfs": -28.991505258633595,
+            "sample_peak_dbfs": -11.818271663864003,
+            "side_to_mid_db": -18.53606234585421,
+            "spectral_centroid_hz": 1042.1206989013067
+          },
+          "role": "remote_public_place",
+          "span_s": [
+            28.08,
+            33.96
+          ]
+        },
+        {
+          "asset_id": "fsd_406233",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -300.0,
+            "hf_8000_16000_db": -300.0,
+            "ild_db": -300.0,
+            "lr_correlation": 0.0,
+            "rms_dbfs": -300.0,
+            "sample_peak_dbfs": -300.0,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 0.0
+          },
+          "role": "hangup_second",
+          "span_s": [
+            30.79,
+            31.2
+          ]
+        },
+        {
+          "asset_id": "fsd_234855",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -13.738041330217497,
+            "hf_8000_16000_db": -14.014640118131265,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -34.80353416831899,
+            "sample_peak_dbfs": -6.8928377822840226,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 481.87518279516934
+          },
+          "role": "local_handling_after_hangup",
+          "span_s": [
+            31.41,
+            32.51
+          ]
+        },
+        {
+          "asset_id": "fsd_188693",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -20.820651196422556,
+            "hf_8000_16000_db": -33.01190262125242,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -30.40000032266942,
+            "sample_peak_dbfs": -25.23794766174467,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 1381.5344804109604
+          },
+          "role": "recorded_busy",
+          "span_s": [
+            33.8,
+            35.03
+          ]
+        },
+        {
+          "asset_id": "fsd_46722",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -36.651083837724414,
+            "hf_8000_16000_db": -57.437431544106644,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -33.78232690993804,
+            "sample_peak_dbfs": -8.715555185920822,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 397.17520437515975
+          },
+          "role": "room_clock",
+          "span_s": [
+            35.45,
+            37.89
+          ]
+        },
+        {
+          "asset_id": "commons_148521488",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -49.34085182726599,
+            "hf_8000_16000_db": -62.015972843043,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -32.60303199929315,
+            "sample_peak_dbfs": -6.711901131143266,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 93.32438113462231
+          },
+          "role": "heartbeat",
+          "span_s": [
+            37.99,
+            40.29
+          ]
+        },
+        {
+          "asset_id": "fsd_273227",
+          "metrics_before_mix": {
+            "hf_3800_7500_db": -22.59601910347884,
+            "hf_8000_16000_db": -24.59688746266019,
+            "ild_db": 0.0,
+            "lr_correlation": 1.0,
+            "rms_dbfs": -32.17273856715247,
+            "sample_peak_dbfs": -16.941577947146364,
+            "side_to_mid_db": -300.0,
+            "spectral_centroid_hz": 370.90175311913015
+          },
+          "role": "recorded_acoustic_resolution",
+          "span_s": [
+            40.55,
+            47.72
+          ]
+        }
+      ],
+      "frames": 2304000,
+      "ltas_eq_gains_db": [
+        0.4779253696639927,
+        -0.7971498068213315,
+        -0.3477430373190522,
+        -0.22337777615115614,
+        0.4077998010408692,
+        0.44585634825940734,
+        1.1208143662969121
+      ],
+      "tail_placements": [
+        {
+          "asset_id": "fleurs_test_5703077574812639383",
+          "defect": false,
+          "dry_voiced_overlap_ms": 30,
+          "mask_onset_s": 13.62,
+          "sample_interval_s": 0.46
+        }
+      ],
+      "target_and_decoy_spans_ms": [
+        [
+          5708,
+          6288
+        ],
+        [
+          13358,
+          13938
+        ],
+        [
+          20336,
+          20896
+        ],
+        [
+          24840,
+          25640
+        ],
+        [
+          31526,
+          32286
+        ],
+        [
+          36238,
+          36918
+        ]
+      ],
+      "timeline_notes": {
+        "hangups_s": [
+          20.01,
+          30.94
+        ],
+        "last_dialogue_end_s": 40.61,
+        "mask_onsets_s": [
+          13.62
+        ],
+        "resolution_seconds": 7.39
+      },
+      "turns": [
+        {
+          "asset_id": "fleurs_test_7967145515566592128",
+          "bus": "local",
+          "dry_reference": "dry_dialogue/scene_02_turn01.wav",
+          "role": "接听者",
+          "room_response": "rir_booth_230",
+          "selected_text": "亚热带风暴杰瑞 (Jerry) 今天在大西洋形成",
+          "source_native_frames": [
+            10080,
+            65280
+          ],
+          "span_s": [
+            0.38,
+            3.83
+          ],
+          "turn_order": 1,
+          "voice": "A"
+        },
+        {
+          "asset_id": "fleurs_test_14421904810944330125",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/scene_02_turn02.wav",
+          "role": "留言者",
+          "room_response": "rir_booth_234",
+          "selected_text": "强烈建议旅客注意所在地的恶劣天气风险",
+          "source_native_frames": [
+            10240,
+            68320
+          ],
+          "span_s": [
+            4.02,
+            7.65
+          ],
+          "turn_order": 2,
+          "voice": "B"
+        },
+        {
+          "asset_id": "fleurs_test_16921044831201319487",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/scene_02_turn03.wav",
+          "role": "留言者",
+          "room_response": "rir_office_262",
+          "selected_text": "可能遭遇下雪、结冰或冻结温度的情况",
+          "source_native_frames": [
+            68640,
+            115040
+          ],
+          "span_s": [
+            7.2,
+            10.1
+          ],
+          "turn_order": 3,
+          "voice": "B"
+        },
+        {
+          "asset_id": "fleurs_test_5703077574812639383",
+          "bus": "local",
+          "dry_reference": "dry_dialogue/scene_02_turn04.wav",
+          "role": "接听者",
+          "room_response": "rir_office_258",
+          "selected_text": "也许能找到提供培训的当地公司的地址",
+          "source_native_frames": [
+            64160,
+            126240
+          ],
+          "span_s": [
+            10.03,
+            13.91
+          ],
+          "turn_order": 4,
+          "voice": "A"
+        },
+        {
+          "asset_id": "fleurs_test_12753643916718343813",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/scene_02_turn05.wav",
+          "role": "留言者",
+          "room_response": "rir_booth_234",
+          "selected_text": "而沙洲和海滩是野生动物的栖息地",
+          "source_native_frames": [
+            56960,
+            98720
+          ],
+          "span_s": [
+            17.0,
+            19.61
+          ],
+          "turn_order": 5,
+          "voice": "B"
+        },
+        {
+          "asset_id": "fleurs_test_9034957386691154053",
+          "bus": "remote",
+          "dry_reference": "dry_dialogue/scene_02_turn06.wav",
+          "role": "留言者",
+          "room_response": "rir_office_262",
+          "selected_text": "该车辆被拖离事故现场",
+          "source_native_frames": [
+            64800,
+            104640
+          ],
+          "span_s": [
+            28.43,
+            30.92
+          ],
+          "turn_order": 6,
+          "voice": "B"
+        },
+        {
+          "asset_id": "fleurs_test_4959559813542108878",
+          "bus": "local",
+          "dry_reference": "dry_dialogue/scene_02_turn07.wav",
+          "role": "接听者",
+          "room_response": "rir_office_258",
+          "selected_text": "这似乎是合理的",
+          "source_native_frames": [
+            9920,
+            32320
+          ],
+          "span_s": [
+            39.21,
+            40.61
+          ],
+          "turn_order": 7,
+          "voice": "A"
+        }
+      ]
+    }
+  },
+  "lock_sha256": "a7c1f6bc03a62fc6984413ef9d6105fd7254dcbc40f4dd9f92ca9300c0f53315",
+  "recipe_sha256": "1b0c9f910b66936575649a54a13f7efaf4484ebea3297d1d02d42860948e0399",
+  "roles": {
+    "mix_01": {
+      "接听者": "复核行动安全要求",
+      "留言者": "报告交通通行状况"
+    },
+    "mix_02": {
+      "接听者": "复核可抵达的地点",
+      "留言者": "报告交通事件"
+    },
+    "mix_03": {
+      "接听者": "复核需要执行的联络动作",
+      "留言者": "报告地点及通行条件"
+    },
+    "mix_04": {
+      "接听者": "复核要检查的位置",
+      "留言者": "报告地区的情况"
+    },
+    "mix_05": {
+      "接听者": "复核查找或联络的行动",
+      "留言者": "报告公共交通的背景信息"
+    },
+    "mix_06": {
+      "接听者": "复核所需装备",
+      "留言者": "报告出行地点"
+    },
+    "scene_01": {
+      "接听者": "复核位置和车流",
+      "留言者": "播报地名、交通与现场信息"
+    },
+    "scene_02": {
+      "接听者": "复核具体状况或行动并表明判断",
+      "留言者": "播报预警与现场消息"
+    }
+  },
+  "runtime": {
+    "fir_16_to_48_sha256": "df331f763605a29c70d941d648c58099abd6bc7ef1661d84d26a5eb1f7119031",
+    "libsndfile": "1.2.2",
+    "numpy": "2.4.6",
+    "python": "3.11.9",
+    "scipy": "1.17.1",
+    "soundfile": "0.14.0"
+  },
+  "schema_version": 1,
+  "source_window_overlap_count": 0,
+  "total_frames": 8064000
+}

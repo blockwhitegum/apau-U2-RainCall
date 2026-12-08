@@ -1,0 +1,118 @@
+{
+  "identical_wav_and_pcm_and_task": true,
+  "offline": true,
+  "runs": [
+    {
+      "audio": {
+        "mix_01": {
+          "pcm_sha256": "3519887771fea9853018082f75581836b0d04a3ffc9ff223342a63d57bdba54e",
+          "wav_sha256": "a7771783154a6651ca87e46869705f1b85d1a12f2cf0a3b1ab9326c48275333b"
+        },
+        "mix_02": {
+          "pcm_sha256": "cfb2e66ded6fb3e3b68689c9a20b9f9565a7e86ec2760a6747509c5fb494d03c",
+          "wav_sha256": "46bc55a64beb76d7ab7cfe948dfd1a733d025b950c5a68dcc227dda05f719294"
+        },
+        "mix_03": {
+          "pcm_sha256": "5a142ca5e7faf25e9de17be43b1204dfabac38bad0ee1cee0454044915298767",
+          "wav_sha256": "342102b02f99d269f4fa689bd0c89f804fcb25bdfbee8bc265b6e2f0b9c98446"
+        },
+        "mix_04": {
+          "pcm_sha256": "fb48ee4d7ad0ab887a4bf2c4fef5cace07546cca6b188a2c17f6e30c71b382cd",
+          "wav_sha256": "68e55c8c77de1d0ba5a43b5c8fe020d706d18682aca851c03468ae16e57cfb87"
+        },
+        "mix_05": {
+          "pcm_sha256": "98552a60c9a684e9f3d9dd11ef6390a53ee5819def18228a3f4923e81c444ea5",
+          "wav_sha256": "4916eb779caaff2deec19e8e8c8c1cdef576b9470d3231e0d2dc19173fbf4ca2"
+        },
+        "mix_06": {
+          "pcm_sha256": "fc3373567108fe196f4d6f993523a26a5e08d2cb13255c3b3c768860162d0068",
+          "wav_sha256": "3f267c5ef52b0e1012a87e3509047badb0206f2adbc50411d50f7d8cfd16e6d5"
+        },
+        "scene_01": {
+          "pcm_sha256": "b3abe4f7a6f7e159bc486abdde3d117b98ec5920fdaa57c4a1c71d0675120274",
+          "wav_sha256": "5d67f51f757a6088b806a10264be0e1f60beb36ace1a5b14ce1f24a5f9fddab8"
+        },
+        "scene_02": {
+          "pcm_sha256": "b98a0cd1283ca776de780d08197b8b618573cd7bb4793aaba2b696803b0b99ee",
+          "wav_sha256": "c09d1208b7a2b900fe17a69b65bc0f8de341fc5141205cba0ce6c7218f4d95cc"
+        }
+      },
+      "locked_files": {
+        "input/answer_contract.json": "cc886c8151075389ea2c2c9f6c6dea607bb768eae017fb274a39858dc0a7ad2f",
+        "input/prompt.md": "dc711a04f260ce7efbe811fdd936ca58f6cc3110efe877ee7a35a473a87866c7",
+        "input/review_windows.json": "365d4d675e9749c365bea3a06b5c32bb279a2320542e74c513e3a3f51153a8a9",
+        "input/work_orders.json": "af70224d7adebac357318db2372b5d6691d72f3eb37e3738d1631614320be19f",
+        "private/event_windows.json": "1f99f0ba1b053f398542f485de00e483f8d0baa1245a56a8f868b0702602909c",
+        "private/ground_truth.json": "4c8641c82b0049f1b1b0f98c138540b5a9af877653e506421060219537f27f87",
+        "private/gt_answer.json": "663d80f71290060936535762c74c9815b58325d36fbb95693adab7ae9c8e1e20",
+        "private/judge_config.json": "87c487ad91ccfd2568cad4ea8ad00d5a7914009fc1acbdd453dd07559ea2ce8e",
+        "private/render_manifest.json": "1768998888a574a543e148592f71fbb69a4f9866729d6a4d18cb5af5e9e32c41",
+        "private/rubric.json": "4ae4d3ae94467e98b55144b19d49c3a07847d98cc841e08a9df4883b44b3b615",
+        "private/source_lock.json": "64a82a1031dc8d0d689af39406f1a20353abf05e3f88cd4b355fb77af8dfc662"
+      },
+      "run": 1,
+      "task_sha256": "982cb757386324618036c37d650c7e2e730f5e27baa432f9a9efdccf288f5c90"
+    },
+    {
+      "audio": {
+        "mix_01": {
+          "pcm_sha256": "3519887771fea9853018082f75581836b0d04a3ffc9ff223342a63d57bdba54e",
+          "wav_sha256": "a7771783154a6651ca87e46869705f1b85d1a12f2cf0a3b1ab9326c48275333b"
+        },
+        "mix_02": {
+          "pcm_sha256": "cfb2e66ded6fb3e3b68689c9a20b9f9565a7e86ec2760a6747509c5fb494d03c",
+          "wav_sha256": "46bc55a64beb76d7ab7cfe948dfd1a733d025b950c5a68dcc227dda05f719294"
+        },
+        "mix_03": {
+          "pcm_sha256": "5a142ca5e7faf25e9de17be43b1204dfabac38bad0ee1cee0454044915298767",
+          "wav_sha256": "342102b02f99d269f4fa689bd0c89f804fcb25bdfbee8bc265b6e2f0b9c98446"
+        },
+        "mix_04": {
+          "pcm_sha256": "fb48ee4d7ad0ab887a4bf2c4fef5cace07546cca6b188a2c17f6e30c71b382cd",
+          "wav_sha256": "68e55c8c77de1d0ba5a43b5c8fe020d706d18682aca851c03468ae16e57cfb87"
+        },
+        "mix_05": {
+          "pcm_sha256": "98552a60c9a684e9f3d9dd11ef6390a53ee5819def18228a3f4923e81c444ea5",
+          "wav_sha256": "4916eb779caaff2deec19e8e8c8c1cdef576b9470d3231e0d2dc19173fbf4ca2"
+        },
+        "mix_06": {
+          "pcm_sha256": "fc3373567108fe196f4d6f993523a26a5e08d2cb13255c3b3c768860162d0068",
+          "wav_sha256": "3f267c5ef52b0e1012a87e3509047badb0206f2adbc50411d50f7d8cfd16e6d5"
+        },
+        "scene_01": {
+          "pcm_sha256": "b3abe4f7a6f7e159bc486abdde3d117b98ec5920fdaa57c4a1c71d0675120274",
+          "wav_sha256": "5d67f51f757a6088b806a10264be0e1f60beb36ace1a5b14ce1f24a5f9fddab8"
+        },
+        "scene_02": {
+          "pcm_sha256": "b98a0cd1283ca776de780d08197b8b618573cd7bb4793aaba2b696803b0b99ee",
+          "wav_sha256": "c09d1208b7a2b900fe17a69b65bc0f8de341fc5141205cba0ce6c7218f4d95cc"
+        }
+      },
+      "locked_files": {
+        "input/answer_contract.json": "cc886c8151075389ea2c2c9f6c6dea607bb768eae017fb274a39858dc0a7ad2f",
+        "input/prompt.md": "dc711a04f260ce7efbe811fdd936ca58f6cc3110efe877ee7a35a473a87866c7",
+        "input/review_windows.json": "365d4d675e9749c365bea3a06b5c32bb279a2320542e74c513e3a3f51153a8a9",
+        "input/work_orders.json": "af70224d7adebac357318db2372b5d6691d72f3eb37e3738d1631614320be19f",
+        "private/event_windows.json": "1f99f0ba1b053f398542f485de00e483f8d0baa1245a56a8f868b0702602909c",
+        "private/ground_truth.json": "4c8641c82b0049f1b1b0f98c138540b5a9af877653e506421060219537f27f87",
+        "private/gt_answer.json": "663d80f71290060936535762c74c9815b58325d36fbb95693adab7ae9c8e1e20",
+        "private/judge_config.json": "87c487ad91ccfd2568cad4ea8ad00d5a7914009fc1acbdd453dd07559ea2ce8e",
+        "private/render_manifest.json": "1768998888a574a543e148592f71fbb69a4f9866729d6a4d18cb5af5e9e32c41",
+        "private/rubric.json": "4ae4d3ae94467e98b55144b19d49c3a07847d98cc841e08a9df4883b44b3b615",
+        "private/source_lock.json": "64a82a1031dc8d0d689af39406f1a20353abf05e3f88cd4b355fb77af8dfc662"
+      },
+      "run": 2,
+      "task_sha256": "982cb757386324618036c37d650c7e2e730f5e27baa432f9a9efdccf288f5c90"
+    }
+  ],
+  "runtime": {
+    "fir_16_to_48_sha256": "df331f763605a29c70d941d648c58099abd6bc7ef1661d84d26a5eb1f7119031",
+    "libsndfile": "1.2.2",
+    "numpy": "2.4.6",
+    "python": "3.11.9",
+    "scipy": "1.17.1",
+    "soundfile": "0.14.0"
+  },
+  "status": "PASS",
+  "task_sha256": "982cb757386324618036c37d650c7e2e730f5e27baa432f9a9efdccf288f5c90"
+}

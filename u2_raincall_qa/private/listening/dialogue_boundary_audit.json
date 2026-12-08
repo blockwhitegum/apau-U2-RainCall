@@ -1,0 +1,1120 @@
+{
+  "excerpts": {
+    "fleurs_test_10112798408996336578": {
+      "asr_segments": [
+        {
+          "end": 1280,
+          "start": 0,
+          "text": "再螺开脚停止靠"
+        }
+      ],
+      "duration_ms": 1490,
+      "energy_lead_ms": 90,
+      "energy_tail_ms": 80,
+      "native_bounds": [
+        87680,
+        111520
+      ],
+      "selected_text": "在罗卡角停靠",
+      "source_sha256": "714a1785c636060d6a8f284abcf786c876f70b07e0a8ea966c476abf1e890fe7",
+      "take": "10112798408996336578.wav",
+      "used_in": [
+        {
+          "file": "05_B.wav",
+          "span_s": [
+            2.1,
+            3.59
+          ]
+        },
+        {
+          "file": "scene_01.wav",
+          "span_s": [
+            8.06,
+            9.55
+          ]
+        }
+      ],
+      "utterance": "Scotturb 403 路公共汽车定期发车前往辛特拉 (Sintra)，在罗卡角停靠。",
+      "voiced_end_ms": 1235,
+      "voiced_start_ms": 145
+    },
+    "fleurs_test_10134195680525011353": {
+      "asr_segments": [
+        {
+          "end": 2560,
+          "start": 0,
+          "text": "这里几乎都是沙灘游泳很安全"
+        }
+      ],
+      "duration_ms": 2560,
+      "energy_lead_ms": 40,
+      "energy_tail_ms": 10,
+      "native_bounds": [
+        11520,
+        52480
+      ],
+      "selected_text": "这里几乎都是沙滩，游泳很安全",
+      "source_sha256": "52cd9b630b984ed486d69f8ee8dd841a57f875c752e1af411e0a39dabd3e00cb",
+      "take": "10134195680525011353.wav",
+      "used_in": [
+        {
+          "file": "01_A.wav",
+          "span_s": [
+            0.54,
+            3.1
+          ]
+        }
+      ],
+      "utterance": "这里几乎都是沙滩，游泳很安全，大部分地方都有新西兰圣诞树的树荫。",
+      "voiced_end_ms": 2375,
+      "voiced_start_ms": 305
+    },
+    "fleurs_test_1215560656800460606": {
+      "asr_segments": [
+        {
+          "end": 2260,
+          "start": 0,
+          "text": "而且需要更硬的化学版和学子"
+        }
+      ],
+      "duration_ms": 2335,
+      "energy_lead_ms": 60,
+      "energy_tail_ms": 55,
+      "native_bounds": [
+        163600,
+        200960
+      ],
+      "selected_text": "而且需要更硬的滑雪板和靴子",
+      "source_sha256": "3906e11bdd736cc254022608614e34da03cad540a6345e826cf438d084f2bc6c",
+      "take": "1215560656800460606.wav",
+      "used_in": [
+        {
+          "file": "03_A.wav",
+          "span_s": [
+            4.96,
+            7.295
+          ]
+        },
+        {
+          "file": "mix_06.wav",
+          "span_s": [
+            5.51,
+            7.845
+          ]
+        }
+      ],
+      "utterance": "这项活动与阿尔卑斯式滑雪旅行或登山运动相关，但通常不会进行这两项活动。这两项活动要在陡峭的地形上进行，而且需要更硬的滑雪板和靴子。",
+      "voiced_end_ms": 2135,
+      "voiced_start_ms": 135
+    },
+    "fleurs_test_12753643916718343813": {
+      "asr_segments": [
+        {
+          "end": 2560,
+          "start": 0,
+          "text": "而沙洲和海滩是野生动物的气息地"
+        }
+      ],
+      "duration_ms": 2610,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 20,
+      "native_bounds": [
+        56960,
+        98720
+      ],
+      "selected_text": "而沙洲和海滩是野生动物的栖息地",
+      "source_sha256": "18b2b67d6ebc3b1443201a391d0f51d3dcb0692398cf934cfcb897bd134fcbeb",
+      "take": "12753643916718343813.wav",
+      "used_in": [
+        {
+          "file": "06_A.wav",
+          "span_s": [
+            1.43,
+            4.04
+          ]
+        },
+        {
+          "file": "scene_02.wav",
+          "span_s": [
+            17.0,
+            19.61
+          ]
+        }
+      ],
+      "utterance": "这种沉积物是形成沙洲和海滩的必要条件，而沙洲和海滩是野生动物的栖息地。",
+      "voiced_end_ms": 2495,
+      "voiced_start_ms": 135
+    },
+    "fleurs_test_13102880023209573462": {
+      "asr_segments": [
+        {
+          "end": 2000,
+          "start": 0,
+          "text": "要檢查客艙的位置"
+        }
+      ],
+      "duration_ms": 1240,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        48320,
+        68160
+      ],
+      "selected_text": "要检查客舱的位置",
+      "source_sha256": "cca9beb2ee00679ab4bd28cff7faac210467cdc498d21778189a637ef74d852f",
+      "take": "13102880023209573462.wav",
+      "used_in": [
+        {
+          "file": "06_A.wav",
+          "span_s": [
+            8.1,
+            9.34
+          ]
+        }
+      ],
+      "utterance": "如果在冬天穿越北波罗的海，要检查客舱的位置，因为在冰面上航行会给那些受影响最严重的人带来非常可怕的噪音。",
+      "voiced_end_ms": 1125,
+      "voiced_start_ms": 365
+    },
+    "fleurs_test_14421904810944330125": {
+      "asr_segments": [
+        {
+          "end": 3840,
+          "start": 0,
+          "text": "強烈建議旅客駐於所在地的二六天氣風險"
+        }
+      ],
+      "duration_ms": 3630,
+      "energy_lead_ms": 40,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        10240,
+        68320
+      ],
+      "selected_text": "强烈建议旅客注意所在地的恶劣天气风险",
+      "source_sha256": "e70298cb9d1a8e03a885447334d1b1ec8f31fe8d51ca29e4f74055dd311fbb4a",
+      "take": "14421904810944330125.wav",
+      "used_in": [
+        {
+          "file": "02_B.wav",
+          "span_s": [
+            0.89,
+            4.52
+          ]
+        },
+        {
+          "file": "scene_02.wav",
+          "span_s": [
+            4.02,
+            7.65
+          ]
+        }
+      ],
+      "utterance": "强烈建议旅客注意所在地的恶劣天气风险，它们可能会影响旅行计划。",
+      "voiced_end_ms": 3595,
+      "voiced_start_ms": 125
+    },
+    "fleurs_test_14547706008031241011": {
+      "asr_segments": [
+        {
+          "end": 2200,
+          "start": 0,
+          "text": "而且需要更硬的滑雪板和雪子"
+        }
+      ],
+      "duration_ms": 2325,
+      "energy_lead_ms": 30,
+      "energy_tail_ms": 105,
+      "native_bounds": [
+        145200,
+        182400
+      ],
+      "selected_text": "而且需要更硬的滑雪板和靴子",
+      "source_sha256": "827d8ffe9fcfebf97f6c9a22af0f8f102718392812a27d557bc7b97360d9d7c4",
+      "take": "14547706008031241011.wav",
+      "used_in": [
+        {
+          "file": "03_B.wav",
+          "span_s": [
+            4.87,
+            7.195
+          ]
+        }
+      ],
+      "utterance": "这项活动与阿尔卑斯式滑雪旅行或登山运动相关，但通常不会进行这两项活动。这两项活动要在陡峭的地形上进行，而且需要更硬的滑雪板和靴子。",
+      "voiced_end_ms": 2135,
+      "voiced_start_ms": 145
+    },
+    "fleurs_test_14674897738593297544": {
+      "asr_segments": [
+        {
+          "end": 2300,
+          "start": 0,
+          "text": "全年交通也几乎不會中斷"
+        }
+      ],
+      "duration_ms": 2370,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        58080,
+        96000
+      ],
+      "selected_text": "全年交通也几乎不会中断",
+      "source_sha256": "a4fc70b62673886a8c89f037938061d633cc5d6885f539de8a3cd6de65eabe70",
+      "take": "14674897738593297544.wav",
+      "used_in": [
+        {
+          "file": "04_B.wav",
+          "span_s": [
+            0.36,
+            2.73
+          ]
+        },
+        {
+          "file": "mix_01.wav",
+          "span_s": [
+            5.2,
+            7.57
+          ]
+        }
+      ],
+      "utterance": "另一方面，冰雪天气在很多国家都十分常见，全年交通也几乎不会中断。",
+      "voiced_end_ms": 1885,
+      "voiced_start_ms": 295
+    },
+    "fleurs_test_14720635504457340087": {
+      "asr_segments": [
+        {
+          "end": 2000,
+          "start": 0,
+          "text": "遺憾的是研究车流很困难"
+        }
+      ],
+      "duration_ms": 1800,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        9280,
+        38080
+      ],
+      "selected_text": "遗憾的是，研究车流很困难",
+      "source_sha256": "f6f24f9d4b64b2094c0bb0766138c4bb049b26c2ec001c8cad43d00f748f41ec",
+      "take": "14720635504457340087.wav",
+      "used_in": [
+        {
+          "file": "scene_01.wav",
+          "span_s": [
+            37.73,
+            39.53
+          ]
+        }
+      ],
+      "utterance": "遗憾的是，研究车流很困难，因为不能对驾驶员的行为进行百分之百确定的预测。",
+      "voiced_end_ms": 1755,
+      "voiced_start_ms": 65
+    },
+    "fleurs_test_15504909343560718463": {
+      "asr_segments": [
+        {
+          "end": 3060,
+          "start": 0,
+          "text": "像北可清蔥底檔,浪漫謎人的心跳拉準"
+        }
+      ],
+      "duration_ms": 2990,
+      "energy_lead_ms": 30,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        9120,
+        56960
+      ],
+      "selected_text": "向北可轻松抵达浪漫迷人的辛特拉镇",
+      "source_sha256": "b62ffeaeef81d2b4713c707211035c78aa3efaa786bbb6dc196aa504e81d4903",
+      "take": "15504909343560718463.wav",
+      "used_in": [
+        {
+          "file": "mix_02.wav",
+          "span_s": [
+            5.12,
+            8.11
+          ]
+        }
+      ],
+      "utterance": "向北可轻松抵达浪漫迷人的辛特拉镇；它是拜伦勋爵笔下为人称道的乐土，并因此为外国人所熟知。",
+      "voiced_end_ms": 2885,
+      "voiced_start_ms": 105
+    },
+    "fleurs_test_15574294182465851970": {
+      "asr_segments": [
+        {
+          "end": 3420,
+          "start": 0,
+          "text": "遵守所有的標誌並密切注意安全警告"
+        }
+      ],
+      "duration_ms": 3500,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        60320,
+        116320
+      ],
+      "selected_text": "遵守所有的标志并密切注意安全警告",
+      "source_sha256": "26349778d836fc75509735915fdce772e95c6ab6861bde59bc46ecb4e11ef0ab",
+      "take": "15574294182465851970.wav",
+      "used_in": [
+        {
+          "file": "02_B.wav",
+          "span_s": [
+            5.42,
+            8.92
+          ]
+        },
+        {
+          "file": "mix_01.wav",
+          "span_s": [
+            0.82,
+            4.32
+          ]
+        }
+      ],
+      "utterance": "尽管如此，还是要听从有关部门的建议，遵守所有的标志并密切注意安全警告。",
+      "voiced_end_ms": 3245,
+      "voiced_start_ms": 135
+    },
+    "fleurs_test_16069558065169677182": {
+      "asr_segments": [
+        {
+          "end": 2400,
+          "start": 0,
+          "text": "在王北的廣毛地區人煙鮮小"
+        }
+      ],
+      "duration_ms": 2270,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        7040,
+        43360
+      ],
+      "selected_text": "再往北的广袤地区人烟稀少",
+      "source_sha256": "803e9be0eda2839a272a49753edbb62f044f38dc5b9396a9699cc78d9cadeede",
+      "take": "16069558065169677182.wav",
+      "used_in": [
+        {
+          "file": "01_A.wav",
+          "span_s": [
+            3.47,
+            5.74
+          ]
+        },
+        {
+          "file": "mix_04.wav",
+          "span_s": [
+            0.64,
+            2.91
+          ]
+        }
+      ],
+      "utterance": "再往北的广袤地区人烟稀少，有些地方是杳无人烟的荒野。",
+      "voiced_end_ms": 2215,
+      "voiced_start_ms": 95
+    },
+    "fleurs_test_1612344798246289279": {
+      "asr_segments": [
+        {
+          "end": 3080,
+          "start": 0,
+          "text": "也許能找到提供培訓的當地公司的地址"
+        }
+      ],
+      "duration_ms": 3120,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        72000,
+        121920
+      ],
+      "selected_text": "也许能找到提供培训的当地公司的地址",
+      "source_sha256": "0112b2415c6faae2fe8d15791c2cce32d119c8c087f54275fbafa4b3ab299e78",
+      "take": "1612344798246289279.wav",
+      "used_in": [
+        {
+          "file": "04_A.wav",
+          "span_s": [
+            2.92,
+            6.04
+          ]
+        },
+        {
+          "file": "mix_05.wav",
+          "span_s": [
+            8.25,
+            11.37
+          ]
+        }
+      ],
+      "utterance": "在互联网上搜索“应对敌对环境课程”，也许能找到提供培训的当地公司的地址。",
+      "voiced_end_ms": 2955,
+      "voiced_start_ms": 65
+    },
+    "fleurs_test_16661739592848306669": {
+      "asr_segments": [
+        {
+          "end": 4800,
+          "start": 0,
+          "text": "如果你不習慣在鄉村道路上開車,那可要保持同樣清醒。"
+        }
+      ],
+      "duration_ms": 4605,
+      "energy_lead_ms": 40,
+      "energy_tail_ms": 25,
+      "native_bounds": [
+        10880,
+        84560
+      ],
+      "selected_text": "如果你不习惯在乡村道路上开车，那可要保持头脑清醒",
+      "source_sha256": "ce7117efb290a3bdb335f542d5eaedbac02d405faceb0e32c7e24ad3213a6b8f",
+      "take": "16661739592848306669.wav",
+      "used_in": [
+        {
+          "file": "02_A.wav",
+          "span_s": [
+            5.46,
+            10.065
+          ]
+        }
+      ],
+      "utterance": "如果你不习惯在乡村道路上开车，那可要保持头脑清醒：这里到处都是陡坡、窄车道和急转弯。",
+      "voiced_end_ms": 4515,
+      "voiced_start_ms": 195
+    },
+    "fleurs_test_16921044831201319487": {
+      "asr_segments": [
+        {
+          "end": 2880,
+          "start": 0,
+          "text": "可能遭遇下雪階冰或凍結溫度的情況"
+        }
+      ],
+      "duration_ms": 2900,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 110,
+      "native_bounds": [
+        68640,
+        115040
+      ],
+      "selected_text": "可能遭遇下雪、结冰或冻结温度的情况",
+      "source_sha256": "8c49043afd9e99b79e4e23323f837c21f8ac177ccf5209365c4e123df0305763",
+      "take": "16921044831201319487.wav",
+      "used_in": [
+        {
+          "file": "scene_02.wav",
+          "span_s": [
+            7.2,
+            10.1
+          ]
+        }
+      ],
+      "utterance": "任何在高纬度地区开车或翻越山口的人，都应该考虑到可能遭遇下雪、结冰或冻结温度的情况。",
+      "voiced_end_ms": 2635,
+      "voiced_start_ms": 25
+    },
+    "fleurs_test_18328957478976177578": {
+      "asr_segments": [
+        {
+          "end": 3680,
+          "start": 0,
+          "text": "大橋與即將於2017年9月全面投入使用"
+        }
+      ],
+      "duration_ms": 3670,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        9440,
+        68160
+      ],
+      "selected_text": "大桥预计将于 2017 年 9 月全面投入使用",
+      "source_sha256": "393742616638252fa57783509164f79c06447f32681dca1548395baf1e69e360",
+      "take": "18328957478976177578.wav",
+      "used_in": [
+        {
+          "file": "03_A.wav",
+          "span_s": [
+            0.48,
+            4.15
+          ]
+        },
+        {
+          "file": "scene_01.wav",
+          "span_s": [
+            10.42,
+            14.09
+          ]
+        }
+      ],
+      "utterance": "大桥预计将于 2017 年 9 月全面投入使用，届时巴西海关检查站预计也将完工。",
+      "voiced_end_ms": 3335,
+      "voiced_start_ms": 155
+    },
+    "fleurs_test_2113862371561058434": {
+      "asr_segments": [
+        {
+          "end": 3080,
+          "start": 0,
+          "text": "像北可轻松抵達浪漫迷人的新特拉证"
+        }
+      ],
+      "duration_ms": 3100,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        13440,
+        63040
+      ],
+      "selected_text": "向北可轻松抵达浪漫迷人的辛特拉镇",
+      "source_sha256": "422d3c7396072f7b957b60e2e8f055d91924bf689148d7a38c595e5350b9cc4b",
+      "take": "2113862371561058434.wav",
+      "used_in": [
+        {
+          "file": "03_B.wav",
+          "span_s": [
+            0.62,
+            3.72
+          ]
+        }
+      ],
+      "utterance": "向北可轻松抵达浪漫迷人的辛特拉镇；它是拜伦勋爵笔下为人称道的乐土，并因此为外国人所熟知。",
+      "voiced_end_ms": 3055,
+      "voiced_start_ms": 125
+    },
+    "fleurs_test_2281395039953267780": {
+      "asr_segments": [
+        {
+          "end": 3240,
+          "start": 0,
+          "text": "可以離開蓋島前往對面的九龍海鳴"
+        }
+      ],
+      "duration_ms": 3440,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        54240,
+        109280
+      ],
+      "selected_text": "可以离开该岛，前往对面的九龙海滨",
+      "source_sha256": "d9c23c4f38884329bcaec4c0223640cf334b7c8499d9f887af84a6ead5ec8e21",
+      "take": "2281395039953267780.wav",
+      "used_in": [
+        {
+          "file": "01_B.wav",
+          "span_s": [
+            3.16,
+            6.6
+          ]
+        },
+        {
+          "file": "scene_01.wav",
+          "span_s": [
+            20.6,
+            24.04
+          ]
+        }
+      ],
+      "utterance": "若想从最佳角度欣赏香港的美景，可以离开该岛，前往对面的九龙海滨。",
+      "voiced_end_ms": 3175,
+      "voiced_start_ms": 225
+    },
+    "fleurs_test_3997737225487941683": {
+      "asr_segments": [
+        {
+          "end": 3160,
+          "start": 0,
+          "text": "像北口青松抵達浪漫民人在新特拉圈"
+        }
+      ],
+      "duration_ms": 3180,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        9600,
+        60480
+      ],
+      "selected_text": "向北可轻松抵达浪漫迷人的辛特拉镇",
+      "source_sha256": "95b0854f4a68f506498fa5e46d43f1202a596493e0f7f5a5e2535b2ce470cefa",
+      "take": "3997737225487941683.wav",
+      "used_in": [
+        {
+          "file": "mix_06.wav",
+          "span_s": [
+            0.77,
+            3.95
+          ]
+        }
+      ],
+      "utterance": "向北可轻松抵达浪漫迷人的辛特拉镇；它是拜伦勋爵笔下为人称道的乐土，并因此为外国人所熟知。",
+      "voiced_end_ms": 2995,
+      "voiced_start_ms": 125
+    },
+    "fleurs_test_4959559813542108878": {
+      "asr_segments": [
+        {
+          "end": 2000,
+          "start": 0,
+          "text": "這似乎是合理的"
+        }
+      ],
+      "duration_ms": 1400,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        9920,
+        32320
+      ],
+      "selected_text": "这似乎是合理的",
+      "source_sha256": "5a67273fd0c50e8d44fd52cb8bd0cd1e4cab8cf046c990b67059f8d98955b740",
+      "take": "4959559813542108878.wav",
+      "used_in": [
+        {
+          "file": "05_B.wav",
+          "span_s": [
+            0.56,
+            1.96
+          ]
+        },
+        {
+          "file": "scene_02.wav",
+          "span_s": [
+            39.21,
+            40.61
+          ]
+        }
+      ],
+      "utterance": "这似乎是合理的，因为地球感觉不到自己在移动，不是吗？",
+      "voiced_end_ms": 1255,
+      "voiced_start_ms": 215
+    },
+    "fleurs_test_5703077574812639383": {
+      "asr_segments": [
+        {
+          "end": 3840,
+          "start": 0,
+          "text": "也許能找到提供培訓的當地公司的地址"
+        }
+      ],
+      "duration_ms": 3880,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        64160,
+        126240
+      ],
+      "selected_text": "也许能找到提供培训的当地公司的地址",
+      "source_sha256": "44c50b79f204b4052ded5ac32ba7eada4581deb3d7713c01fc3e432ae7c8ccf5",
+      "take": "5703077574812639383.wav",
+      "used_in": [
+        {
+          "file": "scene_02.wav",
+          "span_s": [
+            10.03,
+            13.91
+          ]
+        }
+      ],
+      "utterance": "在互联网上搜索“应对敌对环境课程”，也许能找到提供培训的当地公司的地址。",
+      "voiced_end_ms": 3615,
+      "voiced_start_ms": 445
+    },
+    "fleurs_test_6389647066374133474": {
+      "asr_segments": [
+        {
+          "end": 3000,
+          "start": 0,
+          "text": "避田里的定期广播只有加太羅尼亞語。"
+        }
+      ],
+      "duration_ms": 3010,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        10560,
+        58720
+      ],
+      "selected_text": "地铁里的定期广播只有加泰罗尼亚语",
+      "source_sha256": "b75feb3ffd0338e168288d452d778b3540462582ece3c07daede2a0685e0c830",
+      "take": "6389647066374133474.wav",
+      "used_in": [
+        {
+          "file": "06_B.wav",
+          "span_s": [
+            1.37,
+            4.38
+          ]
+        },
+        {
+          "file": "mix_05.wav",
+          "span_s": [
+            1.03,
+            4.04
+          ]
+        }
+      ],
+      "utterance": "地铁里的定期广播只有加泰罗尼亚语，但自动系统会用多种语言进行临时广播，包括西班牙语、英语、法语、阿拉伯语和日语。",
+      "voiced_end_ms": 2825,
+      "voiced_start_ms": 275
+    },
+    "fleurs_test_6484078875722223530": {
+      "asr_segments": [
+        {
+          "end": 4000,
+          "start": 0,
+          "text": "大橋預計將於2017年9月全面投入使用"
+        }
+      ],
+      "duration_ms": 4140,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        10560,
+        76800
+      ],
+      "selected_text": "大桥预计将于 2017 年 9 月全面投入使用",
+      "source_sha256": "091e6d8f2fe84ea8e11cf65c4e1ba289e8cde8e3ae965ff745b4c0433c8d089f",
+      "take": "6484078875722223530.wav",
+      "used_in": [
+        {
+          "file": "02_A.wav",
+          "span_s": [
+            0.93,
+            5.07
+          ]
+        },
+        {
+          "file": "scene_01.wav",
+          "span_s": [
+            0.77,
+            4.91
+          ]
+        }
+      ],
+      "utterance": "大桥预计将于 2017 年 9 月全面投入使用，届时巴西海关检查站预计也将完工。",
+      "voiced_end_ms": 3945,
+      "voiced_start_ms": 85
+    },
+    "fleurs_test_6493157281990579385": {
+      "asr_segments": [
+        {
+          "end": 2400,
+          "start": 0,
+          "text": "瞧瞧却直進空15米"
+        }
+      ],
+      "duration_ms": 2380,
+      "energy_lead_ms": 60,
+      "energy_tail_ms": 90,
+      "native_bounds": [
+        10720,
+        48800
+      ],
+      "selected_text": "桥下垂直净空 15 米",
+      "source_sha256": "72dee20484d527df50ac86762920daef6f8373e2c1fc6215cea95f3c062e110d",
+      "take": "6493157281990579385.wav",
+      "used_in": [
+        {
+          "file": "01_B.wav",
+          "span_s": [
+            0.43,
+            2.81
+          ]
+        },
+        {
+          "file": "mix_03.wav",
+          "span_s": [
+            0.52,
+            2.9
+          ]
+        }
+      ],
+      "utterance": "桥下垂直净空 15 米。该项目于 2011 年 8 月完工，但直到 2017 年 3 月才开始通车。",
+      "voiced_end_ms": 2295,
+      "voiced_start_ms": 125
+    },
+    "fleurs_test_6686138590894179682": {
+      "asr_segments": [
+        {
+          "end": 2900,
+          "start": 0,
+          "text": "暈炭嘲飾的衣服可以幫助洗辨乾"
+        }
+      ],
+      "duration_ms": 2810,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        10880,
+        55840
+      ],
+      "selected_text": "熨烫潮湿的衣服可以帮助其变干",
+      "source_sha256": "d1ff610921686936c983d0ff06a326da2c030a45ef6159cff71b06204c2f6fb0",
+      "take": "6686138590894179682.wav",
+      "used_in": [
+        {
+          "file": "04_B.wav",
+          "span_s": [
+            2.99,
+            5.8
+          ]
+        }
+      ],
+      "utterance": "熨烫潮湿的衣服可以帮助其变干。即便房间并没有熨斗和熨衣板，但是许多酒店提供出借服务。",
+      "voiced_end_ms": 2785,
+      "voiced_start_ms": 175
+    },
+    "fleurs_test_6735471425702786619": {
+      "asr_segments": [
+        {
+          "end": 2000,
+          "start": 0,
+          "text": "該車輛被拖離車戶現場"
+        }
+      ],
+      "duration_ms": 2310,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        59680,
+        96640
+      ],
+      "selected_text": "该车辆被拖离事故现场",
+      "source_sha256": "e0e87ebb50fc2a584675326cf8731e93fb4f4a51f34c159e09e0ad98dad3e7d6",
+      "take": "6735471425702786619.wav",
+      "used_in": [
+        {
+          "file": "04_A.wav",
+          "span_s": [
+            0.48,
+            2.79
+          ]
+        },
+        {
+          "file": "mix_02.wav",
+          "span_s": [
+            0.55,
+            2.86
+          ]
+        }
+      ],
+      "utterance": "当天，格林尼治时间 (GMT) 约 12 时许，该车辆被拖离事故现场。",
+      "voiced_end_ms": 1965,
+      "voiced_start_ms": 65
+    },
+    "fleurs_test_6847838456051779812": {
+      "asr_segments": [
+        {
+          "end": 4080,
+          "start": 0,
+          "text": "在这些地方购买酒水和腌草等产品特别划算"
+        }
+      ],
+      "duration_ms": 4310,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        85120,
+        154080
+      ],
+      "selected_text": "在这些地方购买酒水和烟草等产品特别划算",
+      "source_sha256": "2467880023175727ddba6b78537a694deac953523616f4608971f89c8b2d6670",
+      "take": "6847838456051779812.wav",
+      "used_in": [
+        {
+          "file": "scene_01.wav",
+          "span_s": [
+            15.4,
+            19.71
+          ]
+        }
+      ],
+      "utterance": "前往课征重税的国家/地区的旅客有时可以省下一大笔钱，在这些地方购买酒水和烟草等产品特别划算。",
+      "voiced_end_ms": 3905,
+      "voiced_start_ms": 235
+    },
+    "fleurs_test_7769305805697259437": {
+      "asr_segments": [
+        {
+          "end": 2000,
+          "start": 0,
+          "text": "他們可能會影像旅行企劃"
+        }
+      ],
+      "duration_ms": 2080,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        65280,
+        98560
+      ],
+      "selected_text": "它们可能会影响旅行计划",
+      "source_sha256": "05a2f5e1c01ae7e32e832fcbd94f6acba23b81f2517a61b9371a777a2e4d66fa",
+      "take": "7769305805697259437.wav",
+      "used_in": [
+        {
+          "file": "05_A.wav",
+          "span_s": [
+            0.52,
+            2.6
+          ]
+        }
+      ],
+      "utterance": "强烈建议旅客注意所在地的恶劣天气风险，它们可能会影响旅行计划。",
+      "voiced_end_ms": 1865,
+      "voiced_start_ms": 65
+    },
+    "fleurs_test_7967145515566592128": {
+      "asr_segments": [
+        {
+          "end": 3440,
+          "start": 0,
+          "text": "壓肉帶風暴節日,今天在大西洋行程"
+        }
+      ],
+      "duration_ms": 3450,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        10080,
+        65280
+      ],
+      "selected_text": "亚热带风暴杰瑞 (Jerry) 今天在大西洋形成",
+      "source_sha256": "74aa468d2f3a1dac219c92f3f69712fb0281796dddadc4c2a4aec1df15f7ac4e",
+      "take": "7967145515566592128.wav",
+      "used_in": [
+        {
+          "file": "scene_02.wav",
+          "span_s": [
+            0.38,
+            3.83
+          ]
+        }
+      ],
+      "utterance": "亚热带风暴杰瑞 (Jerry) 今天在大西洋形成，这是大西洋飓风季节中第十个被命名的风暴。",
+      "voiced_end_ms": 3275,
+      "voiced_start_ms": 205
+    },
+    "fleurs_test_8601126973529337241": {
+      "asr_segments": [
+        {
+          "end": 2000,
+          "start": 0,
+          "text": "請示先與防主聯繫"
+        }
+      ],
+      "duration_ms": 1800,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        83360,
+        112160
+      ],
+      "selected_text": "请事先与房主联系",
+      "source_sha256": "fb3fc46244dce834a039086d4706f8265d7f292ce19cf8b893e8d62fd8b3fa5c",
+      "take": "8601126973529337241.wav",
+      "used_in": [
+        {
+          "file": "05_A.wav",
+          "span_s": [
+            2.64,
+            4.44
+          ]
+        },
+        {
+          "file": "mix_03.wav",
+          "span_s": [
+            3.54,
+            5.34
+          ]
+        }
+      ],
+      "utterance": "在外围岛屿，可能无法使用信用卡，但可以使用英美货币；请事先与房主联系，确认可接受的付款方式。",
+      "voiced_end_ms": 1755,
+      "voiced_start_ms": 335
+    },
+    "fleurs_test_9034957386691154053": {
+      "asr_segments": [
+        {
+          "end": 2400,
+          "start": 0,
+          "text": "該車輛被脫離時骨現場"
+        }
+      ],
+      "duration_ms": 2490,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        64800,
+        104640
+      ],
+      "selected_text": "该车辆被拖离事故现场",
+      "source_sha256": "7b32d9b774525e1390b54e244fb8033d61f70915da9518a3fb4bf7d6adbc6f2e",
+      "take": "9034957386691154053.wav",
+      "used_in": [
+        {
+          "file": "06_B.wav",
+          "span_s": [
+            8.18,
+            10.67
+          ]
+        },
+        {
+          "file": "scene_02.wav",
+          "span_s": [
+            28.43,
+            30.92
+          ]
+        }
+      ],
+      "utterance": "当天，格林尼治时间 (GMT) 约 12 时许，该车辆被拖离事故现场。",
+      "voiced_end_ms": 2355,
+      "voiced_start_ms": 25
+    },
+    "fleurs_test_9505945782536040528": {
+      "asr_segments": [
+        {
+          "end": 1640,
+          "start": 0,
+          "text": "要檢查客倉的位置"
+        }
+      ],
+      "duration_ms": 1720,
+      "energy_lead_ms": 0,
+      "energy_tail_ms": 0,
+      "native_bounds": [
+        56000,
+        83520
+      ],
+      "selected_text": "要检查客舱的位置",
+      "source_sha256": "fb7b712fd71e4ed9736ac6b1d4c7a1f209b102ef9829ce8ed31a5040cd4427a2",
+      "take": "9505945782536040528.wav",
+      "used_in": [
+        {
+          "file": "mix_04.wav",
+          "span_s": [
+            4.13,
+            5.85
+          ]
+        }
+      ],
+      "utterance": "如果在冬天穿越北波罗的海，要检查客舱的位置，因为在冰面上航行会给那些受影响最严重的人带来非常可怕的噪音。",
+      "voiced_end_ms": 1535,
+      "voiced_start_ms": 75
+    }
+  },
+  "full_task_sha256": "982cb757386324618036c37d650c7e2e730f5e27baa432f9a9efdccf288f5c90",
+  "model_sha256": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898",
+  "number_of_excerpts": 32,
+  "pilot_manifest_sha256": "e96b428bf6ce6b88bd241972dcd3da413f9cbb1882f6a3a236e121645fc1f23d",
+  "status": "ACOUSTIC_ASR_AUDIT_COMPLETE_HUMAN_LISTENING_PENDING"
+}

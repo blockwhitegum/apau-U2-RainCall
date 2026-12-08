@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "files": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "ambiguity": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "dialogue_intelligibility": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "distortion": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "file_id": {
+            "enum": [
+              "mix_01",
+              "mix_02",
+              "mix_03",
+              "mix_04",
+              "mix_05",
+              "mix_06",
+              "scene_01",
+              "scene_02"
+            ]
+          },
+          "findings": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "category": {
+                  "enum": [
+                    "PROP",
+                    "ROUTE",
+                    "TAIL",
+                    "DOOR",
+                    "PAUSE",
+                    "BG"
+                  ]
+                },
+                "kind": {
+                  "enum": [
+                    "defect",
+                    "expected",
+                    "decoy"
+                  ]
+                },
+                "note": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "span_ms": {
+                  "description": "File-relative half-open interval of 120–1500 ms.",
+                  "items": {
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                }
+              },
+              "required": [
+                "kind",
+                "category",
+                "span_ms",
+                "note"
+              ],
+              "type": "object"
+            },
+            "minItems": 1,
+            "type": "array"
+          },
+          "listened": {
+            "const": true
+          },
+          "verdict": {
+            "enum": [
+              "PASS",
+              "REVIEW_REQUIRED"
+            ]
+          },
+          "wav_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "file_id",
+          "wav_sha256",
+          "listened",
+          "verdict",
+          "dialogue_intelligibility",
+          "findings",
+          "distortion",
+          "ambiguity"
+        ],
+        "type": "object"
+      },
+      "maxItems": 8,
+      "minItems": 8,
+      "type": "array"
+    },
+    "reviewer_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "task_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "reviewer_id",
+    "task_sha256",
+    "files"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,2529 @@
+{
+  "commons": [
+    {
+      "kind": "field_ambience",
+      "note": "Two Sennheiser ME66 microphones into a Marantz PMD661, recorded in Illinois woods, stereo light rain with distant thunder.",
+      "slots": [
+        "rain_bed",
+        "thunder"
+      ],
+      "title": "File:Light Rain Distant Thunder July 5th 2016.wav"
+    },
+    {
+      "kind": "field_ambience",
+      "note": "Real street and rain ambience. Side signal is close to the PCM16 quantization floor. Admitted as narrow field ambience and excluded from native-stereo bed capacity.",
+      "slots": [
+        "near_mono_street_ambience"
+      ],
+      "title": "File:Urban Street on a Rainy Afternoon.flac"
+    },
+    {
+      "kind": "recorded_human_heart",
+      "note": "Actual resting athlete heart audio published with a 42 bpm measurement.",
+      "slots": [
+        "heart"
+      ],
+      "title": "File:Athletic bradycardia wav.wav"
+    },
+    {
+      "kind": "recorded_human_heart",
+      "note": "Separately recorded athlete heart during maximum effort, source documentation states over 180 bpm.",
+      "slots": [
+        "heart"
+      ],
+      "title": "File:10 min max heart rate wav.wav"
+    },
+    {
+      "kind": "recorded_human_heart",
+      "note": "Wilfredo Rodríguez's own heart-rate recording.",
+      "slots": [
+        "heart"
+      ],
+      "title": "File:Human heart rate.flac"
+    },
+    {
+      "kind": "field_ambience",
+      "minimum_bed_seconds": 48,
+      "note": "Browne Lake on a rainy morning. The uploader's original camera audio is native true stereo. Rain setting cross-checked with original caption and picture.",
+      "slots": [
+        "rain_bed"
+      ],
+      "title": "File:Overlooking Browne Lake on a Calm Rainy Morning in Late Autumn.webm"
+    },
+    {
+      "kind": "field_ambience",
+      "minimum_bed_seconds": 36,
+      "note": "Rain and wind captured from shelter during Storm Paul in Dannigkow. Rain is visible in the original video. Stereo microphone perspective is retained.",
+      "slots": [
+        "rain_bed"
+      ],
+      "title": "File:Sturmtief Paul 2017-06-22.webm"
+    },
+    {
+      "kind": "field_ambience",
+      "note": "Zoom H2 original of Berlin trams and roadway traffic, native stereo. The source day is dry and is credited here as supplementary street sound.",
+      "slots": [
+        "street_ambience"
+      ],
+      "title": "File:184809 qubodup first-day-of-urban-spring-in-berlin-2013-04-14.flac"
+    }
+  ],
+  "fleurs": {
+    "dev": {
+      "checks": {
+        "archive": {
+          "length": 217347747,
+          "sha256": "3bc33212d5974eef7feb04bc4792458d6cd7e14ff10a1a24772f3c45ea87a822"
+        },
+        "card": {
+          "length": 385614,
+          "sha256": "688f79f2a5c731af3796e9f683eb02f9b3f09d040decd8c5625d0f37098e71c6"
+        },
+        "tsv": {
+          "length": 205248,
+          "sha256": "6b4efd804b543048feb278db06f3b58b5ea171cdd4ba072e328ad630ca25384b"
+        }
+      },
+      "takes": [
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            15760,
+            99920
+          ],
+          "take": "13452153356803873218.wav",
+          "text": "教堂墓地里，一些坟墓上方摆着有趣的大理石鸽子雕塑。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            3280,
+            76240
+          ],
+          "take": "8237267416309282246.wav",
+          "text": "大多数地区都能坐到舒适结实的日本 Coaster 小巴车。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            1040,
+            77680
+          ],
+          "take": "7746366078273024604.wav",
+          "text": "有些音乐节会为带小孩的家庭设立特别的露营区。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            60240
+          ],
+          "take": "16344808851156693606.wav",
+          "text": "绘图分析的结果将发布在公网上。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            4720,
+            50480
+          ],
+          "take": "7434894266661195533.wav",
+          "text": "他称，他制作了一个 WiFi 门铃。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            3120,
+            55920
+          ],
+          "take": "6493646763526361467.wav",
+          "text": "摩尔多瓦 (Moldova) 的主要宗教是东正教。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            4720,
+            60240
+          ],
+          "take": "12669688310041695222.wav",
+          "text": "迦南没有大森林，所以木材非常昂贵。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            3440,
+            66480
+          ],
+          "take": "5408374684722597509.wav",
+          "text": "在这个迷人的村庄漫步半小时是值得的。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            20400,
+            70640
+          ],
+          "take": "15502119316165638375.wav",
+          "text": "7 月下旬报告了本季节的第一批病例。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            79680
+          ],
+          "take": "11883900098453826298.wav",
+          "text": "然后，拉卡·辛格带头唱了拜赞歌。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            81600
+          ],
+          "take": "2723122016499385250.wav",
+          "text": "阿根廷以拥有世界顶尖的马球队和球员而闻名。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            5520,
+            82480
+          ],
+          "take": "17482748160114985490.wav",
+          "text": "亚马逊河也是地球上最宽的河流，有些河段的宽度可达6英里。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            86320
+          ],
+          "take": "15862057001911172718.wav",
+          "text": "它也没有权力推翻各州之间的税法和关税。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            30320,
+            113840
+          ],
+          "take": "9654582438038933065.wav",
+          "text": "几千年前，一个叫阿里斯塔克斯的人曾说，太阳系围绕着太阳旋转。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            82160
+          ],
+          "take": "4550421117490119125.wav",
+          "text": "这成了普遍做法，但铁片会使木制的马车轮子磨损更严重。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            78720
+          ],
+          "take": "15119654797764315030.wav",
+          "text": "西班牙人开始了长达三个世纪的殖民时期。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            5520,
+            66320
+          ],
+          "take": "11978822748877094326.wav",
+          "text": "内陆水道可以作为假期游玩的一个不错的主题。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            5680,
+            70320
+          ],
+          "take": "1366745426988339540.wav",
+          "text": "太空中的卫星接到电话后，几乎是立刻将其反射回去。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            880,
+            83120
+          ],
+          "take": "6079646756628120162.wav",
+          "text": "他们仍在努力确定这次撞击的规模以及对地球的影响。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            79680
+          ],
+          "take": "7700044308772887767.wav",
+          "text": "摆脱湍急水流之后，游回来就没有那么困难了。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            3920,
+            47600
+          ],
+          "take": "13719601250695601702.wav",
+          "text": "我觉得这毫无道理；显然不公平。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            4400,
+            85200
+          ],
+          "take": "23635824633470203.wav",
+          "text": "现场活动包括打猎、钓鱼、摄影、观鸟、参观公园和研究生态系统。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            83520
+          ],
+          "take": "552168923751802251.wav",
+          "text": "希伯来家庭的生活大多是在户外度过的。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            82320
+          ],
+          "take": "12458238763518474227.wav",
+          "text": "这是马特利 (Martelly) 四年来第五次入选海地临时选举委员会 (CEP)。",
+          "voice": "B"
+        }
+      ]
+    },
+    "test": {
+      "checks": {
+        "archive": {
+          "length": 525346466,
+          "sha256": "09d19ad18f5d7e91076880807e866cd16abd924c7052b55f71cdae91714fc166"
+        },
+        "card": {
+          "length": 385614,
+          "sha256": "688f79f2a5c731af3796e9f683eb02f9b3f09d040decd8c5625d0f37098e71c6"
+        },
+        "tsv": {
+          "length": 491487,
+          "sha256": "5734461648f816181d7dab5fc79204b18c4b9bc2cd5138225b25c72d18385d21"
+        }
+      },
+      "takes": [
+        {
+          "curation_asr_text": "也許能找到提供培訓的當地公司的地址",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A",
+            "within_group_cosine": 0.8387190845888829
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_06_A_接听者"
+          ],
+          "samples": [
+            64160,
+            126240
+          ],
+          "take": "5703077574812639383.wav",
+          "text": "也许能找到提供培训的当地公司的地址",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "这里几乎都是沙灘游泳很安全",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A",
+            "within_group_cosine": 0.8387190845888829
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_01_A_留言者"
+          ],
+          "samples": [
+            11520,
+            52480
+          ],
+          "take": "10134195680525011353.wav",
+          "text": "这里几乎都是沙滩，游泳很安全",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "大橋與季將於2017年9月全面投入使用",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A",
+            "within_group_cosine": 0.8387190845888829
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_03_A_留言者"
+          ],
+          "samples": [
+            9440,
+            68160
+          ],
+          "take": "18328957478976177578.wav",
+          "text": "大桥预计将于 2017 年 9 月全面投入使用",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "該車輛被拖離車戶現場",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A",
+            "within_group_cosine": 0.8387190845888829
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_04_A_留言者"
+          ],
+          "samples": [
+            59680,
+            96640
+          ],
+          "take": "6735471425702786619.wav",
+          "text": "该车辆被拖离事故现场",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "这似乎是合以内的",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A",
+            "within_group_cosine": 0.8387190845888829
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_05_B_接听者"
+          ],
+          "samples": [
+            9920,
+            32320
+          ],
+          "take": "4959559813542108878.wav",
+          "text": "这似乎是合理的",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "請示先與防主聯繫",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A",
+            "within_group_cosine": 0.8387190845888829
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_05_A_留言者"
+          ],
+          "samples": [
+            83360,
+            112160
+          ],
+          "take": "8601126973529337241.wav",
+          "text": "请事先与房主联系",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "暈炭嘲飾的衣服可以幫助洗辨乾",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A",
+            "within_group_cosine": 0.8387190845888829
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_04_B_接听者"
+          ],
+          "samples": [
+            10880,
+            55840
+          ],
+          "take": "6686138590894179682.wav",
+          "text": "熨烫潮湿的衣服可以帮助其变干",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "可以離開蓋島前往對面的九龍海鳴",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A",
+            "within_group_cosine": 0.8387190845888829
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_01_B_接听者"
+          ],
+          "samples": [
+            54240,
+            109280
+          ],
+          "take": "2281395039953267780.wav",
+          "text": "可以离开该岛，前往对面的九龙海滨",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "遵守所有的標誌並密切注意安全警告",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A",
+            "within_group_cosine": 0.8387190845888829
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_02_B_接听者"
+          ],
+          "samples": [
+            60320,
+            116320
+          ],
+          "take": "15574294182465851970.wav",
+          "text": "遵守所有的标志并密切注意安全警告",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "壓肉帶風暴節瑞今天在大西洋行程",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A",
+            "within_group_cosine": 0.8387190845888829
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_02_A_留言者"
+          ],
+          "samples": [
+            10080,
+            65280
+          ],
+          "take": "7967145515566592128.wav",
+          "text": "亚热带风暴杰瑞 (Jerry) 今天在大西洋形成",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "避田里的定期广播只有加太羅尼亞語。",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A",
+            "within_group_cosine": 0.8387190845888829
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_06_B_留言者"
+          ],
+          "samples": [
+            10560,
+            58720
+          ],
+          "take": "6389647066374133474.wav",
+          "text": "地铁里的定期广播只有加泰罗尼亚语",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "也許能找到提供培訓的當地公司的地址",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B",
+            "within_group_cosine": 0.8720443775337519
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_04_A_接听者"
+          ],
+          "samples": [
+            72000,
+            121920
+          ],
+          "take": "1612344798246289279.wav",
+          "text": "也许能找到提供培训的当地公司的地址",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "瞧瞧却直進空15米",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B",
+            "within_group_cosine": 0.8720443775337519
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_01_B_留言者"
+          ],
+          "samples": [
+            10720,
+            48800
+          ],
+          "take": "6493157281990579385.wav",
+          "text": "桥下垂直净空 15 米",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "該車輛被脫離是故現場",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B",
+            "within_group_cosine": 0.8720443775337519
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_06_B_接听者"
+          ],
+          "samples": [
+            64800,
+            104640
+          ],
+          "take": "9034957386691154053.wav",
+          "text": "该车辆被拖离事故现场",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "買一張萬能卡也有不小好處",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B",
+            "within_group_cosine": 0.8720443775337519
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_03_B_留言者"
+          ],
+          "samples": [
+            8960,
+            51360
+          ],
+          "take": "14773716009564433047.wav",
+          "text": "买一张万能卡（Wild Card）也有不少好处",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "在王北的廣毛地區人煙鮮小",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B",
+            "within_group_cosine": 0.8720443775337519
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_01_A_接听者"
+          ],
+          "samples": [
+            7040,
+            43360
+          ],
+          "take": "16069558065169677182.wav",
+          "text": "再往北的广袤地区人烟稀少",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "再螺开脚停止靠",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B",
+            "within_group_cosine": 0.8720443775337519
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_05_B_留言者"
+          ],
+          "samples": [
+            87680,
+            111520
+          ],
+          "take": "10112798408996336578.wav",
+          "text": "在罗卡角停靠",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "而沙洲和海滩是野生动物的气息地",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B",
+            "within_group_cosine": 0.8720443775337519
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_06_A_留言者"
+          ],
+          "samples": [
+            56960,
+            98720
+          ],
+          "take": "12753643916718343813.wav",
+          "text": "而沙洲和海滩是野生动物的栖息地",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "全年交通也幾乎不會中斷",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B",
+            "within_group_cosine": 0.8720443775337519
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_04_B_留言者"
+          ],
+          "samples": [
+            58080,
+            96000
+          ],
+          "take": "14674897738593297544.wav",
+          "text": "全年交通也几乎不会中断",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "他們可能會影像旅行企劃",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B",
+            "within_group_cosine": 0.8720443775337519
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_05_A_接听者"
+          ],
+          "samples": [
+            65280,
+            98560
+          ],
+          "take": "7769305805697259437.wav",
+          "text": "它们可能会影响旅行计划",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "強烈建議旅客注意所在地的二六天氣風險",
+          "identity": {
+            "across_group_cosine": 0.7396132975315186,
+            "audit_sha256": "348a119ab0cf21569ad517d885d0b48ad6c07d53f228fda579af1bf4a9444f5c",
+            "listening_review": "PENDING",
+            "method": "Pinned CN-Celeb ResNet34 LM acoustic embeddings and dry log-F0. Groups inferred across recordings.",
+            "model_revision": "ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a",
+            "model_sha256": "e7584940aeac8d5512d875e58ce6c09ba4ddad65d8128e1dac0d93aadd087ebb",
+            "model_source": "https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B",
+            "within_group_cosine": 0.8720443775337519
+          },
+          "note": "Continuous clause from the locked TSV. Time boundaries curated with dry energy and local Mandarin ASR.",
+          "role_review_ids": [
+            "listen_02_B_留言者"
+          ],
+          "samples": [
+            10240,
+            68320
+          ],
+          "take": "14421904810944330125.wav",
+          "text": "强烈建议旅客注意所在地的恶劣天气风险",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "如果你不習慣在鄉村道路上開車,那可要保持同樣清醒。",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            10880,
+            84560
+          ],
+          "take": "16661739592848306669.wav",
+          "text": "如果你不习惯在乡村道路上开车，那可要保持头脑清醒",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "而且需要更硬的化学版和学子",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            163600,
+            200960
+          ],
+          "take": "1215560656800460606.wav",
+          "text": "而且需要更硬的滑雪板和靴子",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "而且需要更硬的滑雪板和雪子",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            145200,
+            182400
+          ],
+          "take": "14547706008031241011.wav",
+          "text": "而且需要更硬的滑雪板和靴子",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "像北可轻松抵達浪漫迷人的新特拉证",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            13440,
+            63040
+          ],
+          "take": "2113862371561058434.wav",
+          "text": "向北可轻松抵达浪漫迷人的辛特拉镇",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "像北口青松抵達浪漫民人在新特拉圈",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            9600,
+            60480
+          ],
+          "take": "3997737225487941683.wav",
+          "text": "向北可轻松抵达浪漫迷人的辛特拉镇",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "像北可清蔥底檔,浪漫謎人的心跳拉準",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            9120,
+            56960
+          ],
+          "take": "15504909343560718463.wav",
+          "text": "向北可轻松抵达浪漫迷人的辛特拉镇",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "要檢查客艙的位置",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            48320,
+            68160
+          ],
+          "take": "13102880023209573462.wav",
+          "text": "要检查客舱的位置",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "要檢查客倉的位置",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            56000,
+            83520
+          ],
+          "take": "9505945782536040528.wav",
+          "text": "要检查客舱的位置",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "可能遭遇下雪階冰或凍結溫度的情況",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            68640,
+            115040
+          ],
+          "take": "16921044831201319487.wav",
+          "text": "可能遭遇下雪、结冰或冻结温度的情况",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "比身材修建的天文台更容易到達",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            112800,
+            161920
+          ],
+          "take": "4527058471786347963.wav",
+          "text": "比现代修建的天文台更容易到达",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "大橋預計將於2017年9月全面投入使用",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            10560,
+            76800
+          ],
+          "take": "6484078875722223530.wav",
+          "text": "大桥预计将于 2017 年 9 月全面投入使用",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "在这些地方购买酒水和腌草等产品特别划算",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "A"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            85120,
+            154080
+          ],
+          "take": "6847838456051779812.wav",
+          "text": "在这些地方购买酒水和烟草等产品特别划算",
+          "voice": "A"
+        },
+        {
+          "curation_asr_text": "通常老师会很乐意带学生去那些公交筹无法到达的地方",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            63680,
+            132480
+          ],
+          "take": "15699015126903156742.wav",
+          "text": "通常，老师会很乐意带学生去那些公交车无法到达的地方",
+          "voice": "B"
+        },
+        {
+          "curation_asr_text": "遺憾的是研究车流很困难",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding continuity and dry F0 with Milestone 1 exemplars",
+            "reported_speaker_id": null,
+            "review_id": "fleurs-cnceleb-voice-check",
+            "validation_group": "B"
+          },
+          "note": "Contiguous clause checked with a native 16 kHz dry cut, ASR and energy/F0 timing. Independent listening is pending.",
+          "role_review_ids": [],
+          "samples": [
+            9280,
+            38080
+          ],
+          "take": "14720635504457340087.wav",
+          "text": "遗憾的是，研究车流很困难",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            9480,
+            77240
+          ],
+          "take": "1967296384022534103.wav",
+          "text": "沧龙是那个时代的顶级掠食者，除了同类它什么都不怕。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            0,
+            67960
+          ],
+          "take": "9674297047338995817.wav",
+          "text": "这是区分某些动词和宾语的一个重要方法。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            2920,
+            59960
+          ],
+          "take": "12537777433733171491.wav",
+          "text": "然而在这方面，申根区有点像一个国家。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            8200,
+            79800
+          ],
+          "take": "16949318249271505602.wav",
+          "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            9000,
+            70200
+          ],
+          "take": "12108726579659517297.wav",
+          "text": "电视报道显示，有白烟从工厂里冒出。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            6280,
+            71000
+          ],
+          "take": "16549419822262830660.wav",
+          "text": "罗斯贝数越小，恒星在磁场倒转方面就越不活跃。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            0,
+            65400
+          ],
+          "take": "11432051235656569325.wav",
+          "text": "但鸟类还是有很多地方跟恐龙相似。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            9160,
+            65560
+          ],
+          "take": "5479411876618006152.wav",
+          "text": "互联网结合了大众传播和人际传播的要素。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            8680,
+            76800
+          ],
+          "take": "17738549684744212080.wav",
+          "text": "很多人认为它们并非恐龙，因为它们有羽毛，会飞。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            40,
+            65080
+          ],
+          "take": "4538998662723179004.wav",
+          "text": "猪携带该疾病，然后通过蚊子传染给人类。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            8840,
+            65880
+          ],
+          "take": "3338374366145231782.wav",
+          "text": "切勿在建筑物上做标记或涂鸦，以免破坏遗址。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_FRESH_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "CN-Celeb embedding and dry log-F0 similarity for independent probe controls",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Independent held-out TAIL control. One continuous full FLEURS utterance with native boundary handles.",
+          "samples": [
+            1320,
+            69880
+          ],
+          "take": "454772499289221744.wav",
+          "text": "他把谣言称为“政治碎碎念和愚蠢行为”。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            79680
+          ],
+          "take": "4910819615532149691.wav",
+          "text": "地壳近侧厚约 70 公里，远侧厚约 100 公里。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            1040,
+            85520
+          ],
+          "take": "7280750437299716613.wav",
+          "text": "消防救援人员最终在晚上 11 点 35 分扑灭了大火。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            4880,
+            81600
+          ],
+          "take": "10154699825088384418.wav",
+          "text": "巴黎人是出了名的以自我中心、粗鲁和傲慢。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            6480,
+            90000
+          ],
+          "take": "14171001004525376046.wav",
+          "text": "咖喱饭菜是一道以香草和香料为主的菜肴，并配以肉类或蔬菜。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            81600
+          ],
+          "take": "8107720956886769719.wav",
+          "text": "同理，男士也必须穿着长裤，遮住膝盖。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            76560
+          ],
+          "take": "10144930991730701959.wav",
+          "text": "他随后被转送到剑桥的阿登布鲁克医院。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            240,
+            80080
+          ],
+          "take": "11027229860710500775.wav",
+          "text": "卷心菜汁的颜色将根据化学物质的酸碱性发生变化。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION7_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            74160
+          ],
+          "take": "2457828970653407656.wav",
+          "text": "场景在金字塔上展示，不同的金字塔被点亮。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            2640,
+            86400
+          ],
+          "take": "2931797764244288828.wav",
+          "text": "阴暗面下面的地壳薄一些，高地下的地壳厚一些。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            8240,
+            92240
+          ],
+          "take": "4545927783250873766.wav",
+          "text": "迄今为止，船运是跨洋运输大量人员和货物的最有效方式。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            83760
+          ],
+          "take": "15655255953560947480.wav",
+          "text": "空中铁匠乐队已经取消了他们巡回演唱会的剩余场次。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            3440,
+            88880
+          ],
+          "take": "6716768650671689929.wav",
+          "text": "它们脚上有鳞片和爪子，会产卵，还像霸王龙一样用两条后腿走路。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            77200
+          ],
+          "take": "3633749473030786535.wav",
+          "text": "植物能制造人类吸入的氧气，吸收人类呼出的二氧化碳。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            75840
+          ],
+          "take": "8556305135909113392.wav",
+          "text": "卡萨布兰卡是全摩洛哥最无趣的购物地之一。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            78720
+          ],
+          "take": "14452059866858390995.wav",
+          "text": "利金斯 (Liggins) 在医院工作时，开始在业余时间研究早产。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            0,
+            82560
+          ],
+          "take": "5993706091846256917.wav",
+          "text": "这一发现也有助于深入了解鸟类羽毛的进化。",
+          "voice": "B"
+        },
+        {
+          "counterfactual_only": "TAIL_REVISION8_HOLDOUT",
+          "identity": {
+            "listening_review": "PENDING",
+            "method": "Dry F0 range and female source metadata. Independent probe stimulus.",
+            "reported_speaker_id": null,
+            "validation_group": "B"
+          },
+          "note": "Continuous Mandarin reading with native onset and release handles for TAIL holdout.",
+          "samples": [
+            80,
+            84400
+          ],
+          "take": "5954160595449761450.wav",
+          "text": "亚马逊河占全世界所有河流的入海流量的 20%。",
+          "voice": "B"
+        }
+      ]
+    }
+  },
+  "fsd": [
+    {
+      "id": 125385,
+      "kind": "field_foley",
+      "note": "Keyring lifted off a table.",
+      "slots": [
+        "keys"
+      ]
+    },
+    {
+      "id": 30544,
+      "kind": "field_foley",
+      "note": "Handheld set of keys, separate uploader and recording.",
+      "slots": [
+        "keys"
+      ]
+    },
+    {
+      "id": 157916,
+      "kind": "field_foley",
+      "note": "Real keys jingled and set down, with separate takes.",
+      "slots": [
+        "keys"
+      ]
+    },
+    {
+      "id": 331646,
+      "kind": "field_foley",
+      "note": "Unlayered ceramic container or bottle physically striking a table, per author.",
+      "slots": [
+        "cup"
+      ]
+    },
+    {
+      "id": 369910,
+      "kind": "field_foley",
+      "note": "Physical mug struck with a spoon. Use as a mug accent or taste comparison.",
+      "slots": [
+        "cup"
+      ]
+    },
+    {
+      "id": 35835,
+      "kind": "field_foley",
+      "note": "A recording of porcelain cups, credited to Martin Fondse in source description.",
+      "slots": [
+        "cup"
+      ]
+    },
+    {
+      "id": 353105,
+      "kind": "field_foley",
+      "note": "Physical glass vessel set on a glass plate.",
+      "slots": [
+        "glass_contact"
+      ]
+    },
+    {
+      "id": 390340,
+      "kind": "field_foley",
+      "note": "Ceramic teapot lid set down. Independently recorded clinks.",
+      "slots": [
+        "ceramic_decoy"
+      ]
+    },
+    {
+      "id": 119844,
+      "kind": "field_foley",
+      "note": "Discrete metal clinking from the recorded Foley project.",
+      "slots": [
+        "metal_decoy"
+      ]
+    },
+    {
+      "id": 331965,
+      "kind": "field_foley",
+      "note": "Copper teaspoons clink against one another.",
+      "slots": [
+        "metal_decoy"
+      ]
+    },
+    {
+      "id": 157150,
+      "kind": "field_foley",
+      "note": "Metal kitchen utensil struck with a real wooden spoon, with documented microphone chain.",
+      "slots": [
+        "metal_decoy"
+      ]
+    },
+    {
+      "id": 128178,
+      "kind": "field_foley",
+      "note": "House front-door lock action, physically recorded.",
+      "slots": [
+        "latch"
+      ]
+    },
+    {
+      "id": 422262,
+      "kind": "field_foley",
+      "note": "A key opens the flat entrance lock, with key and latch recorded in one original.",
+      "slots": [
+        "latch"
+      ]
+    },
+    {
+      "id": 62601,
+      "kind": "field_foley",
+      "note": "Audible creaking door leaf opening.",
+      "slots": [
+        "door"
+      ]
+    },
+    {
+      "id": 69387,
+      "kind": "field_foley",
+      "note": "An automatically closing screen door is opened. Mechanical leaf action.",
+      "slots": [
+        "door"
+      ]
+    },
+    {
+      "id": 257373,
+      "kind": "field_foley",
+      "note": "Wooden door with metal handle, opening and closing.",
+      "slots": [
+        "door"
+      ]
+    },
+    {
+      "id": 26010,
+      "kind": "field_foley",
+      "note": "Author walking in recording studio.",
+      "slots": [
+        "steps"
+      ]
+    },
+    {
+      "id": 234855,
+      "kind": "field_foley",
+      "note": "Recorded footsteps on carpet.",
+      "slots": [
+        "steps"
+      ]
+    },
+    {
+      "id": 234860,
+      "kind": "field_foley",
+      "note": "Wood flooring footfalls from a separate original.",
+      "slots": [
+        "steps"
+      ]
+    },
+    {
+      "id": 119086,
+      "kind": "field_foley",
+      "note": "Sloshing footsteps recorded outside.",
+      "slots": [
+        "wet_steps"
+      ]
+    },
+    {
+      "id": 236293,
+      "kind": "field_foley",
+      "note": "Zoom H4n recording of steps in a flooded backyard during rainfall.",
+      "slots": [
+        "wet_steps"
+      ]
+    },
+    {
+      "id": 321594,
+      "kind": "field_foley",
+      "note": "Physical wading in a shallow river.",
+      "slots": [
+        "wet_steps"
+      ]
+    },
+    {
+      "id": 118080,
+      "kind": "device_recording",
+      "note": "Mobile phone actually vibrating on wood, with documented SM57 capture.",
+      "slots": [
+        "vibration"
+      ]
+    },
+    {
+      "id": 71222,
+      "kind": "device_recording",
+      "note": "Recorded vibrating cellular phone.",
+      "slots": [
+        "vibration"
+      ]
+    },
+    {
+      "id": 119849,
+      "kind": "device_recording",
+      "note": "Real wireless handset emits power-on indications and dial tone.",
+      "slots": [
+        "connection"
+      ]
+    },
+    {
+      "id": 406240,
+      "kind": "device_recording",
+      "note": "Physical hook switch and handset at hangup.",
+      "slots": [
+        "disconnect"
+      ]
+    },
+    {
+      "id": 406233,
+      "kind": "device_recording",
+      "note": "Independent metal rotary phone pickup and hangup.",
+      "slots": [
+        "disconnect"
+      ]
+    },
+    {
+      "id": 261838,
+      "kind": "device_recording",
+      "note": "Real UK cordless call attempt with two ringback pulses recorded on an Olympus DM20.",
+      "slots": [
+        "connection"
+      ]
+    },
+    {
+      "id": 330601,
+      "kind": "device_recording",
+      "note": "Samsung Galaxy S3 notification recorded with a Zoom H1. Device reference.",
+      "slots": [
+        "device_beep"
+      ]
+    },
+    {
+      "id": 31939,
+      "kind": "field_foley",
+      "note": "Documented microphone recording of a wall-mounted electric clock.",
+      "slots": [
+        "clock"
+      ]
+    },
+    {
+      "id": 210571,
+      "kind": "field_foley",
+      "note": "Separate recorded wall clock with low room noise.",
+      "slots": [
+        "clock"
+      ]
+    },
+    {
+      "id": 46722,
+      "kind": "field_foley",
+      "note": "Physical battery-operated clock.",
+      "slots": [
+        "clock"
+      ]
+    },
+    {
+      "id": 195522,
+      "kind": "field_ambience",
+      "note": "Distant real thunder recorded on a Zoom H1.",
+      "slots": [
+        "thunder"
+      ]
+    },
+    {
+      "id": 197738,
+      "kind": "field_ambience",
+      "note": "Real rolling thunder one to two miles away, H4n stereo source.",
+      "slots": [
+        "thunder"
+      ]
+    },
+    {
+      "id": 17926,
+      "kind": "field_ambience",
+      "note": "An individual automobile passing the microphone.",
+      "slots": [
+        "traffic"
+      ]
+    },
+    {
+      "id": 26792,
+      "kind": "field_ambience",
+      "note": "Real short car pass.",
+      "slots": [
+        "traffic"
+      ]
+    },
+    {
+      "id": 128124,
+      "kind": "field_ambience",
+      "note": "Field capture of a Renault passing.",
+      "slots": [
+        "traffic"
+      ]
+    },
+    {
+      "id": 69307,
+      "kind": "field_ambience",
+      "note": "Multiple conversations in a small conference room. Natural speech texture.",
+      "slots": [
+        "crowd"
+      ]
+    },
+    {
+      "id": 340358,
+      "kind": "field_ambience",
+      "note": "Medium-sized crowd bed recorded indoors.",
+      "slots": [
+        "crowd"
+      ]
+    },
+    {
+      "id": 199340,
+      "kind": "field_ambience",
+      "note": "Actual outdoor students at a fair, recorded with a Tascam DR-40.",
+      "slots": [
+        "crowd"
+      ]
+    },
+    {
+      "id": 346960,
+      "kind": "field_ambience",
+      "note": "Public market voice texture in Albi, captured with the Voice Recording app.",
+      "slots": [
+        "crowd"
+      ]
+    },
+    {
+      "id": 266191,
+      "kind": "field_ambience",
+      "note": "Unrelated original of an English-speaking group in a roomy interior.",
+      "slots": [
+        "crowd"
+      ]
+    },
+    {
+      "id": 185058,
+      "kind": "field_ambience",
+      "note": "Campus corridor students captured using a Zoom H2.",
+      "slots": [
+        "crowd"
+      ]
+    },
+    {
+      "id": 206171,
+      "kind": "field_foley",
+      "note": "One source recording of a physical teacup and saucer making contact. Isolated real object sound from the Compose with Sounds kitchen set.",
+      "slots": [
+        "cup"
+      ]
+    },
+    {
+      "id": 207483,
+      "kind": "field_foley",
+      "note": "Zoom H2n true vehicle engine",
+      "slots": [
+        "traffic_engine"
+      ]
+    },
+    {
+      "id": 126036,
+      "kind": "field_foley",
+      "note": "Car starting and idling recorded in a garage",
+      "slots": [
+        "traffic_engine"
+      ]
+    },
+    {
+      "id": 149193,
+      "kind": "field_foley",
+      "note": "Outdoor Gator engine idling",
+      "slots": [
+        "traffic_engine"
+      ]
+    },
+    {
+      "id": 432654,
+      "kind": "field_foley",
+      "note": "Actual Zoom H2n car engine",
+      "slots": [
+        "traffic_engine"
+      ]
+    },
+    {
+      "id": 273227,
+      "kind": "recorded_music",
+      "note": "Two self-played acoustic guitar chords.",
+      "recording_and_composition_rights": "The CC0 author describes recording their own two-chord performance on acoustic guitar.",
+      "slots": [
+        "music"
+      ]
+    },
+    {
+      "id": 97769,
+      "kind": "recorded_music",
+      "note": "Yamaha acoustic guitar non-standard tuning arpeggio.",
+      "recording_and_composition_rights": "CC0 creator's own arpeggio performance and microphone recording from their original phrase pack.",
+      "slots": [
+        "music"
+      ]
+    },
+    {
+      "id": 387209,
+      "kind": "field_foley",
+      "note": "Actual cutlery being put away in a drawer.",
+      "slots": [
+        "clatter"
+      ]
+    },
+    {
+      "id": 142594,
+      "kind": "field_foley",
+      "note": "Close-mic real cutlery drawer closure on a Zoom H4n.",
+      "slots": [
+        "clatter"
+      ]
+    },
+    {
+      "id": 275580,
+      "kind": "field_foley",
+      "note": "Real cutlery thrown onto a surface.",
+      "slots": [
+        "clatter"
+      ]
+    },
+    {
+      "id": 275585,
+      "kind": "field_foley",
+      "note": "Real plate and cutlery contact.",
+      "slots": [
+        "clatter"
+      ]
+    }
+  ],
+  "fsd_dev": [
+    {
+      "id": 328188,
+      "kind": "device_recording",
+      "note": "Occupied line. Nine 425 Hz telephone cadences, inter-burst floor near -82 dBFS plus stable harmonics and narrow spurs. Source description identifies occupied phone line.",
+      "slots": [
+        "busy"
+      ]
+    },
+    {
+      "id": 188693,
+      "kind": "device_recording",
+      "note": "VoIP recording of European telephone line-end. 950/1400/1800 Hz cadence, audible signal followed by the recording/codec floor. Source explicitly documents the VoIP call.",
+      "slots": [
+        "busy"
+      ]
+    }
+  ],
+  "fsd_previews": [
+    {
+      "id": 400384,
+      "kind": "field_ambience",
+      "note": "CC0 field weather recording. Official Freesound stereo preview with distinct L/R.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 397408,
+      "kind": "field_ambience",
+      "note": "CC0 field weather recording. Official Freesound stereo preview with distinct L/R.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 155147,
+      "kind": "field_ambience",
+      "note": "CC0 field weather recording. Official Freesound stereo preview with distinct L/R.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 402549,
+      "kind": "field_ambience",
+      "note": "CC0 field weather recording. Official Freesound stereo preview with distinct L/R.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 431639,
+      "kind": "field_ambience",
+      "note": "CC0 field weather recording. Official Freesound stereo preview with distinct L/R.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 395937,
+      "kind": "field_ambience",
+      "note": "CC0 field weather recording. Official Freesound stereo preview with distinct L/R.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "dev"
+    },
+    {
+      "id": 243774,
+      "kind": "field_ambience",
+      "note": "CC0 field weather recording. Official Freesound stereo preview with distinct L/R.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "dev"
+    },
+    {
+      "id": 86344,
+      "kind": "field_ambience",
+      "note": "Stereo Zoom H2 real rain in a laurel bush. Official high-quality stereo preview.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 352419,
+      "kind": "field_ambience",
+      "note": "Real rain falling on a skylight. Official high-quality stereo preview.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 157433,
+      "kind": "field_ambience",
+      "note": "Rain recorded using the stereo microphones on a Zoom H4n. Official high-quality stereo preview.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 159761,
+      "kind": "field_ambience",
+      "note": "Suburban rain in summer recorded on a Zoom H4n. Official high-quality stereo preview.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 91113,
+      "kind": "field_ambience",
+      "note": "Outdoor rain at dusk captured on an Olympus LS 11. Official high-quality stereo preview.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 117625,
+      "kind": "field_ambience",
+      "note": "Real rain heard from inside a canvas tent. Official high-quality stereo preview.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 236292,
+      "kind": "field_ambience",
+      "note": "Weather field recording catalogued as rain. Official high-quality stereo preview for independent TAIL holdout.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 188681,
+      "kind": "field_ambience",
+      "note": "Weather field recording catalogued as rain. Official high-quality stereo preview for independent TAIL holdout.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "eval"
+    },
+    {
+      "id": 380153,
+      "kind": "field_ambience",
+      "note": "Weather field recording catalogued as rain. Official high-quality stereo preview for independent TAIL holdout.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "dev"
+    },
+    {
+      "id": 427549,
+      "kind": "field_ambience",
+      "note": "Weather field recording catalogued as rain. Official high-quality stereo preview for independent TAIL holdout.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "dev"
+    },
+    {
+      "id": 363252,
+      "kind": "field_ambience",
+      "note": "Weather field recording catalogued as rain. Official high-quality stereo preview for independent TAIL holdout.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "dev"
+    },
+    {
+      "id": 398741,
+      "kind": "field_ambience",
+      "note": "Weather field recording catalogued as rain. Official high-quality stereo preview for independent TAIL holdout.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "dev"
+    },
+    {
+      "id": 328995,
+      "kind": "field_ambience",
+      "note": "Weather field recording catalogued as rain. Official high-quality stereo preview for independent TAIL holdout.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "dev"
+    },
+    {
+      "id": 200972,
+      "kind": "field_ambience",
+      "note": "Weather field recording catalogued as rain. Official high-quality stereo preview for independent TAIL holdout.",
+      "slots": [
+        "counterfactual_rain_bed"
+      ],
+      "split": "dev"
+    }
+  ],
+  "review_scope": "Acoustic shortlist, true speaker and clause boundaries to confirm in blind listening.",
+  "slr": {
+    "air_source": {
+      "license_member": "AIR_1_4/license.txt",
+      "url": "https://www.iks.rwth-aachen.de/fileadmin/user_upload/downloads/forschung/tools-downloads/air_database_release_1_4.zip"
+    },
+    "documents": {
+      "README": "RIRS_NOISES/README",
+      "REAL_RIR_LIST": "RIRS_NOISES/real_rirs_isotropic_noises/rir_list"
+    },
+    "takes": [
+      {
+        "creator": "RWTH Aachen University AIR (Marco Jeub, Magnus Schäfer, Peter Vary), repackaged by OpenSLR SLR28",
+        "id": "rir_booth_230",
+        "member": "RIRS_NOISES/real_rirs_isotropic_noises/air_type1_air_binaural_booth_0_1.wav",
+        "note": "Aachen measured binaural room response. SLR28 measured rir_list ID 00230, booth 0, measurement 1. The original RWTH archive supplies an MIT grant.",
+        "title": "Aachen AIR binaural booth 0, measurement 1"
+      },
+      {
+        "creator": "RWTH Aachen University AIR (Marco Jeub, Magnus Schäfer, Peter Vary), repackaged by OpenSLR SLR28",
+        "id": "rir_booth_234",
+        "member": "RIRS_NOISES/real_rirs_isotropic_noises/air_type1_air_binaural_booth_1_2.wav",
+        "note": "Aachen measured binaural room response. SLR28 measured rir_list ID 00234, booth 1, measurement 2. The original RWTH archive supplies an MIT grant.",
+        "title": "Aachen AIR binaural booth 1, measurement 2"
+      },
+      {
+        "creator": "RWTH Aachen University AIR (Marco Jeub, Magnus Schäfer, Peter Vary), repackaged by OpenSLR SLR28",
+        "id": "rir_office_258",
+        "member": "RIRS_NOISES/real_rirs_isotropic_noises/air_type1_air_binaural_office_0_1.wav",
+        "note": "Aachen measured binaural room response. SLR28 measured rir_list ID 00258, office 0, measurement 1. The original RWTH archive supplies an MIT grant.",
+        "title": "Aachen AIR binaural office 0, measurement 1"
+      },
+      {
+        "creator": "RWTH Aachen University AIR (Marco Jeub, Magnus Schäfer, Peter Vary), repackaged by OpenSLR SLR28",
+        "id": "rir_office_262",
+        "member": "RIRS_NOISES/real_rirs_isotropic_noises/air_type1_air_binaural_office_1_2.wav",
+        "note": "Aachen measured binaural room response. SLR28 measured rir_list ID 00262, office 1, measurement 2. The original RWTH archive supplies an MIT grant.",
+        "title": "Aachen AIR binaural office 1, measurement 2"
+      }
+    ]
+  }
+}
